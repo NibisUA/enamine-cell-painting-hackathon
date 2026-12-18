@@ -1,0 +1,53 @@
+well,compound,dose,replicate,role
+B2,DMSO,vehicle,1,control
+B3,DMSO,vehicle,2,control
+B4,DMSO,vehicle,3,control
+B5,DMSO,vehicle,4,control
+C2,Piperine,EC90,1,treatment
+C3,Piperine,EC90,2,treatment
+C4,Piperine,EC90,3,treatment
+C5,Piperine,EC90,4,treatment
+D2,Piperine,EC50,1,treatment
+D3,Piperine,EC50,2,treatment
+D4,Piperine,EC50,3,treatment
+D5,Piperine,EC50,4,treatment
+E2,Piperine,EC20,1,treatment
+E3,Piperine,EC20,2,treatment
+E4,Piperine,EC20,3,treatment
+E5,Piperine,EC20,4,treatment
+F2,Cmpd 1,EC90,1,treatment
+F3,Cmpd 1,EC90,2,treatment
+F4,Cmpd 1,EC90,3,treatment
+F5,Cmpd 1,EC90,4,treatment
+G2,Cmpd 1,EC50,1,treatment
+G3,Cmpd 1,EC50,2,treatment
+G4,Cmpd 1,EC50,3,treatment
+G5,Cmpd 1,EC50,4,treatment
+H2,Cmpd 1,EC20,1,treatment
+H3,Cmpd 1,EC20,2,treatment
+H4,Cmpd 1,EC20,3,treatment
+H5,Cmpd 1,EC20,4,treatment
+I2,Cmpd 2,EC90,1,treatment
+I3,Cmpd 2,EC90,2,treatment
+I4,Cmpd 2,EC90,3,treatment
+I5,Cmpd 2,EC90,4,treatment
+J2,Cmpd 2,EC50,1,treatment
+J3,Cmpd 2,EC50,2,treatment
+J4,Cmpd 2,EC50,3,treatment
+J5,Cmpd 2,EC50,4,treatment
+O2,Cmpd 2,EC20,1,treatment
+O3,Cmpd 2,EC20,2,treatment
+O4,Cmpd 2,EC20,3,treatment
+O5,Cmpd 2,EC20,4,treatment
+L2,Cmpd 3,EC90,1,treatment
+L3,Cmpd 3,EC90,2,treatment
+L4,Cmpd 3,EC90,3,treatment
+L5,Cmpd 3,EC90,4,treatment
+M2,Cmpd 3,EC50,1,treatment
+M3,Cmpd 3,EC50,2,treatment
+M4,Cmpd 3,EC50,3,treatment
+M5,Cmpd 3,EC50,4,treatment
+N2,Cmpd 3,EC20,1,treatment
+N3,Cmpd 3,EC20,2,treatment
+N4,Cmpd 3,EC20,3,treatment
+N5,Cmpd 3,EC20,4,treatment

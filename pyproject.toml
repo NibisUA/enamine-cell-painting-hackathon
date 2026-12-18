@@ -1,0 +1,15 @@
+[project]
+name = "enamine-cell-painting-hackathon"
+version = "0.1.0"
+description = "Enamine Cell Painting analysis for the KSE Winter Omics Hackathon"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "openpyxl",
+    "pandas",
+    "seaborn",
+]
+
+[tool.uv]
+package = false

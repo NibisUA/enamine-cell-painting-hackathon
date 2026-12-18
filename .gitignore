@@ -1,0 +1,28 @@
+# Python and local environments
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Secrets and editor/machine settings
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local meeting archive and PDF build assets
+/tmp/
+/output/
+/zoom-notes.md
+
+# Experimental data stay local until sharing terms are established
+/data/raw/*
+!/data/raw/README.md
+/data/processed/*
+!/data/processed/README.md
