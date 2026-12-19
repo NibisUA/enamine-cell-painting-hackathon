@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cell Painting: усе зроблене — кроки, дані, перевірки</title>
+<style>
+:root{
+  --bg:#f7f7f5; --panel:#ffffff; --ink:#1b1f1e; --muted:#5b6561; --line:#d9dedb; --soft:#eef1ef;
+  --accent:#0b5d56; --on-accent:#fff; --warn:#8a3b12; --warnbg:#fbf1e8;
+  --dmso:#6b6b6b; --pip:#087f8c; --c1:#4263ba; --c2:#c47520; --c3:#8353a4;
+  --pos:#d9541e; --neg:#1f5fa8;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#121615; --panel:#1b2120; --ink:#e8eeec; --muted:#a2b0ab; --line:#33403c; --soft:#252d2b;
+    --accent:#58c4b9; --on-accent:#0b1412; --warn:#f0a77c; --warnbg:#2d2118;
+    --dmso:#a3a3a3; --pip:#3dbfcb; --c1:#8aa5ee; --c2:#e9a252; --c3:#b88dd8;
+    --pos:#ee7f4e; --neg:#6aa4e6;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--font)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px 56px}
+h1{font-size:24px;margin:20px 0 4px;font-weight:650}
+h2{font-size:20px;margin:0 0 4px;font-weight:650}
+h3{font-size:14px;margin:18px 0 6px;font-weight:650;color:var(--ink)}
+p{margin:6px 0}
+.lead{color:var(--muted);max-width:80ch;margin:0 0 12px}
+.small{font-size:13px;color:var(--muted)}
+.mono,td.num,th.num{font-family:var(--mono)}
+.card,.sec{background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.sec{padding:18px 20px;margin-top:20px}
+.sec>header{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.badge{display:inline-block;min-width:26px;text-align:center;border:1px solid var(--accent);color:var(--accent);border-radius:999px;font-weight:650;font-size:13px;padding:1px 8px}
+.q{color:var(--muted);font-size:14px}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);margin:0 -16px;padding:8px 16px}
+.bar-in{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.bar a{color:var(--muted);text-decoration:none;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;background:var(--panel)}
+.bar a:hover,.bar a.on{border-color:var(--accent);color:var(--accent)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel)}
+.seg button{border:0;background:transparent;padding:4px 10px;font-size:13px;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);font-weight:600}
+.lab{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+/* caveats */
+.cav{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;margin:12px 0}
+.cav div{background:var(--warnbg);border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:6px;padding:8px 10px;font-size:13px}
+.cav b{color:var(--warn)}
+/* scheme */
+.scheme{display:flex;gap:6px;align-items:stretch;margin:12px 0}
+.scheme .arrow{align-self:center;color:var(--muted);font-size:20px}
+.sc{flex:1 1 0;min-width:0;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-decoration:none;color:inherit;display:block}
+.sc:hover{border-color:var(--accent)}
+.sc .n{font-weight:700;color:var(--accent);font-size:13px}
+.sc .t{font-weight:650;margin:2px 0 4px;font-size:15px}
+.sc .v{font-size:13px;color:var(--muted)}
+.sc .v b{color:var(--ink);font-family:var(--mono);font-weight:600}
+@media (max-width:900px){.scheme{flex-direction:column}.scheme .arrow{transform:rotate(90deg);align-self:center}}
+/* tables */
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:4px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{font-weight:600;color:var(--muted);font-size:12.5px;background:var(--panel);position:sticky;top:0}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.sel td{background:var(--soft)}
+tr.dim td{color:var(--muted)}
+.cn{white-space:nowrap}
+.sortable{cursor:pointer;user-select:none}
+.sortable:hover{color:var(--accent)}
+.hbar{display:inline-block;height:9px;vertical-align:middle;border-radius:1px;margin-right:6px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+.ctl{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.ctl label{font-size:13px;display:inline-flex;gap:5px;align-items:center}
+.ctl select,.ctl input[type=text],.ctl input[type=number]{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:3px 6px;font-size:13px}
+.note{background:var(--soft);border-radius:6px;padding:8px 12px;font-size:13px;margin:8px 0}
+.not{border:1px dashed var(--line);border-radius:6px;padding:6px 12px;font-size:13px;margin-top:12px}
+.not summary{cursor:pointer;font-weight:600;color:var(--muted)}
+.chk{font-size:12.5px;color:var(--muted);font-family:var(--mono)}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-right:3px;color:var(--muted)}
+.tag.bk{border-color:var(--warn);color:var(--warn);font-weight:600}
+.tag.rt{border-color:var(--warn);color:var(--warn);border-style:dashed}
+.tag.ct{border-color:var(--c3);color:var(--c3)}
+svg text{font-family:var(--font);fill:var(--ink)}
+svg .mut{fill:var(--muted)}
+svg .ax{stroke:var(--line);stroke-width:1}
+.hmcard{background:#fff;color:#1b1f1e;border:1px solid var(--line);border-radius:6px;padding:8px}
+.hmcard text{fill:#1b1f1e}
+.hmcard .mut{fill:#555}
+#tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12.5px;padding:5px 8px;border-radius:5px;max-width:340px;display:none;line-height:1.35}
+#tip b{font-weight:650}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;align-items:center;margin:6px 0}
+.legend span{display:inline-flex;gap:4px;align-items:center}
+.mtx td,.mtx th{padding:2px 4px;text-align:center;font-size:12px;font-family:var(--mono);position:static;border:1px solid var(--line)}
+.mtx th{font-family:var(--font);font-size:11.5px}
+.mtx td.no{font-style:italic;outline:1.5px dashed var(--warn);outline-offset:-3px}
+.mtx td.lv{box-shadow:none}
+.plate td{width:58px;height:26px;font-size:11.5px;text-align:center;border:1px solid var(--line);padding:0}
+.ok{color:var(--accent);font-weight:650}
+.bad{color:var(--warn);font-weight:650}
+footer{margin-top:24px;color:var(--muted);font-size:12.5px}
+.scroll{max-height:470px;overflow:auto;border:1px solid var(--line);border-radius:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="bar"><div class="bar-in">
+  <span class="lab">Набір ознак (діє на всі розділи)</span>
+  <span class="seg setctl" role="group" aria-label="Набір ознак"></span>
+  <nav class="bar-in" style="gap:6px" aria-label="Розділи">
+    <a href="#s0">Кроки</a><a href="#s1">1 Міра</a><a href="#s2">2 Доза</a><a href="#s3">3 Структури</a><a href="#s4">4 Розділення</a><a href="#s5">5 Візуалізація</a><a href="#s8">Карти</a><a href="#s6">Планшет</a><a href="#s9">Перевірка</a><a href="#s10">Бонус X</a><a href="#s7">Межі</a>
+  </nav>
+</div></div>
+
+<h1>Cell Painting: усе зроблене — кроки, дані, перевірки</h1>
+<p class="lead">KSE Winter Omics Hackathon 2026, Enamine Biology. 4 сполуки (Piperine, Cmpd 1, Cmpd 2, Cmpd 3) × 3 рівні ефекту (EC20, EC50, EC90) + DMSO = 13 умов × 4 технічні лунки = 52 лунки; відібрано 108 ознак із 238. Усі числа на сторінці перераховуються в браузері з вбудованої матриці z (52 лунки × 108 ознак), z = (x − середнє DMSO)/SD DMSO, ddof=1, за 4 лунками DMSO. Клацніть картку п’яти підзавдань, щоб перейти до даних. Окремо на сторінці: усі кроки обробки з параметрами й перевірками, карти обох планшетів, перевірка самого методу випадковими даними та бонусне завдання зі сполукою X (інша клітинна лінія, MDA-MB-231).</p>
+
+<div class="cav" role="note">
+  <div><b>Технічні повтори.</b> 4 лунки на умову — технічні повтори, не незалежні біологічні експерименти. Усі «розкиди» та інтервали — про технічну, а не біологічну впевненість.</div>
+  <div><b>EC20/50/90 — рівні ефекту, не однакові мкМ.</b> Тому доза ніде не відкладена на числовій чи логарифмічній осі концентрації, лише як три категорії.</div>
+  <div><b>wv1–wv5 → барвник — припущення команди, не підтверджене.</b> Використано: wv1 ДНК, wv2 ЕР, wv3 ядерця, wv4 мембрана/Гольджі, wv5 мітохондрії. Офіційний PDF не звірено; скрізь позначено †.</div>
+</div>
+
+<div class="scheme" id="scheme"></div>
+
+<!-- ============ 0 steps ============ -->
+<section class="sec" id="s0">
+  <header><h2>Усі кроки обробки</h2><span class="q">Що саме робилося з числами, з якими параметрами й що це перевіряє?</span></header>
+  <p>Клацніть крок, щоб розгорнути: що на вході, як саме, де лежить код, що на виході й що з цим не так. Кожен крок має рядок «перевірка» — це або незалежне відтворення, або межа, про яку треба пам’ятати далі.</p>
+  <div id="steps"></div>
+  <h3>Осі ознак: об’єкт × канал</h3>
+  <p>Об’єкт і канал — дві незалежні осі: одна структура міряється в кількох каналах. Числа — скільки зі 108 відібраних ознак припадає на пару; пораховано з назв самих ознак, не з рисунка. <b>Підписи барвників — припущення команди†</b>, за офіційним PDF не звірені.</p>
+  <div class="tw" id="axes"></div>
+  <div class="note"><b>Organelles існує лише в одному каналі (wv4).</b> Тому будь-який висновок «про органели» тримається на одному каналі, і якщо припущення про барвник хибне, він хибний цілком. <code>Nuclei Count</code> входить у wv1, але це життєздатність, а не морфологія.</div>
+</section>
+
+<!-- ============ 1 ============ -->
+<section class="sec" id="s1">
+  <header><span class="badge">1</span><h2>Міра відмінності від контролю</h2><span class="q">Наскільки профіль умови далекий від DMSO — і широко чи точково?</span></header>
+  <p>RMS z — це евклідова довжина профілю, поділена на √(кількість ознак): відстань умови від початку координат (DMSO) на одну ознаку. Поруч — середнє |z| та <b>відношення ширини RMS/середнє|z|</b>: 1 = усі ознаки зсунуті однаково, більше — ефект зосереджений у меншій кількості ознак (для чистого гауссового шуму ≈ 1.25).</p>
+  <div class="ctl"><span class="lab">Набір ознак</span><span class="seg setctl" role="group" aria-label="Набір ознак розділу 1"></span><span class="small" id="setinfo"></span></div>
+  <div class="tw" id="t1"></div>
+  <p class="chk" id="chk1"></p>
+  <h3>Чутливість до набору ознак (RMS профілю в усіх чотирьох наборах)</h3>
+  <div class="tw" id="t1b"></div>
+  <div class="note">Відбір 108 ознак видаляв корельовані дублі жадібно, тож <b>який із корельованої пари вижив — довільно</b>. За іншого порядку відбору RMS зсувається до ≈20% (аудит команди, docs/audit-fixes.md; тут не перераховано, бо потребує всіх 238 ознак). 13 «Bckg»-ознак дають 25–50% Σz² для EC50/EC90; відношення на кшталт «Cells Cell/Bckg Intensity wv3» зростають, коли фон падає, і можуть імітувати домінантну структуру. <b>Nuclei Count — життєздатність, не морфологія</b>; саме тому є набори без нього.</div>
+  <details class="not" open><summary>Чого цей розділ НЕ показує</summary>
+    <p>Один RMS не каже, <i>які</i> ознаки змінилися і в який бік (знак зникає при піднесенні до квадрата) — це розділ 3 і 5. Не показує розкид повторів — розділи 2 і 4. Профіль — це медіана 4 лунок, тож RMS профілю систематично менший за RMS окремої лунки на шумову складову (DMSO: 0.22 проти ≈0.9). Відстань Махаланобіса не рахується: коваріація за 4 контрольними лунками має ранг ≤3. Косинус до DMSO не визначений (нульовий вектор).</p>
+  </details>
+</section>
+
+<!-- ============ 2 ============ -->
+<section class="sec" id="s2">
+  <header><span class="badge">2</span><h2>Залежність від дози</h2><span class="q">Чи росте ефект із рівнем EC? Чи однакові повтори?</span></header>
+  <p>Кожна точка — одна лунка (RMS її z-вектора); горизонтальна риска — RMS медіанного профілю умови; вертикальний відрізок — 90% bootstrap-інтервал для цього RMS (усі 4⁴ = 256 перевибірок 4 лунок, точний перебір). Вісь X — три <b>категорії рівня ефекту</b>, не концентрація; ліній між рівнями немає навмисно.</p>
+  <div class="ctl">
+    <label><input type="checkbox" id="c2ci" checked> показати bootstrap-інтервал</label>
+    <label><input type="checkbox" id="c2sh" checked> спільна вісь Y</label>
+    <label><input type="checkbox" id="c2lab" checked> підписати лунки-викиди (&gt;1.5× медіани лунок умови)</label>
+    <span class="small" id="setinfo2"></span>
+  </div>
+  <div id="p2" class="grid2" style="grid-template-columns:repeat(4,1fr)"></div>
+  <div class="legend" id="lg2"></div>
+  <div class="grid2" style="margin-top:8px">
+    <div><h3>Усі умови: профіль, інтервал, лунки</h3><div class="tw" id="t2"></div></div>
+    <div><h3 id="h2c3">Cmpd 3: лунка за лункою</h3><div class="tw" id="t2c3"></div><p class="small" id="n2c3"></p></div>
+  </div>
+  <div class="note">Нижня смуга кожної панелі — кількість клітин у лунці у % від середнього DMSO. Cmpd 3 EC90: три лунки з чотирьох слабші за будь-яку лунку EC50, а найсильніша (L5) має найменше клітин. Це узгоджується із застереженням ТЗ (за сильної загибелі вижилі клітини можуть бути нерепрезентативними); <b>чи це селекція стійких клітин, втрата найбільш уражених клітин із поля зору, чи інше — питання до біологів</b>, числа цього не вирішують. Дозу ще плутає положення на планшеті (розділ «Планшет»).</div>
+  <details class="not" open><summary>Чого цей розділ НЕ показує</summary>
+    <p>Не показує, <i>які</i> ознаки змінилися. Bootstrap із 4 лунок грубий (≤35 різних вибірок, дискретний розподіл: межі інтервалу стрибають, коли в межу потрапляє викид) і описує лише технічну мінливість. Не показує справжньої концентрації (EC-рівні не є спільною мкМ-шкалою), форми кривої між рівнями, та не відрізняє «менший ефект» від «інша морфологія вижилих клітин».</p>
+  </details>
+</section>
+
+<!-- ============ 3 ============ -->
+<section class="sec" id="s3">
+  <header><span class="badge">3</span><h2>Які ознаки та структури змінюються</h2><span class="q">Звідки береться Σz²: об’єкт, канал, тип міри, окрема ознака?</span></header>
+  <p>Частка Σz² профілю (z медіанного профілю в квадраті) за групою. Групи різного розміру (6–23 ознаки), тому окремо дано <b>збагачення</b> = частка ÷ частка ознак групи. У кожній комірці: головне число — для поточного набору ознак, дрібніше — той самий набір <b>без 13 Bckg</b>. Найвища група рядка виділена жирним і «▲».</p>
+  <div class="ctl">
+    <span class="lab">Вимір</span>
+    <span class="seg" id="dim3" role="group" aria-label="Вимір групування"></span>
+    <span class="lab">Показник</span>
+    <span class="seg" id="mode3" role="group" aria-label="Показник"></span>
+    <span class="small" id="setinfo3"></span>
+  </div>
+  <div class="tw" id="m3"></div>
+  <p class="small" id="f3"></p>
+  <p class="small">† wv→барвник — припущення команди (wv1 ДНК, wv2 ЕР, wv3 ядерця, wv4 мембрана/Гольджі, wv5 мітохондрії), офіційним PDF не підтверджене.</p>
+
+  <h3>Наскільки стабільна «найвища група» при іншому порядку відбору ознак</h3>
+  <p class="small">Команда повторила жадібне видалення корельованих дублів у 32 порядках (початковий, зворотний, 30 випадкових) і дивилась, у скількох збігається найвища група. Це готова таблиця (не перераховується тут, бо потребує 238 ознак).</p>
+  <div class="ctl"><span class="lab">Набір</span><span class="seg" id="tbset" role="group"></span></div>
+  <div class="tw" id="tb3"></div>
+
+  <h3>Окремі ознаки: підписаний z, прапорці, лунки</h3>
+  <div class="ctl">
+    <label>Умова <select id="cond3"></select></label>
+    <label>Об’єкт <select id="fo"><option value="">усі</option><option>Nuclei</option><option>Cells</option><option>Organelles</option></select></label>
+    <label>Канал† <select id="fc"><option value="">усі</option><option>wv1</option><option>wv2</option><option>wv3</option><option>wv4</option><option>wv5</option></select></label>
+    <label>Тип міри <select id="ff"></select></label>
+    <label>Прапорці <select id="fb"><option value="">усі</option><option value="bk">лише Bckg-похідні</option><option value="nobk">без Bckg</option><option value="ra">лише відношення (ratio)</option><option value="br">лише відношення до фону</option></select></label>
+    <label>|z| ≥ <input type="number" id="fz" value="0" min="0" step="0.5" style="width:70px"></label>
+    <label>Пошук <input type="text" id="fs" placeholder="назва ознаки" style="width:150px"></label>
+    <button id="fr" class="seg" style="padding:3px 10px;border:1px solid var(--line);border-radius:6px;background:var(--panel)">скинути</button>
+  </div>
+  <p class="small" id="fcnt"></p>
+  <div class="scroll"><table id="t3"></table></div>
+  <p class="small">Клацніть заголовок стовпця, щоб сортувати. Рядки поза поточним набором ознак затемнені й не входять у частки Σz². Стовпець «лунки» — z кожної з 4 лунок на спільній осі від −m до +m (m — найбільший |z| серед лунок), вертикальна риска — 0; у підказці — числа.</p>
+
+  <h3>Спільне ядро та специфічні ознаки (без Bckg, 95 ознак)</h3>
+  <div class="ctl"><span class="lab">Рівень</span><span class="seg" id="lv3" role="group"></span><span class="small">ядро = |z| ≥ 2 і той самий знак у всіх 4 сполук; специфічна = у топ-20 за |z| своєї сполуки, а ≥2 інші сполуки слабкі (|z|&lt;1) або протилежного знаку. Критерії команди (exploration/task3), перераховано тут наживо.</span></div>
+  <div class="tw" id="core3"></div>
+
+  <details class="not" open><summary>Чого цей розділ НЕ показує</summary>
+    <p>Частки Σz² не мають знаку й залежать від кількох найбільших ознак (наприклад, Nuclei Area wv1 сама дає до 40% у Piperine EC50 без Bckg). Групування (об’єкт/канал/тип) — наше визначення за назвами ознак, а не біологічна класифікація. Ознаки фону та їх відношення («Cell/Bckg Intensity») реагують на густину клітин і падіння фону, тому «домінантна структура» може бути артефактом; вони позначені, а не вилучені. Відповідність каналів барвникам — припущення. Таблиця ядра/специфічних описує знак і силу, а не причину.</p>
+  </details>
+</section>
+
+<!-- ============ 4 ============ -->
+<section class="sec" id="s4">
+  <header><span class="badge">4</span><h2>Розділення сполук</h2><span class="q">Чи відрізняються сполуки на тому самому EC-рівні сильніше, ніж розсіяні їхні власні повтори?</span></header>
+  <p>Відношення розділення = евклідова відстань між медіанними профілями двох умов ÷ середній розкид повторів цих двох умов (розкид = середня попарна відстань між z-векторами 4 лунок). «Розділені» = відношення &gt; 1 — це умовний поріг команди, не статистичний тест. Порівнюємо сполуки <b>в межах одного EC-рівня</b>.</p>
+  <div class="ctl"><span class="lab">Рівень</span><span class="seg" id="lv4" role="group"></span><span class="small" id="setinfo4"></span></div>
+  <div class="tw" id="t4"></div>
+  <p class="chk" id="chk4"></p>
+  <h3>Усі 78 пар умов</h3>
+  <div class="ctl"><span class="lab">Показник</span><span class="seg" id="met4" role="group"></span><span class="small">Пунктирна рамка + курсив = відношення ≤ 1 (не розділені).</span></div>
+  <div class="tw" id="mx4"></div>
+  <div class="grid2">
+    <div><h3>Розкид повторів по умовах</h3><div class="tw" id="sp4"></div></div>
+    <div><h3>Надійність напрямку профілю (готові таблиці команди)</h3><div class="tw" id="rel4"></div></div>
+  </div>
+  <details class="not" open><summary>Чого цей розділ НЕ показує</summary>
+    <p>Не показує, <i>чим</i> відрізняються профілі (які ознаки) — для цього розділи 3 і 5. Косинус — лише про напрямок і не залежить від амплітуди; для EC20 напрямок ненадійний (стеля косинуса між половинами лунок від −0.02 до 0.83, див. таблицю), тому EC20-косинуси не інтерпретуються. Відношення &gt; 1 говорить, що відстань більша за технічний шум, а не що сполуки біологічно різні. Перевірка вилученням лунки (46/52 стабільних) пораховано на 108 ознаках і не змінюється з набором.</p>
+  </details>
+</section>
+
+<!-- ============ 5 ============ -->
+<section class="sec" id="s5">
+  <header><span class="badge">5</span><h2>Візуалізація: теплова карта умов × ознак</h2><span class="q">Єдине подання, де видно самі ознаки.</span></header>
+  <p>Ознаки згруповано за <b>об’єктом → каналом → типом міри</b> (не в порядку CSV); Nuclei Count — окремий перший стовпець. Під заголовками груп — смуга типу міри та чорна смуга <b>Bckg</b> (ромб ◆ = відношення до фону). Колір: синій = z &lt; 0, помаранчевий = z &gt; 0; насичення — за шкалою нижче. Наведіть курсор на комірку (або поставте фокус на карту й користуйтесь стрілками): ознака й z з’являться у підказці та в рядку під картою.</p>
+  <div class="ctl">
+    <label>Рядки <select id="hmrows"><option value="c">13 умов (медіана 4 лунок)</option><option value="w">усі 52 лунки</option></select></label>
+    <label>Шкала <select id="hmscale"><option value="log">signed-log, обрізка |z| = 40</option><option value="l40">лінійна, обрізка ±40</option><option value="l10">лінійна, обрізка ±10</option><option value="l3">лінійна, обрізка ±3</option></select></label>
+    <label><input type="checkbox" id="hmbk"> притемнити не-Bckg ознаки (виділити фон)</label>
+  </div>
+  <div class="hmcard"><svg id="hm" role="img" aria-label="Теплова карта 13 умов на 108 ознак" tabindex="0" style="width:100%;height:auto;display:block"></svg></div>
+  <p id="hmread" class="mono" style="min-height:2.6em;font-size:13px" aria-live="polite"></p>
+  <div class="legend" id="hmleg"></div>
+  <details class="not" open><summary>Чого це подання НЕ показує</summary>
+    <p>У режимі «13 умов» комірка — медіана 4 лунок, тож розкид між лунками ховається (режим «52 лунки» його показує). Колір обрізано: комірки з |z| вище за обрізку позначені білою крапкою, а за signed-log кольором важко порівняти 20 і 40. Знак видно лише в кольорі/підказці. Не видно кількості клітин як конфаундера (є збоку), клітинної гетерогенності та відкинутих 130 ознак із 238. Карта показує всі 108 ознак незалежно від вибраного набору; набір впливає лише на RMS збоку.</p>
+  </details>
+</section>
+
+<!-- ============ plate ============ -->
+<section class="sec" id="s6">
+  <header><h2>Положення на планшеті</h2><span class="q">Чи не пояснюється результат тим, де стояли лунки?</span></header>
+  <div class="grid2">
+    <div id="plate"></div>
+    <div id="plr"></div>
+  </div>
+  <details class="not" open><summary>Чого це НЕ показує</summary>
+    <p>Тест стовпця охоплює лише рівномірний зсув, більший за ≈1.8 z; «не виявлено» означає «менше за нашу чутливість», а не «нуль». Ефект ряду принципово не оцінюється (див. вище). Результат тесту — готовий (exploration/plate_position.py, 2000 перестановок, seed 11); на сторінці не перераховується.</p>
+  </details>
+</section>
+
+<!-- ============ 8 plate maps ============ -->
+<section class="sec" id="s8">
+  <header><h2>Карти планшетів</h2><span class="q">Де фізично стояла кожна лунка — в обох експериментах?</span></header>
+  <p>Наведіть на лунку, щоб побачити умову й підпис із вихідної карти. Це дві <b>різні</b> постановки: основне завдання на лінії 4T1 і бонус на лінії MDA-MB-231, з різним планшетом, різною кількістю ознак і різними рівнями доз.</p>
+  <div class="ctl"><span class="lab">Планшет</span><span class="seg" id="plsel" role="group" aria-label="Вибір планшета"></span><span class="small" id="plinfo"></span></div>
+  <div id="plmap"></div>
+  <div class="legend" id="pllg"></div>
+  <div class="note"><b>Контроль стоїть не так само в двох експериментах.</b> В основному завданні DMSO займає лише ряд B (4 лунки), тому доза повністю збігається з рядом і ефект ряду принципово не відокремити від ефекту дози. У бонусі 11 контрольних лунок рознесені по краях обсягу (ряди H і L плюс перша колонка), а три дози стоять по колонках — тут контроль покриває планшет значно краще, і оцінка SD виходить на порядок надійніша.</div>
+  <details class="not" open><summary>Чого це НЕ показує</summary>
+    <p>Карта не каже, у якому порядку лунки знімали й обробляли, а саме порядок у часі — найімовірніше джерело позиційних ефектів. Для бонусу ряд K у межах обсягу зайнятий, тоді як в основному планшеті ряд K порожній: це різні планшети, і номери рядів між ними не зіставні.</p>
+  </details>
+</section>
+
+<!-- ============ 9 validation ============ -->
+<section class="sec" id="s9">
+  <header><h2>Перевірка самого методу</h2><span class="q">Чи знаходить метод ефект там, де його немає, і який найменший ефект бачить?</span></header>
+  <p>Усе нижче отримано, прогнавши <i>той самий</i> конвеєр на даних, побудованих так, щоб ефекту в них не було. Модель шуму — реальні залишки (лунка мінус середнє своєї умови), перемішані у фейкові умови: справжня кореляція ознак і справжня форма шуму зберігаються, обробка зникає.</p>
+  <div class="ctl"><span class="lab">Набір</span><span class="seg" id="vsel" role="group" aria-label="Вибір набору даних"></span><span class="small" id="vinfo"></span></div>
+  <div id="vmain"></div>
+  <h3>Сліпий кейс: дані з відповіддю в окремому ключі</h3>
+  <p>Підсаджений ефект у попередній таблиці перевіряє сам себе: та сама функція його ставить і шукає. Сліпий кейс це розриває — структура записується в окремий <code>key.json</code>, аналіз іде без нього, оцінки виставляються вже потім. У кейсі навмисно є ряд, що зростає, ряд із піком посередині, дві групи на тому самому механізмі, група з ефектом лише в одній лунці з чотирьох і порожні групи.</p>
+  <div class="tw" id="blind"></div>
+  <div class="tw" id="blindx" style="margin-top:8px"></div>
+  <div class="note" id="blindnote"></div>
+  <details class="not" open><summary>Чого це НЕ показує</summary>
+    <p>Модель охоплює лише розкид між повторами: умова, де лунки розходяться значно сильніше за модельні, лежить поза нею, і її справжня p гірша за подану. Підсадка однакова в усіх лунках групи. Позиційні ефекти не моделюються. Для бонусу пул залишків — лише 20 векторів, тож та нульова модель груба.</p>
+  </details>
+</section>
+
+<!-- ============ 10 bonus ============ -->
+<section class="sec" id="s10">
+  <header><h2>Бонус: сполука X</h2><span class="q">Що робить X — і наскільки цьому можна вірити?</span></header>
+  <div class="cav" role="note">
+    <div><b>Інша клітинна лінія.</b> Бонус знято на MDA-MB-231 (людська потрійно-негативна), а основне завдання — на 4T1 (мишача). Профілі з двох експериментів <b>не можна порівнювати напряму</b>: інша лінія, інший планшет, інший набір ознак (19 проти 238) і інші рівні доз (EC80 замість EC90).</div>
+    <div><b>Дві з 19 ознак — той самий показник.</b> <code>Nuclei Nuclei Count wv1</code> і <code>Cells Cell Count wv5</code> збігаються в усіх 20 лунках до останнього знака. Отже різних ознак 18, а кількість клітин входить у RMS двічі.</div>
+  </div>
+  <div class="grid2">
+    <div><h3>Розмір ефекту за рівнями</h3><div class="tw" id="bfx"></div>
+      <p class="small">Поріг із перевірки шумом саме для цього набору: 1.42 (p&lt;0.05), 1.77 (p&lt;0.01).</p></div>
+    <div><h3>Схожість профілів між рівнями</h3><div class="tw" id="bcos"></div>
+      <p class="small">Косинус між профілями доз. EC20 не є слабкою версією EC80.</p></div>
+  </div>
+  <h3>Профіль X: усі 19 ознак</h3>
+  <div class="ctl"><span class="lab">Умова</span><span class="seg" id="bsel" role="group" aria-label="Вибір умови"></span>
+    <label><input type="checkbox" id="bwell"> показати окремі лунки</label></div>
+  <div class="tw scroll" id="btab"></div>
+  <h3>Що перевірено в бонусі</h3>
+  <div class="tw" id="bchk"></div>
+  <div class="note" id="bnote"></div>
+  <details class="not" open><summary>Чого це НЕ показує</summary>
+    <p>Сирого файла бонусу в цьому клоні немає, тож числа не перераховано від вимірювань — перевірено лише внутрішню узгодженість уже збережених таблиць і обсяг карти. Механізму сторінка не стверджує: напрямки ознак — це опис фенотипу, а віднесення до класу сполук потребує літератури й лишається за біологом. Жодна з 19 ознак не описує безпосередньо клітинний цикл, тож «арешт у фазі» з цих даних не випливає.</p>
+  </details>
+</section>
+
+<!-- ============ limits ============ -->
+<section class="sec" id="s7">
+  <header><h2>Межі висновків</h2></header>
+  <ol>
+    <li>4 лунки на умову — <b>технічні повтори</b>; усі відношення сигнал/розкид обмежують лише технічну впевненість.</li>
+    <li>Усе залежить від відібраних 108 ознак із 238. Інший вибір із корельованої пари зсуває RMS до ≈20%; ранжування сполук усередині EC-рівня зазвичай зберігається, <b>глобальне ранжування змішаних доз — ні</b>; «найвища група» структури інколи змінюється (розділ 3).</li>
+    <li>EC-рівні взято з окремого тесту життєздатності. <b>Той самий EC-рівень ≠ та сама мкМ-доза</b> для різних сполук.</li>
+    <li>Частину ознак визначає щільність клітин; велика відстань від контролю сама по собі не доводить специфічного механізму, особливо де втрачено 60–90% клітин. Ознаки з Bckg та відношення до фону особливо чутливі до цього.</li>
+    <li>Відповідність wv1–wv5 → барвник — припущення команди, не підтверджене офіційним PDF.</li>
+    <li>Доза збігається з рядом планшета; ефект ряду не вимірюваний. Ефект стовпця не виявлено (p = 0.40) з чутливістю ≈1.8 z.</li>
+    <li>Cmpd 1–3 — внутрішні сполуки зі прихованими структурами; нумерація довільна. Біологічна інтерпретація — завдання біологів; ця сторінка механізмів не стверджує.</li>
+    <li><b>Показаний RMS перебільшує справжній зсув приблизно вдвічі</b> в основному завданні: SD оцінена з 4 контрольних лунок має 3 ступені свободи, і E[σ²/s²] = 3. «RMS 17,7» не означає «17,7 справжніх SD». У бонусі з 11 контрольними лунками накрутка лише ≈1,1×.</li>
+    <li><b>Три умови EC20 не відрізняються від шуму</b> (Piperine 2,13; Cmpd 3 2,01; Cmpd 1 1,30 проти порога 3,4). Сліпий кейс показує, що ефект такого розміру при 4 лунках невидимий, тож це межа чутливості, а не доказ відсутності ефекту. «1 із 6 пар на EC20» теж не витримує перевірки (сімейна p ≈ 0,11).</li>
+    <li>Бонус — <b>інша клітинна лінія</b> (MDA-MB-231), інший планшет, 19 ознак замість 238 і рівень EC80 замість EC90. З основним завданням він не порівнюється напряму. Дві з 19 ознак — той самий показник, тож кількість клітин входить у RMS двічі.</li>
+    <li>Ця сторінка: дані вбудовані (52×108 z, обчислені з сирого CSV; сирий CSV не поширюється). Bootstrap — точний перебір 256 перевибірок із 4 лунок; розподіл дискретний, тож 5-й/95-й процентилі нестійкі: команда з 10 000 випадковими перевибірками отримала межі, що відрізняються на 0–0.5 здебільшого, але до ≈4 для верхньої межі Cmpd 1 EC20 та ≈2 для Cmpd 3 EC50 (викид H4/M4 потрапляє в межу 95-го процентиля або ні). Читайте інтервал як грубий орієнтир, не як точну межу.</li>
+  </ol>
+  <footer>Створено з репозиторію команди (results/, exploration/, docs/main-task-results.md). Жодних зовнішніх ресурсів: сторінка працює офлайн.</footer>
+</section>
+</div>
+<div id="tip" role="tooltip"></div>
+<script>
+const DATA=/*__DATA__*/null;
+const EXTRA=/*__EXTRA__*/null;
+/*__JS__*/
+/*__JS2__*/
+</script>
+</body>
+</html>
