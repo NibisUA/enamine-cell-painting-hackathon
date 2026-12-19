@@ -1,0 +1,67 @@
+﻿A,B,type,ALL108_cosine,ALL108_pearson,ALL108_spearman_feat,ALL108_jaccard_top20,ALL108_top20_overlap_same_sign,ALL108_spearman_objchan_share,ALL108_objchan_max_share_diff,NoBckg95_cosine,NoBckg95_pearson,NoBckg95_spearman_feat,NoBckg95_jaccard_top20,NoBckg95_top20_overlap_same_sign,NoBckg95_spearman_objchan_share,NoBckg95_objchan_max_share_diff,NoBckg_NoCount94_cosine,NoBckg_NoCount94_pearson,NoBckg_NoCount94_spearman_feat,NoBckg_NoCount94_jaccard_top20,NoBckg_NoCount94_top20_overlap_same_sign,NoBckg_NoCount94_spearman_objchan_share,NoBckg_NoCount94_objchan_max_share_diff
+Piperine EC20,Piperine EC50,same_compound,0.423,0.457,0.428,0.25,5/8,0.567,Cells wv4,0.762,0.77,0.6,0.333,10/10,0.967,Nuclei wv1,0.762,0.771,0.606,0.333,10/10,0.967,Nuclei wv1
+Piperine EC20,Piperine EC90,same_compound,0.275,0.327,0.274,0.25,4/8,0.717,Cells wv4,0.624,0.645,0.411,0.212,7/7,0.967,Cells wv4,0.625,0.647,0.417,0.212,7/7,0.967,Cells wv4
+Piperine EC20,Cmpd 1 EC20,same_level,0.229,0.266,0.25,0.176,2/6,0.733,Nuclei wv1,0.268,0.296,0.301,0.25,5/8,0.833,Nuclei wv1,0.268,0.298,0.301,0.25,5/8,0.833,Nuclei wv1
+Piperine EC20,Cmpd 1 EC50,cross,0.351,0.384,0.273,0.29,5/9,0.683,Cells wv4,0.641,0.651,0.406,0.333,9/10,0.933,Cells wv4,0.642,0.652,0.415,0.333,9/10,0.933,Cells wv4
+Piperine EC20,Cmpd 1 EC90,cross,0.362,0.378,0.16,0.333,6/10,0.483,Cells wv3,0.66,0.652,0.303,0.333,10/10,0.767,Nuclei wv1,0.662,0.655,0.312,0.333,10/10,0.767,Nuclei wv1
+Piperine EC20,Cmpd 2 EC20,same_level,0.152,0.234,0.146,0.212,4/7,0.6,Nuclei wv1,0.445,0.505,0.277,0.176,6/6,0.817,Nuclei wv2,0.447,0.509,0.287,0.176,6/6,0.817,Nuclei wv2
+Piperine EC20,Cmpd 2 EC50,cross,0.458,0.459,0.19,0.29,7/9,0.417,Nuclei wv1,0.685,0.67,0.323,0.29,9/9,0.9,Nuclei wv1,0.687,0.673,0.332,0.29,9/9,0.9,Nuclei wv1
+Piperine EC20,Cmpd 2 EC90,cross,0.041,0.103,-0.089,0.333,4/10,0.567,Cells wv3,0.32,0.349,0.018,0.212,5/7,0.667,Nuclei wv1,0.322,0.354,0.026,0.212,5/7,0.667,Nuclei wv1
+Piperine EC20,Cmpd 3 EC20,same_level,0.537,0.581,0.332,0.29,5/9,0.767,Nuclei wv1,0.686,0.712,0.464,0.29,8/9,0.9,Nuclei wv1,0.687,0.716,0.474,0.29,8/9,0.9,Nuclei wv1
+Piperine EC20,Cmpd 3 EC50,cross,0.096,0.176,0.041,0.25,4/8,0.567,Nuclei wv1,0.419,0.469,0.17,0.143,5/5,0.75,Nuclei wv2,0.42,0.473,0.181,0.143,5/5,0.75,Nuclei wv2
+Piperine EC20,Cmpd 3 EC90,cross,-0.077,0.003,0.017,0.176,2/6,0.533,Nuclei wv1,0.13,0.186,0.132,0.176,5/6,0.817,Nuclei wv1,0.133,0.193,0.142,0.176,5/6,0.817,Nuclei wv1
+Piperine EC50,Piperine EC90,same_compound,0.926,0.928,0.884,0.6,15/15,0.883,Cells wv4,0.913,0.916,0.857,0.667,16/16,0.95,Nuclei wv1,0.913,0.916,0.857,0.667,16/16,0.95,Nuclei wv1
+Piperine EC50,Cmpd 1 EC20,cross,0.303,0.3,0.449,0.29,8/9,0.8,Nuclei wv1,0.397,0.404,0.516,0.29,8/9,0.85,Nuclei wv1,0.396,0.404,0.516,0.29,8/9,0.85,Nuclei wv1
+Piperine EC50,Cmpd 1 EC50,same_level,0.94,0.94,0.863,0.6,15/15,0.817,Nuclei wv1,0.909,0.909,0.829,0.538,14/14,0.833,Nuclei wv1,0.909,0.909,0.83,0.538,14/14,0.833,Nuclei wv1
+Piperine EC50,Cmpd 1 EC90,cross,0.889,0.89,0.765,0.429,12/12,0.933,Cells wv4,0.878,0.878,0.714,0.481,12/13,0.85,Nuclei wv1,0.878,0.878,0.714,0.481,12/13,0.85,Nuclei wv1
+Piperine EC50,Cmpd 2 EC20,cross,0.914,0.928,0.862,0.538,14/14,0.967,Nuclei wv1,0.863,0.886,0.827,0.538,14/14,0.917,Nuclei wv1,0.863,0.887,0.829,0.538,14/14,0.917,Nuclei wv1
+Piperine EC50,Cmpd 2 EC50,same_level,0.812,0.818,0.696,0.379,10/11,0.933,Nuclei wv1,0.827,0.829,0.64,0.333,9/10,0.917,Nuclei wv1,0.828,0.829,0.639,0.333,9/10,0.917,Nuclei wv1
+Piperine EC50,Cmpd 2 EC90,cross,0.801,0.807,0.626,0.333,10/10,0.95,Cells wv4,0.753,0.762,0.547,0.29,9/9,0.8,Nuclei wv1,0.753,0.763,0.548,0.29,9/9,0.8,Nuclei wv1
+Piperine EC50,Cmpd 3 EC20,cross,0.873,0.873,0.852,0.481,13/13,0.817,Nuclei wv1,0.907,0.91,0.819,0.481,13/13,0.917,Organelles wv4,0.907,0.911,0.82,0.481,13/13,0.917,Nuclei wv1
+Piperine EC50,Cmpd 3 EC50,same_level,0.91,0.925,0.831,0.538,14/14,0.967,Nuclei wv1,0.877,0.896,0.807,0.481,13/13,0.883,Nuclei wv1,0.877,0.897,0.81,0.481,13/13,0.883,Nuclei wv1
+Piperine EC50,Cmpd 3 EC90,cross,0.7,0.716,0.639,0.429,12/12,0.933,Nuclei wv1,0.533,0.558,0.575,0.333,10/10,0.917,Nuclei wv1,0.534,0.561,0.576,0.333,10/10,0.917,Nuclei wv1
+Piperine EC90,Cmpd 1 EC20,cross,0.252,0.244,0.358,0.29,8/9,0.95,Cells wv4,0.381,0.382,0.396,0.333,9/10,0.883,Nuclei wv1,0.381,0.382,0.396,0.333,9/10,0.883,Nuclei wv1
+Piperine EC90,Cmpd 1 EC50,cross,0.907,0.909,0.803,0.538,14/14,0.933,Cells wv4,0.884,0.885,0.754,0.538,14/14,0.917,Cells wv4,0.884,0.885,0.753,0.538,14/14,0.917,Cells wv4
+Piperine EC90,Cmpd 1 EC90,same_level,0.792,0.798,0.817,0.429,12/12,0.75,Cells wv4,0.81,0.817,0.788,0.333,10/10,0.733,Nuclei wv1,0.81,0.817,0.787,0.333,10/10,0.733,Nuclei wv1
+Piperine EC90,Cmpd 2 EC20,cross,0.887,0.889,0.846,0.538,14/14,0.833,Cells wv4,0.857,0.867,0.814,0.538,14/14,0.85,Cells wv4,0.857,0.867,0.812,0.538,14/14,0.85,Cells wv4
+Piperine EC90,Cmpd 2 EC50,cross,0.686,0.701,0.716,0.25,8/8,0.767,Cells wv4,0.745,0.757,0.668,0.25,8/8,0.867,Nuclei wv1,0.745,0.756,0.665,0.25,8/8,0.867,Nuclei wv1
+Piperine EC90,Cmpd 2 EC90,same_level,0.779,0.776,0.74,0.379,11/11,0.767,Cells wv4,0.751,0.753,0.702,0.333,10/10,0.717,Cells wv4,0.75,0.753,0.702,0.333,10/10,0.717,Cells wv4
+Piperine EC90,Cmpd 3 EC20,cross,0.762,0.761,0.735,0.538,14/14,0.95,Cells wv4,0.82,0.82,0.678,0.481,13/13,0.967,Cells wv4,0.82,0.82,0.675,0.481,13/13,0.967,Cells wv4
+Piperine EC90,Cmpd 3 EC50,cross,0.896,0.898,0.864,0.6,15/15,0.833,Cells wv4,0.881,0.888,0.85,0.481,13/13,0.783,Cells wv4,0.881,0.888,0.851,0.481,13/13,0.783,Cells wv4
+Piperine EC90,Cmpd 3 EC90,same_level,0.781,0.783,0.75,0.429,12/12,0.867,Cells wv4,0.683,0.695,0.704,0.481,13/13,0.833,Nuclei wv1,0.683,0.697,0.703,0.481,13/13,0.833,Nuclei wv1
+Cmpd 1 EC20,Cmpd 1 EC50,same_compound,0.342,0.339,0.393,0.379,10/11,0.95,Nuclei wv1,0.462,0.467,0.448,0.429,10/12,0.8,Nuclei wv1,0.462,0.467,0.447,0.429,10/12,0.8,Nuclei wv1
+Cmpd 1 EC20,Cmpd 1 EC90,same_compound,0.192,0.193,0.274,0.176,5/6,0.633,Nuclei wv1,0.228,0.24,0.315,0.176,4/6,0.65,Nuclei wv1,0.227,0.239,0.315,0.176,4/6,0.65,Nuclei wv1
+Cmpd 1 EC20,Cmpd 2 EC20,same_level,0.478,0.473,0.622,0.379,10/11,0.75,Cells wv3,0.635,0.633,0.708,0.333,9/10,0.717,Nuclei wv1,0.635,0.634,0.71,0.333,9/10,0.717,Nuclei wv1
+Cmpd 1 EC20,Cmpd 2 EC50,cross,0.229,0.236,0.314,0.176,5/6,0.65,Nuclei wv1,0.242,0.26,0.344,0.176,5/6,0.683,Nuclei wv1,0.242,0.259,0.345,0.176,5/6,0.683,Nuclei wv1
+Cmpd 1 EC20,Cmpd 2 EC90,cross,0.112,0.097,0.23,0.111,3/4,0.717,Nuclei wv1,0.153,0.15,0.266,0.176,3/6,0.667,Nuclei wv1,0.153,0.149,0.268,0.176,3/6,0.667,Nuclei wv1
+Cmpd 1 EC20,Cmpd 3 EC20,same_level,0.521,0.518,0.588,0.333,10/10,0.9,Nuclei wv1,0.555,0.556,0.651,0.379,11/11,0.833,Nuclei wv1,0.555,0.556,0.652,0.379,11/11,0.833,Nuclei wv1
+Cmpd 1 EC20,Cmpd 3 EC50,cross,0.339,0.329,0.497,0.29,8/9,0.733,Organelles wv4,0.446,0.443,0.541,0.29,8/9,0.7,Nuclei wv1,0.446,0.442,0.542,0.29,8/9,0.7,Nuclei wv1
+Cmpd 1 EC20,Cmpd 3 EC90,cross,0.466,0.462,0.564,0.333,10/10,0.767,Nuclei wv1,0.603,0.602,0.612,0.379,9/11,0.8,Nuclei wv2,0.604,0.604,0.615,0.379,9/11,0.8,Nuclei wv2
+Cmpd 1 EC50,Cmpd 1 EC90,same_compound,0.816,0.818,0.722,0.333,10/10,0.717,Cells wv4,0.777,0.779,0.671,0.333,9/10,0.583,Nuclei wv1,0.778,0.779,0.669,0.333,9/10,0.583,Nuclei wv1
+Cmpd 1 EC50,Cmpd 2 EC20,cross,0.885,0.898,0.803,0.481,13/13,0.75,Nuclei wv1,0.832,0.849,0.757,0.379,11/11,0.6,Nuclei wv2,0.832,0.85,0.756,0.379,11/11,0.6,Nuclei wv2
+Cmpd 1 EC50,Cmpd 2 EC50,same_level,0.747,0.753,0.693,0.29,8/9,0.733,Nuclei wv1,0.745,0.749,0.648,0.29,8/9,0.75,Nuclei wv1,0.745,0.749,0.646,0.29,8/9,0.75,Nuclei wv1
+Cmpd 1 EC50,Cmpd 2 EC90,cross,0.714,0.717,0.525,0.25,8/8,0.7,Cells wv4,0.617,0.623,0.434,0.212,6/7,0.533,Cells wv4,0.617,0.623,0.431,0.212,6/7,0.533,Cells wv4
+Cmpd 1 EC50,Cmpd 3 EC20,cross,0.842,0.842,0.786,0.481,13/13,0.883,Nuclei wv1,0.867,0.868,0.736,0.429,12/12,0.817,Cells wv4,0.867,0.868,0.736,0.429,12/12,0.817,Cells wv4
+Cmpd 1 EC50,Cmpd 3 EC50,same_level,0.849,0.861,0.735,0.481,13/13,0.783,Cells wv4,0.799,0.812,0.698,0.379,11/11,0.517,Nuclei wv2,0.799,0.813,0.699,0.379,11/11,0.517,Nuclei wv2
+Cmpd 1 EC50,Cmpd 3 EC90,cross,0.689,0.702,0.569,0.429,12/12,0.75,Nuclei wv1,0.542,0.561,0.496,0.379,11/11,0.633,Nuclei wv1,0.542,0.563,0.492,0.379,11/11,0.633,Nuclei wv1
+Cmpd 1 EC90,Cmpd 2 EC20,cross,0.803,0.825,0.73,0.379,11/11,0.933,Nuclei wv1,0.719,0.754,0.666,0.333,9/10,0.85,Nuclei wv1,0.718,0.754,0.662,0.333,9/10,0.85,Nuclei wv1
+Cmpd 1 EC90,Cmpd 2 EC50,cross,0.966,0.968,0.935,0.6,15/15,0.967,Cells wv3,0.973,0.974,0.922,0.6,15/15,0.933,Nuclei wv1,0.973,0.974,0.92,0.6,15/15,0.933,Nuclei wv1
+Cmpd 1 EC90,Cmpd 2 EC90,same_level,0.849,0.865,0.733,0.538,14/14,0.917,Nuclei wv1,0.791,0.81,0.663,0.29,9/9,0.85,Nuclei wv1,0.79,0.809,0.658,0.29,9/9,0.85,Nuclei wv1
+Cmpd 1 EC90,Cmpd 3 EC20,cross,0.775,0.776,0.66,0.29,9/9,0.667,Cells wv3,0.777,0.786,0.601,0.25,8/8,0.7,Nuclei wv1,0.777,0.786,0.598,0.25,8/8,0.7,Nuclei wv1
+Cmpd 1 EC90,Cmpd 3 EC50,cross,0.813,0.835,0.704,0.429,12/12,0.933,Nuclei wv1,0.747,0.777,0.647,0.25,7/8,0.883,Nuclei wv1,0.746,0.776,0.644,0.25,7/8,0.883,Nuclei wv1
+Cmpd 1 EC90,Cmpd 3 EC90,same_level,0.632,0.657,0.668,0.333,10/10,0.867,Nuclei wv1,0.436,0.474,0.606,0.212,7/7,0.933,Nuclei wv1,0.434,0.473,0.601,0.212,7/7,0.933,Nuclei wv1
+Cmpd 2 EC20,Cmpd 2 EC50,same_compound,0.712,0.749,0.663,0.25,8/8,0.95,Nuclei wv1,0.661,0.707,0.596,0.25,7/8,0.883,Nuclei wv1,0.66,0.706,0.593,0.25,7/8,0.883,Nuclei wv1
+Cmpd 2 EC20,Cmpd 2 EC90,same_compound,0.817,0.809,0.734,0.333,10/10,0.983,Nuclei wv1,0.744,0.744,0.684,0.333,10/10,0.833,Nuclei wv1,0.744,0.743,0.681,0.333,10/10,0.833,Nuclei wv1
+Cmpd 2 EC20,Cmpd 3 EC20,same_level,0.832,0.842,0.867,0.481,13/13,0.8,Nuclei wv1,0.871,0.879,0.84,0.379,11/11,0.9,Nuclei wv1,0.87,0.879,0.84,0.379,11/11,0.9,Nuclei wv1
+Cmpd 2 EC20,Cmpd 3 EC50,cross,0.967,0.965,0.938,0.739,17/17,0.95,Cells wv5,0.953,0.952,0.936,0.739,17/17,0.983,Organelles wv4,0.953,0.952,0.936,0.739,17/17,0.983,Organelles wv4
+Cmpd 2 EC20,Cmpd 3 EC90,cross,0.867,0.859,0.837,0.6,15/15,0.883,Nuclei wv1,0.79,0.785,0.821,0.538,14/14,0.917,Nuclei wv1,0.79,0.785,0.817,0.538,14/14,0.917,Nuclei wv1
+Cmpd 2 EC50,Cmpd 2 EC90,same_compound,0.741,0.77,0.599,0.333,10/10,0.917,Nuclei wv1,0.691,0.717,0.508,0.25,7/8,0.75,Nuclei wv1,0.69,0.716,0.501,0.25,7/8,0.75,Nuclei wv1
+Cmpd 2 EC50,Cmpd 3 EC20,cross,0.764,0.771,0.637,0.212,7/7,0.717,Cells wv4,0.756,0.77,0.582,0.212,7/7,0.833,Nuclei wv1,0.755,0.77,0.579,0.212,7/7,0.833,Nuclei wv1
+Cmpd 2 EC50,Cmpd 3 EC50,same_level,0.706,0.743,0.606,0.25,8/8,0.933,Nuclei wv1,0.669,0.709,0.535,0.212,6/7,0.85,Nuclei wv1,0.669,0.708,0.532,0.212,6/7,0.85,Nuclei wv1
+Cmpd 2 EC50,Cmpd 3 EC90,cross,0.536,0.578,0.606,0.29,9/9,0.833,Nuclei wv1,0.381,0.428,0.533,0.212,6/7,0.9,Nuclei wv1,0.378,0.427,0.527,0.212,6/7,0.9,Nuclei wv1
+Cmpd 2 EC90,Cmpd 3 EC20,cross,0.613,0.614,0.529,0.379,9/11,0.717,Cells wv3,0.609,0.61,0.449,0.333,7/10,0.75,Organelles wv4,0.608,0.609,0.445,0.333,7/10,0.75,Organelles wv4
+Cmpd 2 EC90,Cmpd 3 EC50,cross,0.881,0.876,0.816,0.429,12/12,0.933,Nuclei wv1,0.845,0.846,0.784,0.481,13/13,0.883,Nuclei wv1,0.845,0.845,0.782,0.481,13/13,0.883,Nuclei wv1
+Cmpd 2 EC90,Cmpd 3 EC90,same_level,0.757,0.746,0.729,0.379,11/11,0.867,Nuclei wv1,0.593,0.593,0.687,0.29,9/9,0.9,Nuclei wv1,0.592,0.591,0.683,0.29,9/9,0.9,Nuclei wv1
+Cmpd 3 EC20,Cmpd 3 EC50,same_compound,0.774,0.783,0.778,0.429,12/12,0.75,Nuclei wv1,0.817,0.822,0.751,0.333,10/10,0.833,Nuclei wv1,0.817,0.822,0.749,0.333,10/10,0.833,Nuclei wv1
+Cmpd 3 EC20,Cmpd 3 EC90,same_compound,0.583,0.59,0.648,0.481,12/13,0.717,Nuclei wv1,0.529,0.537,0.598,0.333,9/10,0.833,Nuclei wv1,0.528,0.536,0.593,0.333,9/10,0.833,Nuclei wv1
+Cmpd 3 EC50,Cmpd 3 EC90,same_compound,0.855,0.846,0.822,0.538,14/14,0.933,Nuclei wv1,0.749,0.745,0.791,0.429,12/12,0.933,Nuclei wv1,0.749,0.745,0.788,0.429,12/12,0.933,Nuclei wv1

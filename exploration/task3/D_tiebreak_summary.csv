@@ -1,0 +1,65 @@
+﻿set,level,compound,dimension,top_group_original_order,n_orders_same_top,n_orders,distribution
+ALL,EC50,Piperine,object,Cells,23,32,Cells:23; Nuclei:9
+ALL,EC50,Piperine,channel,wv1,12,32,wv4:13; wv1:12; wv3:5; wv5:2
+ALL,EC50,Piperine,objchan,Nuclei wv1,14,32,Nuclei wv1:14; Cells wv4:11; Nuclei wv3:4; Cells wv5:3
+ALL,EC50,Piperine,family,background,21,32,background:21; texture:6; size/shape:5
+ALL,EC50,Cmpd 1,object,Cells,31,32,Cells:31; Nuclei:1
+ALL,EC50,Cmpd 1,channel,wv4,31,32,wv4:31; wv1:1
+ALL,EC50,Cmpd 1,objchan,Nuclei wv1,3,32,Cells wv4:28; Nuclei wv1:3; Cells wv3:1
+ALL,EC50,Cmpd 1,family,background,21,32,background:21; texture:10; size/shape:1
+ALL,EC50,Cmpd 2,object,Nuclei,21,32,Nuclei:21; Cells:11
+ALL,EC50,Cmpd 2,channel,wv1,29,32,wv1:29; wv2:2; wv3:1
+ALL,EC50,Cmpd 2,objchan,Nuclei wv1,29,32,Nuclei wv1:29; Cells wv2:2; Nuclei wv3:1
+ALL,EC50,Cmpd 2,family,size/shape,12,32,texture:14; size/shape:12; background:6
+ALL,EC50,Cmpd 3,object,Cells,29,32,Cells:29; Nuclei:3
+ALL,EC50,Cmpd 3,channel,wv1,1,32,wv4:20; wv5:5; wv3:5; wv1:1; wv2:1
+ALL,EC50,Cmpd 3,objchan,Nuclei wv1,2,32,Cells wv4:19; Cells wv5:3; Nuclei wv3:3; Cells wv2:3; Nuclei wv1:2; Cells wv3:2
+ALL,EC50,Cmpd 3,family,background,27,32,background:27; texture:4; intensity:1
+ALL,EC90,Piperine,object,Cells,31,32,Cells:31; Nuclei:1
+ALL,EC90,Piperine,channel,wv4,32,32,wv4:32
+ALL,EC90,Piperine,objchan,Cells wv4,30,32,Cells wv4:30; Organelles wv4:2
+ALL,EC90,Piperine,family,background,26,32,background:26; texture:6
+ALL,EC90,Cmpd 1,object,Nuclei,19,32,Nuclei:19; Cells:13
+ALL,EC90,Cmpd 1,channel,wv1,21,32,wv1:21; wv5:4; wv2:4; wv3:3
+ALL,EC90,Cmpd 1,objchan,Nuclei wv1,25,32,Nuclei wv1:25; Cells wv2:3; Cells wv5:2; Cells wv3:1; Nuclei wv3:1
+ALL,EC90,Cmpd 1,family,background,17,32,background:17; size/shape:11; texture:4
+ALL,EC90,Cmpd 2,object,Nuclei,18,32,Nuclei:18; Cells:14
+ALL,EC90,Cmpd 2,channel,wv1,15,32,wv1:15; wv5:8; wv3:6; wv4:3
+ALL,EC90,Cmpd 2,objchan,Nuclei wv1,22,32,Nuclei wv1:22; Cells wv4:4; Cells wv5:2; Nuclei wv5:2; Nuclei wv3:2
+ALL,EC90,Cmpd 2,family,background,19,32,background:19; intensity:8; texture:5
+ALL,EC90,Cmpd 3,object,Cells,32,32,Cells:32
+ALL,EC90,Cmpd 3,channel,wv4,27,32,wv4:27; wv3:4; wv5:1
+ALL,EC90,Cmpd 3,objchan,Cells wv4,26,32,Cells wv4:26; Cells wv5:2; Cells wv3:2; Nuclei wv3:1; Cells wv2:1
+ALL,EC90,Cmpd 3,family,background,20,32,background:20; texture:11; intensity:1
+NoBckg,EC50,Piperine,object,Nuclei,25,32,Nuclei:25; Cells:7
+NoBckg,EC50,Piperine,channel,wv1,24,32,wv1:24; wv4:6; wv3:1; wv5:1
+NoBckg,EC50,Piperine,objchan,Nuclei wv1,27,32,Nuclei wv1:27; Cells wv4:4; Nuclei wv3:1
+NoBckg,EC50,Piperine,family,size/shape,9,32,texture:23; size/shape:9
+NoBckg,EC50,Cmpd 1,object,Nuclei,12,32,Cells:20; Nuclei:12
+NoBckg,EC50,Cmpd 1,channel,wv1,10,32,wv4:22; wv1:10
+NoBckg,EC50,Cmpd 1,objchan,Nuclei wv1,12,32,Cells wv4:20; Nuclei wv1:12
+NoBckg,EC50,Cmpd 1,family,texture,29,32,texture:29; size/shape:3
+NoBckg,EC50,Cmpd 2,object,Nuclei,32,32,Nuclei:32
+NoBckg,EC50,Cmpd 2,channel,wv1,32,32,wv1:32
+NoBckg,EC50,Cmpd 2,objchan,Nuclei wv1,32,32,Nuclei wv1:32
+NoBckg,EC50,Cmpd 2,family,size/shape,13,32,texture:19; size/shape:13
+NoBckg,EC50,Cmpd 3,object,Nuclei,13,32,Cells:19; Nuclei:13
+NoBckg,EC50,Cmpd 3,channel,wv1,10,32,wv1:10; wv5:9; wv2:6; wv4:4; wv3:3
+NoBckg,EC50,Cmpd 3,objchan,Nuclei wv1,18,32,Nuclei wv1:18; Cells wv4:4; Cells wv5:3; Nuclei wv5:2; Nuclei wv2:2; Cells wv2:2; Nuclei wv3:1
+NoBckg,EC50,Cmpd 3,family,texture,23,32,texture:23; intensity:9
+NoBckg,EC90,Piperine,object,Nuclei,10,32,Cells:22; Nuclei:10
+NoBckg,EC90,Piperine,channel,wv1,8,32,wv4:24; wv1:8
+NoBckg,EC90,Piperine,objchan,Nuclei wv1,10,32,Cells wv4:21; Nuclei wv1:10; Nuclei wv3:1
+NoBckg,EC90,Piperine,family,texture,28,32,texture:28; intensity:2; size/shape:2
+NoBckg,EC90,Cmpd 1,object,Nuclei,32,32,Nuclei:32
+NoBckg,EC90,Cmpd 1,channel,wv1,32,32,wv1:32
+NoBckg,EC90,Cmpd 1,objchan,Nuclei wv1,32,32,Nuclei wv1:32
+NoBckg,EC90,Cmpd 1,family,size/shape,13,32,texture:17; size/shape:13; intensity:2
+NoBckg,EC90,Cmpd 2,object,Nuclei,24,32,Nuclei:24; Cells:8
+NoBckg,EC90,Cmpd 2,channel,wv1,19,32,wv1:19; wv5:8; wv4:4; wv2:1
+NoBckg,EC90,Cmpd 2,objchan,Nuclei wv1,22,32,Nuclei wv1:22; Cells wv4:6; Cells wv5:2; Nuclei wv5:1; Nuclei wv2:1
+NoBckg,EC90,Cmpd 2,family,texture,14,32,intensity:18; texture:14
+NoBckg,EC90,Cmpd 3,object,Cells,32,32,Cells:32
+NoBckg,EC90,Cmpd 3,channel,wv4,31,32,wv4:31; wv3:1
+NoBckg,EC90,Cmpd 3,objchan,Cells wv4,32,32,Cells wv4:32
+NoBckg,EC90,Cmpd 3,family,texture,31,32,texture:31; intensity:1

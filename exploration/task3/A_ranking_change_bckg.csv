@@ -1,0 +1,49 @@
+﻿compound,level,dimension,top_share_ALL,top_share_NoBckg,top_share_NoBckgNoCount,top_enrich_ALL,top_enrich_NoBckg,top_enrich_NoBckgNoCount,spearman_share_ALL_vs_NoBckg,spearman_enrich_ALL_vs_NoBckg
+Piperine,EC20,object,Nuclei,Nuclei,Nuclei,Nuclei,Nuclei,Nuclei,1.0,1.0
+Piperine,EC20,channel,wv1,wv1,wv1,wv1,wv1,wv1,0.9,1.0
+Piperine,EC20,objchan,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,0.983,0.833
+Piperine,EC20,family,size/shape,size/shape,size/shape,size/shape,size/shape,size/shape,0.829,0.429
+Piperine,EC50,object,Cells,Nuclei,Nuclei,Cells,Nuclei,Nuclei,0.5,0.5
+Piperine,EC50,channel,wv1,wv1,wv1,wv1,wv1,wv1,1.0,0.7
+Piperine,EC50,objchan,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,0.683,0.533
+Piperine,EC50,family,background,size/shape,size/shape,background,size/shape,size/shape,0.143,0.143
+Piperine,EC90,object,Cells,Nuclei,Nuclei,Cells,Nuclei,Nuclei,0.5,0.5
+Piperine,EC90,channel,wv4,wv1,wv1,wv4,wv1,wv1,0.9,0.8
+Piperine,EC90,objchan,Cells wv4,Nuclei wv1,Nuclei wv1,Cells wv4,Cells wv4,Cells wv4,0.783,0.7
+Piperine,EC90,family,background,texture,texture,background,size/shape,size/shape,0.143,0.143
+Cmpd 1,EC20,object,Cells,Cells,Cells,Cells,Cells,Cells,1.0,1.0
+Cmpd 1,EC20,channel,wv4,wv4,wv4,wv4,wv4,wv4,1.0,0.9
+Cmpd 1,EC20,objchan,Cells wv4,Cells wv4,Cells wv4,Cells wv4,Cells wv4,Cells wv4,0.983,0.833
+Cmpd 1,EC20,family,texture,texture,texture,position/technical,position/technical,position/technical,0.943,0.943
+Cmpd 1,EC50,object,Cells,Nuclei,Nuclei,Cells,Nuclei,Nuclei,0.5,-0.5
+Cmpd 1,EC50,channel,wv4,wv1,wv1,wv4,wv1,wv1,0.8,0.9
+Cmpd 1,EC50,objchan,Nuclei wv1,Nuclei wv1,Nuclei wv1,Cells wv4,Nuclei wv1,Nuclei wv1,0.733,0.567
+Cmpd 1,EC50,family,background,texture,texture,background,size/shape,size/shape,0.143,0.143
+Cmpd 1,EC90,object,Nuclei,Nuclei,Nuclei,Nuclei,Nuclei,Nuclei,1.0,1.0
+Cmpd 1,EC90,channel,wv1,wv1,wv1,wv1,wv1,wv1,0.6,0.0
+Cmpd 1,EC90,objchan,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,0.717,0.417
+Cmpd 1,EC90,family,background,size/shape,size/shape,background,size/shape,size/shape,0.143,0.143
+Cmpd 2,EC20,object,Cells,Nuclei,Nuclei,Cells,Nuclei,Nuclei,0.5,0.5
+Cmpd 2,EC20,channel,wv3,wv1,wv1,wv4,wv1,wv1,0.3,0.7
+Cmpd 2,EC20,objchan,Nuclei wv1,Nuclei wv1,Nuclei wv1,Cells wv4,Nuclei wv1,Nuclei wv1,0.783,0.35
+Cmpd 2,EC20,family,background,texture,texture,background,intensity,intensity,0.143,0.143
+Cmpd 2,EC50,object,Nuclei,Nuclei,Nuclei,Nuclei,Nuclei,Nuclei,1.0,1.0
+Cmpd 2,EC50,channel,wv1,wv1,wv1,wv1,wv1,wv1,0.6,0.1
+Cmpd 2,EC50,objchan,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,0.517,0.267
+Cmpd 2,EC50,family,size/shape,size/shape,size/shape,size/shape,size/shape,size/shape,0.657,0.429
+Cmpd 2,EC90,object,Nuclei,Nuclei,Nuclei,Nuclei,Nuclei,Nuclei,1.0,1.0
+Cmpd 2,EC90,channel,wv1,wv1,wv1,wv1,wv1,wv1,0.6,0.6
+Cmpd 2,EC90,objchan,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,0.7,0.433
+Cmpd 2,EC90,family,background,texture,texture,background,size/shape,size/shape,0.143,0.143
+Cmpd 3,EC20,object,Nuclei,Nuclei,Nuclei,Nuclei,Nuclei,Nuclei,1.0,1.0
+Cmpd 3,EC20,channel,wv1,wv1,wv1,wv1,wv1,wv1,1.0,1.0
+Cmpd 3,EC20,objchan,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,Nuclei wv1,0.883,0.767
+Cmpd 3,EC20,family,size/shape,size/shape,size/shape,size/shape,size/shape,size/shape,0.829,0.429
+Cmpd 3,EC50,object,Cells,Nuclei,Nuclei,Cells,Nuclei,Nuclei,0.5,0.5
+Cmpd 3,EC50,channel,wv1,wv1,wv1,wv1,wv1,wv1,0.6,0.1
+Cmpd 3,EC50,objchan,Nuclei wv1,Nuclei wv1,Nuclei wv1,Cells wv5,Nuclei wv1,Nuclei wv1,0.683,0.367
+Cmpd 3,EC50,family,background,texture,texture,background,size/shape,size/shape,0.143,0.143
+Cmpd 3,EC90,object,Cells,Cells,Cells,Cells,Cells,Cells,1.0,1.0
+Cmpd 3,EC90,channel,wv4,wv4,wv4,wv4,wv4,wv4,0.8,0.2
+Cmpd 3,EC90,objchan,Cells wv4,Cells wv4,Cells wv4,Cells wv4,Cells wv4,Cells wv4,0.65,0.167
+Cmpd 3,EC90,family,background,texture,texture,background,intensity,intensity,0.143,0.143

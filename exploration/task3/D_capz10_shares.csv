@@ -1,0 +1,65 @@
+﻿compound,level,set,dimension,top_uncapped,share,top_capped10,share_capped,second_capped,share2_capped
+Piperine,EC50,ALL108,objchan,Nuclei wv1,0.399,Cells wv4,0.25,Nuclei wv1,0.228
+Piperine,EC50,ALL108,channel,wv1,0.399,wv4,0.297,wv1,0.228
+Piperine,EC50,ALL108,object,Cells,0.521,Cells,0.589,Nuclei,0.363
+Piperine,EC50,ALL108,family,background,0.38,texture,0.358,background,0.285
+Piperine,EC50,NoBckg95,objchan,Nuclei wv1,0.634,Nuclei wv1,0.301,Cells wv4,0.261
+Piperine,EC50,NoBckg95,channel,wv1,0.634,wv4,0.328,wv1,0.301
+Piperine,EC50,NoBckg95,object,Nuclei,0.73,Nuclei,0.49,Cells,0.444
+Piperine,EC50,NoBckg95,family,size/shape,0.467,texture,0.501,intensity,0.299
+Cmpd 1,EC50,ALL108,objchan,Nuclei wv1,0.322,Cells wv4,0.297,Nuclei wv1,0.181
+Cmpd 1,EC50,ALL108,channel,wv4,0.349,wv4,0.424,wv3,0.187
+Cmpd 1,EC50,ALL108,object,Cells,0.56,Cells,0.599,Nuclei,0.275
+Cmpd 1,EC50,ALL108,family,background,0.374,texture,0.429,background,0.279
+Cmpd 1,EC50,NoBckg95,objchan,Nuclei wv1,0.507,Cells wv4,0.326,Nuclei wv1,0.241
+Cmpd 1,EC50,NoBckg95,channel,wv1,0.507,wv4,0.501,wv1,0.241
+Cmpd 1,EC50,NoBckg95,object,Nuclei,0.587,Cells,0.454,Nuclei,0.37
+Cmpd 1,EC50,NoBckg95,family,texture,0.456,texture,0.595,intensity,0.203
+Cmpd 2,EC50,ALL108,objchan,Nuclei wv1,0.58,Nuclei wv1,0.284,Cells wv3,0.171
+Cmpd 2,EC50,ALL108,channel,wv1,0.58,wv1,0.284,wv2,0.203
+Cmpd 2,EC50,ALL108,object,Nuclei,0.644,Cells,0.466,Nuclei,0.464
+Cmpd 2,EC50,ALL108,family,size/shape,0.409,texture,0.419,background,0.22
+Cmpd 2,EC50,NoBckg95,objchan,Nuclei wv1,0.741,Nuclei wv1,0.308,Cells wv4,0.161
+Cmpd 2,EC50,NoBckg95,channel,wv1,0.741,wv1,0.308,wv4,0.251
+Cmpd 2,EC50,NoBckg95,object,Nuclei,0.827,Nuclei,0.54,Cells,0.371
+Cmpd 2,EC50,NoBckg95,family,size/shape,0.549,texture,0.537,intensity,0.266
+Cmpd 3,EC50,ALL108,objchan,Nuclei wv1,0.256,Nuclei wv1,0.206,Cells wv3,0.186
+Cmpd 3,EC50,ALL108,channel,wv1,0.256,wv3,0.247,wv4,0.241
+Cmpd 3,EC50,ALL108,object,Cells,0.612,Cells,0.543,Nuclei,0.388
+Cmpd 3,EC50,ALL108,family,background,0.484,intensity,0.361,texture,0.355
+Cmpd 3,EC50,NoBckg95,objchan,Nuclei wv1,0.436,Nuclei wv1,0.194,Cells wv3,0.169
+Cmpd 3,EC50,NoBckg95,channel,wv1,0.436,wv2,0.255,wv4,0.249
+Cmpd 3,EC50,NoBckg95,object,Nuclei,0.642,Cells,0.502,Nuclei,0.415
+Cmpd 3,EC50,NoBckg95,family,texture,0.376,intensity,0.438,texture,0.43
+Piperine,EC90,ALL108,objchan,Cells wv4,0.441,Cells wv4,0.264,Nuclei wv1,0.209
+Piperine,EC90,ALL108,channel,wv4,0.489,wv4,0.311,wv3,0.241
+Piperine,EC90,ALL108,object,Cells,0.644,Cells,0.581,Nuclei,0.372
+Piperine,EC90,ALL108,family,background,0.472,texture,0.389,intensity,0.264
+Piperine,EC90,NoBckg95,objchan,Nuclei wv1,0.497,Cells wv4,0.248,Nuclei wv1,0.222
+Piperine,EC90,NoBckg95,channel,wv1,0.497,wv4,0.31,wv3,0.253
+Piperine,EC90,NoBckg95,object,Nuclei,0.57,Cells,0.505,Nuclei,0.433
+Piperine,EC90,NoBckg95,family,texture,0.376,texture,0.505,intensity,0.342
+Cmpd 1,EC90,ALL108,objchan,Nuclei wv1,0.525,Nuclei wv1,0.304,Cells wv3,0.195
+Cmpd 1,EC90,ALL108,channel,wv1,0.525,wv1,0.304,wv3,0.211
+Cmpd 1,EC90,ALL108,object,Nuclei,0.571,Cells,0.495,Nuclei,0.454
+Cmpd 1,EC90,ALL108,family,background,0.359,texture,0.371,background,0.257
+Cmpd 1,EC90,NoBckg95,objchan,Nuclei wv1,0.778,Nuclei wv1,0.33,Cells wv4,0.15
+Cmpd 1,EC90,NoBckg95,channel,wv1,0.778,wv1,0.33,wv4,0.218
+Cmpd 1,EC90,NoBckg95,object,Nuclei,0.849,Nuclei,0.532,Cells,0.4
+Cmpd 1,EC90,NoBckg95,family,size/shape,0.56,texture,0.5,intensity,0.242
+Cmpd 2,EC90,ALL108,objchan,Nuclei wv1,0.407,Nuclei wv1,0.233,Cells wv3,0.168
+Cmpd 2,EC90,ALL108,channel,wv1,0.407,wv3,0.248,wv2,0.245
+Cmpd 2,EC90,ALL108,object,Nuclei,0.494,Nuclei,0.486,Cells,0.426
+Cmpd 2,EC90,ALL108,family,background,0.503,texture,0.357,intensity,0.281
+Cmpd 2,EC90,NoBckg95,objchan,Nuclei wv1,0.563,Nuclei wv1,0.229,Nuclei wv2,0.157
+Cmpd 2,EC90,NoBckg95,channel,wv1,0.563,wv2,0.254,wv3,0.237
+Cmpd 2,EC90,NoBckg95,object,Nuclei,0.738,Nuclei,0.536,Cells,0.357
+Cmpd 2,EC90,NoBckg95,family,texture,0.415,texture,0.432,intensity,0.34
+Cmpd 3,EC90,ALL108,objchan,Cells wv4,0.282,Cells wv4,0.232,Nuclei wv1,0.187
+Cmpd 3,EC90,ALL108,channel,wv4,0.328,wv4,0.269,wv3,0.221
+Cmpd 3,EC90,ALL108,object,Cells,0.696,Cells,0.567,Nuclei,0.395
+Cmpd 3,EC90,ALL108,family,background,0.454,texture,0.45,intensity,0.287
+Cmpd 3,EC90,NoBckg95,objchan,Cells wv4,0.292,Cells wv4,0.238,Nuclei wv1,0.183
+Cmpd 3,EC90,NoBckg95,channel,wv4,0.376,wv4,0.285,wv2,0.242
+Cmpd 3,EC90,NoBckg95,object,Cells,0.517,Cells,0.507,Nuclei,0.446
+Cmpd 3,EC90,NoBckg95,family,texture,0.514,texture,0.567,intensity,0.361

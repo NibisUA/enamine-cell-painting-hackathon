@@ -1,0 +1,104 @@
+== per condition (RMS of median profile; per-well RMS; bootstrap 90% over wells) ==
+DMSO | vehicle   rms108=0.22 rms95noBckg=0.22 rms107noCount=0.22 wells=[0.9, 1.0, 0.8, 0.7] CI90=[0.2,1.0] breadth=1.19 cells%=[82, 103, 108, 107]
+Piperine | EC20  rms108=2.13 rms95noBckg=2.14 rms107noCount=2.13 wells=[2.3, 2.1, 1.9, 4.0] CI90=[1.8,4.0] breadth=1.45 cells%=[100, 105, 128, 104]
+Piperine | EC50  rms108=6.15 rms95noBckg=5.16 rms107noCount=6.17 wells=[6.0, 6.4, 7.1, 5.5] CI90=[5.7,7.1] breadth=1.68 cells%=[82, 97, 72, 102]
+Piperine | EC90  rms108=13.01 rms95noBckg=10.08 rms107noCount=13.07 wells=[14.2, 11.8, 12.1, 14.0] CI90=[11.8,14.2] breadth=1.84 cells%=[63, 62, 77, 70]
+Cmpd 1 | EC20    rms108=1.30 rms95noBckg=1.35 rms107noCount=1.31 wells=[2.0, 1.5, 8.4, 1.6] CI90=[1.3,4.3] breadth=1.27 cells%=[96, 101, 102, 91]
+Cmpd 1 | EC50    rms108=5.76 rms95noBckg=4.86 rms107noCount=5.78 wells=[5.3, 6.0, 5.9, 6.9] CI90=[5.3,6.9] breadth=1.65 cells%=[79, 94, 113, 70]
+Cmpd 1 | EC90    rms108=11.12 rms95noBckg=9.49 rms107noCount=11.17 wells=[9.9, 11.0, 11.4, 12.0] CI90=[10.4,12.0] breadth=1.84 cells%=[44, 39, 41, 38]
+Cmpd 2 | EC20    rms108=6.81 rms95noBckg=5.45 rms107noCount=6.84 wells=[5.1, 17.3, 10.3, 6.3] CI90=[5.1,17.3] breadth=1.54 cells%=[82, 78, 46, 64]
+Cmpd 2 | EC50    rms108=8.51 rms95noBckg=7.83 rms107noCount=8.54 wells=[8.3, 8.6, 8.7, 8.0] CI90=[8.0,8.7] breadth=1.71 cells%=[37, 46, 39, 60]
+Cmpd 2 | EC90    rms108=17.70 rms95noBckg=13.31 rms107noCount=17.77 wells=[18.5, 21.1, 16.2, 17.6] CI90=[16.7,21.1] breadth=1.70 cells%=[11, 9, 17, 13]
+Cmpd 3 | EC20    rms108=2.01 rms95noBckg=2.01 rms107noCount=2.02 wells=[2.4, 2.0, 2.4, 2.2] CI90=[2.0,2.4] breadth=1.51 cells%=[91, 90, 83, 114]
+Cmpd 3 | EC50    rms108=12.34 rms95noBckg=9.45 rms107noCount=12.39 wells=[11.6, 13.7, 15.7, 10.8] CI90=[10.8,13.7] breadth=1.59 cells%=[49, 43, 41, 52]
+Cmpd 3 | EC90    rms108=7.51 rms95noBckg=5.91 rms107noCount=7.52 wells=[7.3, 7.8, 6.3, 13.0] CI90=[6.7,13.0] breadth=1.39 cells%=[40, 30, 41, 15]
+
+== ranking by EC level, 108 vs without Bckg ==
+EC20: 108 ['Cmpd 2', 'Piperine', 'Cmpd 3', 'Cmpd 1']; no-Bckg ['Cmpd 2', 'Piperine', 'Cmpd 3', 'Cmpd 1']; same=True
+EC50: 108 ['Cmpd 3', 'Cmpd 2', 'Piperine', 'Cmpd 1']; no-Bckg ['Cmpd 3', 'Cmpd 2', 'Piperine', 'Cmpd 1']; same=True
+EC90: 108 ['Cmpd 2', 'Piperine', 'Cmpd 1', 'Cmpd 3']; no-Bckg ['Cmpd 2', 'Piperine', 'Cmpd 1', 'Cmpd 3']; same=True
+max relative change of profile RMS without Bckg (treatments): 24.8%
+
+== clip |z|>40: 15 of 1296 (1.2%), by cond {'Piperine | EC90': 3, 'Cmpd 1 | EC90': 2, 'Cmpd 2 | EC50': 1, 'Cmpd 2 | EC90': 5, 'Cmpd 3 | EC50': 4}; max 87.5; |z|>10: 138 (10.6%); |z|>2: 708 (55%)
+linear clip +-10 would clip 138 (10.6%)
+linear clip +-20 would clip 53 (4.1%)
+  clipped: Piperine | EC90 Nuclei Area wv1 z=-53.4
+  clipped: Piperine | EC90 Cells Cell/Bckg Intensity wv3 z=47.2
+  clipped: Piperine | EC90 Cells Cell/Bckg Intensity wv4 z=72.7
+  clipped: Cmpd 1 | EC90 Nuclei Area wv1 z=-65.7
+  clipped: Cmpd 1 | EC90 Cells Cell/Bckg Intensity wv3 z=53.0
+  clipped: Cmpd 2 | EC50 Nuclei Area wv1 z=-53.9
+  clipped: Cmpd 2 | EC90 Nuclei Area wv1 z=-62.6
+  clipped: Cmpd 2 | EC90 Nuclei Intensity/Global Bckg wv1 z=55.3
+  clipped: Cmpd 2 | EC90 Nuclei Grey Level Non uniformity wv1 z=-57.2
+  clipped: Cmpd 2 | EC90 Cells Cell/Bckg Intensity wv3 z=87.5
+  clipped: Cmpd 2 | EC90 Cells Cell/Bckg Intensity wv4 z=48.7
+  clipped: Cmpd 3 | EC50 Nuclei Area wv1 z=-43.6
+  clipped: Cmpd 3 | EC50 Cells Cell/Bckg Intensity wv3 z=53.2
+  clipped: Cmpd 3 | EC50 Cells Cell/Bckg Intensity wv4 z=46.1
+  clipped: Cmpd 3 | EC50 Cells Total Intensity-Bckg (Cyto) wv5 z=41.1
+
+== cosine: max |cos108 - cos95noBckg| = 0.349
+Piperine | EC20  within-condition median cosine 0.64 (min 0.56); median pearson 0.64
+Piperine | EC50  within-condition median cosine 0.95 (min 0.88); median pearson 0.95
+Piperine | EC90  within-condition median cosine 0.96 (min 0.92); median pearson 0.96
+Cmpd 1 | EC20    within-condition median cosine 0.10 (min -0.16); median pearson 0.09
+Cmpd 1 | EC50    within-condition median cosine 0.89 (min 0.63); median pearson 0.90
+Cmpd 1 | EC90    within-condition median cosine 0.98 (min 0.97); median pearson 0.98
+Cmpd 2 | EC20    within-condition median cosine 0.64 (min 0.36); median pearson 0.62
+Cmpd 2 | EC50    within-condition median cosine 0.96 (min 0.90); median pearson 0.97
+Cmpd 2 | EC90    within-condition median cosine 0.98 (min 0.97); median pearson 0.98
+Cmpd 3 | EC20    within-condition median cosine 0.74 (min 0.45); median pearson 0.75
+Cmpd 3 | EC50    within-condition median cosine 0.83 (min 0.72); median pearson 0.83
+Cmpd 3 | EC90    within-condition median cosine 0.94 (min 0.87); median pearson 0.94
+cosine between conditions (108):
+                 Piper 20 Piper 50 Piper 90 Cmpd  20 Cmpd  50 Cmpd  90 Cmpd  20 Cmpd  50 Cmpd  90 Cmpd  20 Cmpd  50 Cmpd  90
+Piperine | EC20     1.00    0.42    0.28    0.23    0.35    0.36    0.15    0.46    0.04    0.54    0.10   -0.08
+Piperine | EC50     0.42    1.00    0.93    0.30    0.94    0.89    0.91    0.81    0.80    0.87    0.91    0.70
+Piperine | EC90     0.28    0.93    1.00    0.25    0.91    0.79    0.89    0.69    0.78    0.76    0.90    0.78
+Cmpd 1 | EC20       0.23    0.30    0.25    1.00    0.34    0.19    0.48    0.23    0.11    0.52    0.34    0.47
+Cmpd 1 | EC50       0.35    0.94    0.91    0.34    1.00    0.82    0.89    0.75    0.71    0.84    0.85    0.69
+Cmpd 1 | EC90       0.36    0.89    0.79    0.19    0.82    1.00    0.80    0.97    0.85    0.77    0.81    0.63
+Cmpd 2 | EC20       0.15    0.91    0.89    0.48    0.89    0.80    1.00    0.71    0.82    0.83    0.97    0.87
+Cmpd 2 | EC50       0.46    0.81    0.69    0.23    0.75    0.97    0.71    1.00    0.74    0.76    0.71    0.54
+Cmpd 2 | EC90       0.04    0.80    0.78    0.11    0.71    0.85    0.82    0.74    1.00    0.61    0.88    0.76
+Cmpd 3 | EC20       0.54    0.87    0.76    0.52    0.84    0.77    0.83    0.76    0.61    1.00    0.77    0.58
+Cmpd 3 | EC50       0.10    0.91    0.90    0.34    0.85    0.81    0.97    0.71    0.88    0.77    1.00    0.85
+Cmpd 3 | EC90      -0.08    0.70    0.78    0.47    0.69    0.63    0.87    0.54    0.76    0.58    0.85    1.00
+lowest cross-compound cosines: Piperine | EC20 / Cmpd 3 | EC90 -0.08; Piperine | EC20 / Cmpd 2 | EC90 0.04; Piperine | EC20 / Cmpd 3 | EC50 0.10; Cmpd 1 | EC20 / Cmpd 2 | EC90 0.11; Piperine | EC20 / Cmpd 2 | EC20 0.15
+highest cross-compound cosines: Piperine | EC50 / Cmpd 3 | EC50 0.91; Piperine | EC50 / Cmpd 2 | EC20 0.91; Piperine | EC50 / Cmpd 1 | EC50 0.94; Cmpd 1 | EC90 / Cmpd 2 | EC50 0.97; Cmpd 2 | EC20 / Cmpd 3 | EC50 0.97
+cross-compound cos range -0.08..0.97; median 0.76
+
+== PCA (52 wells x 108, centred, unscaled z) var% PC1-4: [56.9, 12.4, 10.7, 7.5]
+share of total centred sum of squares by condition: Cmpd 2 | EC90 26%; Cmpd 2 | EC20 11%; Cmpd 3 | EC50 10%; Piperine | EC90 9%
+PC2: wells with largest share of PC2 variance: O3 64%; H4 13%; L5 3%
+PC1: I3(Cmpd 2 | EC90) 14%; I2(Cmpd 2 | EC90) 10%; I5(Cmpd 2 | EC90) 9%; I4(Cmpd 2 | EC90) 7%; H4(Cmpd 1 | EC20) 4%
+Cmpd 2 EC90 wells carry 39% of PC1 variance
+corr(PC1-2 distance to DMSO, RMS) over 12 conditions: pearson 0.985
+  Piperine | EC20  PC12dist=  10.1 rms= 2.13 ratio=4.74
+  Piperine | EC50  PC12dist=  55.9 rms= 6.15 ratio=9.09
+  Piperine | EC90  PC12dist= 115.3 rms=13.01 ratio=8.86
+  Cmpd 1 | EC20    PC12dist=  18.8 rms= 1.30 ratio=14.41
+  Cmpd 1 | EC50    PC12dist=  46.6 rms= 5.76 ratio=8.10
+  Cmpd 1 | EC90    PC12dist= 101.5 rms=11.12 ratio=9.12
+  Cmpd 2 | EC20    PC12dist=  76.6 rms= 6.81 ratio=11.25
+  Cmpd 2 | EC50    PC12dist=  68.5 rms= 8.51 ratio=8.06
+  Cmpd 2 | EC90    PC12dist= 186.0 rms=17.70 ratio=10.51
+  Cmpd 3 | EC20    PC12dist=  12.8 rms= 2.01 ratio=6.40
+  Cmpd 3 | EC50    PC12dist= 117.2 rms=12.34 ratio=9.50
+  Cmpd 3 | EC90    PC12dist=  74.6 rms= 7.51 ratio=9.93
+spearman(PC1-2 dist, RMS) = 0.937
+PC1-2: Cmpd3 EC50 dist 117.2 vs EC90 74.6
+
+== of 536 treatment cells with |median z|>=3, 536 (100.0%) have >=3 of 4 wells with the same sign
+
+== Cmpd 3 EC90 vs EC50 mean |z| by block ==
+Nuclei wv1 n=23 e20:1.7 e50:4.2 e90:7.7 120:0.8 150:3.6 190:9.9 220:4.4 250:7.7 290:15.5 320:1.6 350:8.5 390:4.7
+Nuclei wv2 n=9 e20:1.4 e50:2.5 e90:5.1 120:0.8 150:1.5 190:4.8 220:5.1 250:3.9 290:11.7 320:1.1 350:8.6 390:5.8
+Nuclei wv3 n=8 e20:1.2 e50:2.7 e90:4.1 120:1.1 150:2.3 190:2.0 220:2.6 250:2.4 290:7.7 320:0.9 350:5.1 390:4.3
+Nuclei wv5 n=6 e20:1.4 e50:2.1 e90:2.8 120:0.8 150:2.8 190:3.9 220:1.3 250:4.1 290:5.6 320:0.4 350:2.7 390:4.5
+Cells wv2 n=11 e20:1.2 e50:3.4 e90:5.4 120:1.0 150:2.5 190:6.1 220:4.8 250:5.4 290:9.5 320:1.1 350:8.7 390:5.6
+Cells wv3 n=21 e20:1.4 e50:3.7 e90:6.5 120:1.0 150:3.3 190:6.6 220:4.4 250:4.8 290:9.9 320:1.1 350:7.5 390:5.3
+Cells wv4 n=13 e20:1.9 e50:6.1 e90:16.8 120:1.6 150:6.8 190:5.5 220:6.5 250:4.2 290:11.3 320:2.0 350:11.2 390:9.4
+Cells wv5 n=6 e20:1.5 e50:3.7 e90:5.0 120:1.2 150:2.9 190:5.8 220:4.7 250:4.7 290:8.7 320:1.1 350:9.4 390:6.4
+Organelles wv4 n=11 e20:1.2 e50:2.2 e90:4.4 120:1.1 150:3.9 190:2.8 220:4.0 250:3.3 290:5.3 320:1.7 350:4.7 390:2.7

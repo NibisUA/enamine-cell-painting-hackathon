@@ -1,0 +1,106 @@
+TABLE A: top-1 / top-2 group share of sum z^2: ALL108 -> NoBckg95
+-- objchan
+Piperine EC90: ALL [Cells wv4 44%, Nuclei wv1 27%]  NoB [Nuclei wv1 50%, Cells wv4 27%]  NoB-NoCount [Nuclei wv1 50%]
+Cmpd 1 EC90: ALL [Nuclei wv1 53%, Cells wv3 25%]  NoB [Nuclei wv1 78%, Cells wv4 7%]  NoB-NoCount [Nuclei wv1 78%]
+Cmpd 2 EC90: ALL [Nuclei wv1 41%, Cells wv3 26%]  NoB [Nuclei wv1 56%, Cells wv4 12%]  NoB-NoCount [Nuclei wv1 56%]
+Cmpd 3 EC90: ALL [Cells wv4 28%, Cells wv3 23%]  NoB [Cells wv4 29%, Nuclei wv1 15%]  NoB-NoCount [Cells wv4 29%]
+Piperine EC50: ALL [Nuclei wv1 40%, Cells wv4 22%]  NoB [Nuclei wv1 63%, Cells wv4 14%]  NoB-NoCount [Nuclei wv1 63%]
+Cmpd 1 EC50: ALL [Nuclei wv1 32%, Cells wv4 28%]  NoB [Nuclei wv1 51%, Cells wv4 22%]  NoB-NoCount [Nuclei wv1 51%]
+Cmpd 2 EC50: ALL [Nuclei wv1 58%, Cells wv3 17%]  NoB [Nuclei wv1 74%, Cells wv4 6%]  NoB-NoCount [Nuclei wv1 74%]
+Cmpd 3 EC50: ALL [Nuclei wv1 26%, Cells wv3 22%]  NoB [Nuclei wv1 44%, Nuclei wv2 15%]  NoB-NoCount [Nuclei wv1 43%]
+Piperine EC20: ALL [Nuclei wv1 44%, Cells wv4 15%]  NoB [Nuclei wv1 47%, Cells wv4 14%]  NoB-NoCount [Nuclei wv1 47%]
+Cmpd 1 EC20: ALL [Cells wv4 25%, Nuclei wv1 20%]  NoB [Cells wv4 26%, Nuclei wv1 21%]  NoB-NoCount [Cells wv4 26%]
+Cmpd 2 EC20: ALL [Nuclei wv1 24%, Cells wv3 24%]  NoB [Nuclei wv1 40%, Nuclei wv2 15%]  NoB-NoCount [Nuclei wv1 40%]
+Cmpd 3 EC20: ALL [Nuclei wv1 50%, Cells wv4 16%]  NoB [Nuclei wv1 56%, Cells wv4 16%]  NoB-NoCount [Nuclei wv1 56%]
+-- channel
+Piperine EC90: ALL [wv4 49%, wv1 27%]  NoB [wv1 50%, wv4 36%]  NoB-NoCount [wv1 50%]
+Cmpd 1 EC90: ALL [wv1 53%, wv3 25%]  NoB [wv1 78%, wv4 8%]  NoB-NoCount [wv1 78%]
+Cmpd 2 EC90: ALL [wv1 41%, wv3 29%]  NoB [wv1 56%, wv2 17%]  NoB-NoCount [wv1 56%]
+Cmpd 3 EC90: ALL [wv4 33%, wv3 26%]  NoB [wv4 38%, wv2 23%]  NoB-NoCount [wv4 38%]
+Piperine EC50: ALL [wv1 40%, wv4 24%]  NoB [wv1 63%, wv4 18%]  NoB-NoCount [wv1 63%]
+Cmpd 1 EC50: ALL [wv4 35%, wv1 32%]  NoB [wv1 51%, wv4 33%]  NoB-NoCount [wv1 51%]
+Cmpd 2 EC50: ALL [wv1 58%, wv3 18%]  NoB [wv1 74%, wv4 10%]  NoB-NoCount [wv1 74%]
+Cmpd 3 EC50: ALL [wv1 26%, wv3 25%]  NoB [wv1 44%, wv2 23%]  NoB-NoCount [wv1 43%]
+Piperine EC20: ALL [wv1 44%, wv4 21%]  NoB [wv1 47%, wv4 21%]  NoB-NoCount [wv1 47%]
+Cmpd 1 EC20: ALL [wv4 37%, wv3 23%]  NoB [wv4 37%, wv3 24%]  NoB-NoCount [wv4 37%]
+Cmpd 2 EC20: ALL [wv3 25%, wv4 25%]  NoB [wv1 40%, wv4 23%]  NoB-NoCount [wv1 40%]
+Cmpd 3 EC20: ALL [wv1 50%, wv4 26%]  NoB [wv1 56%, wv4 26%]  NoB-NoCount [wv1 56%]
+-- object
+Piperine EC90: ALL [Cells 64%, Nuclei 31%]  NoB [Nuclei 57%, Cells 34%]  NoB-NoCount [Nuclei 57%]
+Cmpd 1 EC90: ALL [Nuclei 57%, Cells 42%]  NoB [Nuclei 85%, Cells 13%]  NoB-NoCount [Nuclei 85%]
+Cmpd 2 EC90: ALL [Nuclei 49%, Cells 49%]  NoB [Nuclei 74%, Cells 23%]  NoB-NoCount [Nuclei 74%]
+Cmpd 3 EC90: ALL [Cells 70%, Nuclei 26%]  NoB [Cells 52%, Nuclei 40%]  NoB-NoCount [Cells 52%]
+Piperine EC50: ALL [Cells 52%, Nuclei 46%]  NoB [Nuclei 73%, Cells 24%]  NoB-NoCount [Nuclei 73%]
+Cmpd 1 EC50: ALL [Cells 56%, Nuclei 37%]  NoB [Nuclei 59%, Cells 30%]  NoB-NoCount [Nuclei 59%]
+Cmpd 2 EC50: ALL [Nuclei 64%, Cells 33%]  NoB [Nuclei 83%, Cells 14%]  NoB-NoCount [Nuclei 83%]
+Cmpd 3 EC50: ALL [Cells 61%, Nuclei 36%]  NoB [Nuclei 64%, Cells 31%]  NoB-NoCount [Nuclei 64%]
+Piperine EC20: ALL [Nuclei 58%, Cells 36%]  NoB [Nuclei 63%, Cells 31%]  NoB-NoCount [Nuclei 62%]
+Cmpd 1 EC20: ALL [Cells 56%, Nuclei 33%]  NoB [Cells 53%, Nuclei 35%]  NoB-NoCount [Cells 53%]
+Cmpd 2 EC20: ALL [Cells 61%, Nuclei 34%]  NoB [Nuclei 59%, Cells 33%]  NoB-NoCount [Nuclei 59%]
+Cmpd 3 EC20: ALL [Nuclei 58%, Cells 33%]  NoB [Nuclei 65%, Cells 25%]  NoB-NoCount [Nuclei 65%]
+-- family
+Piperine EC90: ALL [background 47%, texture 20%]  NoB [texture 38%, size/shape 32%]  NoB-NoCount [texture 38%]
+Cmpd 1 EC90: ALL [background 36%, size/shape 36%]  NoB [size/shape 56%, texture 35%]  NoB-NoCount [size/shape 56%]
+Cmpd 2 EC90: ALL [background 50%, texture 21%]  NoB [texture 41%, intensity 30%]  NoB-NoCount [texture 42%]
+Cmpd 3 EC90: ALL [background 45%, texture 28%]  NoB [texture 51%, intensity 43%]  NoB-NoCount [texture 52%]
+Piperine EC50: ALL [background 38%, size/shape 29%]  NoB [size/shape 47%, texture 38%]  NoB-NoCount [size/shape 47%]
+Cmpd 1 EC50: ALL [background 37%, texture 29%]  NoB [texture 46%, size/shape 41%]  NoB-NoCount [texture 46%]
+Cmpd 2 EC50: ALL [size/shape 41%, texture 26%]  NoB [size/shape 55%, texture 35%]  NoB-NoCount [size/shape 55%]
+Cmpd 3 EC50: ALL [background 48%, texture 19%]  NoB [texture 38%, intensity 36%]  NoB-NoCount [texture 38%]
+Piperine EC20: ALL [size/shape 46%, texture 26%]  NoB [size/shape 52%, texture 29%]  NoB-NoCount [size/shape 52%]
+Cmpd 1 EC20: ALL [texture 51%, intensity 23%]  NoB [texture 54%, intensity 24%]  NoB-NoCount [texture 54%]
+Cmpd 2 EC20: ALL [background 44%, texture 24%]  NoB [texture 42%, intensity 35%]  NoB-NoCount [texture 43%]
+Cmpd 3 EC20: ALL [size/shape 38%, texture 30%]  NoB [size/shape 43%, texture 34%]  NoB-NoCount [size/shape 43%]
+
+Top-1 changes ALL108 -> NoBckg95 (EC50, EC90 only; 8 conditions):
+  object: top-1 differs in 4/8
+  channel: top-1 differs in 2/8
+  objchan: top-1 differs in 1/8
+  family: top-1 differs in 7/8
+
+Background family share of sum z^2 (ALL108):
+  EC20: Piperine 10% (n_feat 13/108=12%), Cmpd 1 5% (n_feat 13/108=12%), Cmpd 2 44% (n_feat 13/108=12%), Cmpd 3 12% (n_feat 13/108=12%)
+  EC50: Piperine 38% (n_feat 13/108=12%), Cmpd 1 37% (n_feat 13/108=12%), Cmpd 2 25% (n_feat 13/108=12%), Cmpd 3 48% (n_feat 13/108=12%)
+  EC90: Piperine 47% (n_feat 13/108=12%), Cmpd 1 36% (n_feat 13/108=12%), Cmpd 2 50% (n_feat 13/108=12%), Cmpd 3 45% (n_feat 13/108=12%)
+
+Top feature ratio/bckg flags: number of bckg-derived among top10 (ALL108)
+  Piperine EC90: bckg-derived 4/10, of which ratio 2
+  Cmpd 1 EC90: bckg-derived 5/10, of which ratio 3
+  Cmpd 2 EC90: bckg-derived 5/10, of which ratio 3
+  Cmpd 3 EC90: bckg-derived 5/10, of which ratio 3
+  Piperine EC50: bckg-derived 4/10, of which ratio 2
+  Cmpd 1 EC50: bckg-derived 5/10, of which ratio 2
+  Cmpd 2 EC50: bckg-derived 5/10, of which ratio 3
+  Cmpd 3 EC50: bckg-derived 5/10, of which ratio 2
+
+Spearman of objchan shares ALL vs NoBckg (9 groups):
+  Piperine EC50: 0.683
+  Piperine EC90: 0.783
+  Cmpd 1 EC50: 0.733
+  Cmpd 1 EC90: 0.717
+  Cmpd 2 EC50: 0.517
+  Cmpd 2 EC90: 0.7
+  Cmpd 3 EC50: 0.683
+  Cmpd 3 EC90: 0.65
+
+PAIRS (EC90, EC50): cosine ALL / NoB / NoB-NoCount ; pearson NoB ; jaccard top20 NoB ; same-sign in overlap NoB ; spearman objchan shares NoB
+EC20 Piperine vs Cmpd 1: cos 0.229 / 0.268 / 0.268 ; pear 0.296 ; jacc 0.25 ; sign 5/8 ; sp-share 0.833 (Nuclei wv1)
+EC20 Piperine vs Cmpd 2: cos 0.152 / 0.445 / 0.447 ; pear 0.505 ; jacc 0.176 ; sign 6/6 ; sp-share 0.817 (Nuclei wv2)
+EC20 Piperine vs Cmpd 3: cos 0.537 / 0.686 / 0.687 ; pear 0.712 ; jacc 0.29 ; sign 8/9 ; sp-share 0.9 (Nuclei wv1)
+EC50 Piperine vs Cmpd 1: cos 0.94 / 0.909 / 0.909 ; pear 0.909 ; jacc 0.538 ; sign 14/14 ; sp-share 0.833 (Nuclei wv1)
+EC50 Piperine vs Cmpd 2: cos 0.812 / 0.827 / 0.828 ; pear 0.829 ; jacc 0.333 ; sign 9/10 ; sp-share 0.917 (Nuclei wv1)
+EC50 Piperine vs Cmpd 3: cos 0.91 / 0.877 / 0.877 ; pear 0.896 ; jacc 0.481 ; sign 13/13 ; sp-share 0.883 (Nuclei wv1)
+EC90 Piperine vs Cmpd 1: cos 0.792 / 0.81 / 0.81 ; pear 0.817 ; jacc 0.333 ; sign 10/10 ; sp-share 0.733 (Nuclei wv1)
+EC90 Piperine vs Cmpd 2: cos 0.779 / 0.751 / 0.75 ; pear 0.753 ; jacc 0.333 ; sign 10/10 ; sp-share 0.717 (Cells wv4)
+EC90 Piperine vs Cmpd 3: cos 0.781 / 0.683 / 0.683 ; pear 0.695 ; jacc 0.481 ; sign 13/13 ; sp-share 0.833 (Nuclei wv1)
+EC20 Cmpd 1 vs Cmpd 2: cos 0.478 / 0.635 / 0.635 ; pear 0.633 ; jacc 0.333 ; sign 9/10 ; sp-share 0.717 (Nuclei wv1)
+EC20 Cmpd 1 vs Cmpd 3: cos 0.521 / 0.555 / 0.555 ; pear 0.556 ; jacc 0.379 ; sign 11/11 ; sp-share 0.833 (Nuclei wv1)
+EC50 Cmpd 1 vs Cmpd 2: cos 0.747 / 0.745 / 0.745 ; pear 0.749 ; jacc 0.29 ; sign 8/9 ; sp-share 0.75 (Nuclei wv1)
+EC50 Cmpd 1 vs Cmpd 3: cos 0.849 / 0.799 / 0.799 ; pear 0.812 ; jacc 0.379 ; sign 11/11 ; sp-share 0.517 (Nuclei wv2)
+EC90 Cmpd 1 vs Cmpd 2: cos 0.849 / 0.791 / 0.79 ; pear 0.81 ; jacc 0.29 ; sign 9/9 ; sp-share 0.85 (Nuclei wv1)
+EC90 Cmpd 1 vs Cmpd 3: cos 0.632 / 0.436 / 0.434 ; pear 0.474 ; jacc 0.212 ; sign 7/7 ; sp-share 0.933 (Nuclei wv1)
+EC20 Cmpd 2 vs Cmpd 3: cos 0.832 / 0.871 / 0.87 ; pear 0.879 ; jacc 0.379 ; sign 11/11 ; sp-share 0.9 (Nuclei wv1)
+EC50 Cmpd 2 vs Cmpd 3: cos 0.706 / 0.669 / 0.669 ; pear 0.709 ; jacc 0.212 ; sign 6/7 ; sp-share 0.85 (Nuclei wv1)
+EC90 Cmpd 2 vs Cmpd 3: cos 0.757 / 0.593 / 0.592 ; pear 0.593 ; jacc 0.29 ; sign 9/9 ; sp-share 0.9 (Nuclei wv1)
+
+Cmpd 3 EC50 vs EC90 (cos ALL/NoB/NoB-NoCount): [('0.855', '0.749', '0.749')]

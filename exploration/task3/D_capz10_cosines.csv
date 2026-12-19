@@ -1,0 +1,19 @@
+﻿level,A,B,cos_ALL_capped,cos_NoBckg_capped,cos_NoBckg_uncapped
+EC20,Piperine,Cmpd 1,0.232,0.275,0.268
+EC20,Piperine,Cmpd 2,0.15,0.314,0.445
+EC20,Piperine,Cmpd 3,0.492,0.651,0.686
+EC20,Cmpd 1,Cmpd 2,0.622,0.697,0.635
+EC20,Cmpd 1,Cmpd 3,0.533,0.571,0.555
+EC20,Cmpd 2,Cmpd 3,0.813,0.792,0.871
+EC50,Piperine,Cmpd 1,0.893,0.856,0.909
+EC50,Piperine,Cmpd 2,0.672,0.618,0.827
+EC50,Piperine,Cmpd 3,0.793,0.781,0.877
+EC50,Cmpd 1,Cmpd 2,0.602,0.536,0.745
+EC50,Cmpd 1,Cmpd 3,0.712,0.693,0.799
+EC50,Cmpd 2,Cmpd 3,0.516,0.427,0.669
+EC90,Piperine,Cmpd 1,0.8,0.772,0.81
+EC90,Piperine,Cmpd 2,0.73,0.688,0.751
+EC90,Piperine,Cmpd 3,0.784,0.747,0.683
+EC90,Cmpd 1,Cmpd 2,0.694,0.617,0.791
+EC90,Cmpd 1,Cmpd 3,0.636,0.554,0.436
+EC90,Cmpd 2,Cmpd 3,0.733,0.689,0.593
