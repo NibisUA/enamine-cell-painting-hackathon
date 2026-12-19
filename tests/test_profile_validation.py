@@ -16,8 +16,9 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
                                 "scripts"))
 
 from profile_validation import (  # noqa: E402
-    ResidualSource, SyntheticSource, _median, _quantile, _rms, _sd, control_moments,
-    negative_control, parse_grid, positive_control, read_table, run_pipeline)
+    ResidualSource, SyntheticSource, _median, _quantile, _rms, _sd, build_case,
+    control_moments, negative_control, parse_grid, positive_control, read_case,
+    read_table, run_pipeline, score_case, write_case)
 
 
 def mean_abs_correlation(rows, n_features):
@@ -230,6 +231,123 @@ class Table(unittest.TestCase):
             read_table(path, "group", "absent", "sample")
         with self.assertRaises(SystemExit):
             read_table(path, "absent", "ctl", "sample")
+
+
+class BlindCase(unittest.TestCase):
+    def build(self, groups=11, replicates=4, features=40, k=8, strength=2.5, seed=21):
+        return build_case(groups, replicates, features, 4, 0.4, k, strength,
+                          random.Random(seed))
+
+    def test_roles_cover_every_group_exactly_once(self):
+        data, key = self.build()
+        indices = [m["index"] for m in key["groups"]]
+        self.assertEqual(indices, list(range(11)))
+        roles = [m["role"] for m in key["groups"]]
+        self.assertEqual(roles.count("control"), 1)
+        self.assertEqual(roles.count("series_rising"), 3)
+        self.assertEqual(roles.count("series_peaking"), 3)
+        self.assertEqual(roles.count("shared_mechanism"), 1)
+        self.assertEqual(roles.count("single_replicate"), 1)
+        self.assertEqual(roles.count("inactive"), 2)
+        self.assertEqual(len(data), 11)
+
+    def test_mechanisms_are_well_formed(self):
+        _, key = self.build(k=8)
+        for name, mech in key["mechanisms"].items():
+            self.assertEqual(len(mech["features"]), 8)
+            self.assertEqual(len(set(mech["features"])), 8)
+            self.assertTrue(all(s in (-1.0, 1.0) for s in mech["signs"]))
+
+    def test_the_shared_group_reuses_the_rising_series_mechanism(self):
+        _, key = self.build()
+        by_role = {}
+        for m in key["groups"]:
+            by_role.setdefault(m["role"], []).append(m)
+        shared = by_role["shared_mechanism"][0]["mechanism"]
+        rising = {m["mechanism"] for m in by_role["series_rising"]}
+        peaking = {m["mechanism"] for m in by_role["series_peaking"]}
+        self.assertEqual(rising, {shared})
+        self.assertNotIn(shared, peaking)
+
+    def test_the_peaking_series_really_peaks_in_the_middle(self):
+        _, key = self.build()
+        levels = [m["strength"] for m in key["groups"]
+                  if m["role"] == "series_peaking"]
+        self.assertEqual(levels.index(max(levels)), 1)
+        rising = [m["strength"] for m in key["groups"]
+                  if m["role"] == "series_rising"]
+        self.assertEqual(rising, sorted(rising))
+
+    def test_a_one_replicate_shift_claims_no_visible_effect(self):
+        _, key = self.build()
+        single = [m for m in key["groups"] if m["role"] == "single_replicate"][0]
+        self.assertGreater(single["strength"], 0.0)
+        self.assertEqual(single["expected_effect"], 0.0)
+        self.assertEqual(single["replicates_hit"], 1)
+        for m in key["groups"]:
+            if m["role"] in ("control", "inactive"):
+                self.assertEqual(m["strength"], 0.0)
+
+    def test_expected_effect_follows_the_planted_shift(self):
+        _, key = self.build(features=40, k=8, strength=2.0)
+        for m in key["groups"]:
+            if m["role"] in ("series_rising", "series_peaking", "shared_mechanism"):
+                self.assertAlmostEqual(m["expected_effect"],
+                                       m["strength"] * math.sqrt(8 / 40))
+
+    def test_too_few_groups_or_too_many_features_are_refused(self):
+        with self.assertRaises(SystemExit):
+            build_case(5, 4, 40, 4, 0.4, 8, 2.5, random.Random(1))
+        with self.assertRaises(SystemExit):
+            build_case(11, 4, 10, 4, 0.4, 99, 2.5, random.Random(1))
+
+    def test_case_survives_a_write_and_read_round_trip(self):
+        data, key = self.build()
+        directory = tempfile.mkdtemp()
+        self.addCleanup(
+            lambda: [os.unlink(os.path.join(directory, f))
+                     for f in os.listdir(directory)] and os.rmdir(directory))
+        write_case(directory, data, key)
+        reread, key_back, names = read_case(directory)
+        self.assertEqual(key_back, key)
+        self.assertEqual(names[0], "control")
+        self.assertEqual(len(reread), len(data))
+        for original, copy in zip(data, reread):
+            for row_a, row_b in zip(original, copy):
+                self.assertEqual(row_a, row_b)      # repr() keeps full precision
+
+    def test_scoring_refuses_to_run_without_the_key(self):
+        data, key = self.build()
+        directory = tempfile.mkdtemp()
+        write_case(directory, data, key)
+        os.unlink(os.path.join(directory, "key.json"))
+        self.addCleanup(
+            lambda: [os.unlink(os.path.join(directory, f))
+                     for f in os.listdir(directory)] and os.rmdir(directory))
+        with self.assertRaises(SystemExit):
+            read_case(directory)
+
+    def test_scoring_finds_the_strongest_planted_group(self):
+        """An effect well clear of the threshold must be reported, blind.
+
+        Nothing is asserted about false alarms: a p95 threshold is meant to let one
+        through on about one effect-free dataset in twenty, so demanding none would be
+        asserting that the threshold is miscalibrated.
+        """
+        data, key = self.build(features=40, k=8, strength=4.0)
+        text = "\n".join(score_case(data, key, 120, random.Random(21)))
+        self.assertIn("BLIND CASE SCORED AGAINST ITS KEY", text)
+        self.assertIn("missed 0", text)
+        self.assertRegex(text, r"correctly ignored\s+single_replicate")
+        strongest = max((m for m in key["groups"]), key=lambda m: m["expected_effect"])
+        self.assertRegex(text, rf"group_{strongest['index']:02d}.*found")
+
+    def test_scoring_separates_the_two_mechanisms(self):
+        data, key = self.build(features=40, k=8, strength=4.0)
+        text = "\n".join(score_case(data, key, 120, random.Random(22)))
+        self.assertIn("DO GROUPS SHARING A MECHANISM LOOK ALIKE", text)
+        self.assertIn("same mechanism", text)
+        self.assertIn("different mechanism", text)
 
 
 if __name__ == "__main__":

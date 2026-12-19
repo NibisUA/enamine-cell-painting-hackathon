@@ -27,12 +27,25 @@ WHAT IT DOES
   POSITIVE CONTROL  Plant an effect of known size (k features shifted by d true SDs) and
                     check whether the pipeline recovers its magnitude and names the right
                     features. This yields the smallest effect the pipeline can detect.
+  BLIND CASE        Build a dataset whose structure is hidden in a separate answer key:
+                    which groups are active, how strongly, through which features, which
+                    groups share a mechanism, which series rises with level and which
+                    does not, and which group's effect rests on a single replicate.
+                    Analyse it without the key, then score the analysis against it.
+                    Unlike the positive control above, the answer is not available to
+                    the code doing the analysis, so a method that quietly assumes what
+                    it is looking for cannot pass.
 
 RUNNING IT
   Standalone, no input and no services:
       python scripts/profile_validation.py
   It then generates its own matrix locally with the standard library's random module.
   Nothing is fetched and nothing is sent anywhere.
+
+  A blind case, to test the whole workflow rather than one statistic:
+      python scripts/profile_validation.py --make-case cases/01 --seed 7
+      # move cases/01/key.json out of reach, analyse cases/01/table.csv, then:
+      python scripts/profile_validation.py --score cases/01
 
   Shape and noise structure are arguments, never constants, so the same code covers any
   experiment of this form:
@@ -56,7 +69,9 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import math
+import os
 import random
 import sys
 from typing import Sequence
@@ -344,6 +359,300 @@ def estimation_cost(source, n_groups: int, n_replicates: int, reps: int) -> dict
     return out
 
 
+# ---------------------------------------------------------------- blind case
+
+ROLE_NOTES = {
+    "control": "the control group",
+    "series_rising": "part of a series whose strength rises with level",
+    "series_peaking": "part of a series whose strength peaks at the middle level",
+    "shared_mechanism": "the same features as the rising series, at its own strength",
+    "single_replicate": "a strong effect present in one replicate only",
+    "inactive": "no effect at all",
+}
+
+MIN_CASE_GROUPS = 9          # control + 3 + 3 + 1 + 1, before any inactive groups
+
+
+def _cosine(a: Sequence[float], b: Sequence[float]) -> float:
+    na = math.sqrt(sum(x * x for x in a))
+    nb = math.sqrt(sum(x * x for x in b))
+    if na == 0 or nb == 0:
+        return 0.0
+    return sum(x * y for x, y in zip(a, b)) / (na * nb)
+
+
+def build_case(n_groups: int, n_replicates: int, n_features: int, n_factors: int,
+               factor_share: float, k: int, strength: float,
+               rng: random.Random) -> tuple[Grouped, dict]:
+    """Build a dataset whose structure is recorded in a key, not in the data.
+
+    The structure is deliberately a mix of things that are easy to get wrong:
+    a level series that really does rise, another that peaks in the middle, two
+    groups that act through the same features at different strengths, a group whose
+    large effect comes from one replicate, and groups with nothing at all.
+    """
+    if n_groups < MIN_CASE_GROUPS:
+        raise SystemExit(f"a blind case needs at least {MIN_CASE_GROUPS} groups")
+    if k > n_features:
+        raise SystemExit("--case-features cannot exceed the number of features")
+
+    source = SyntheticSource(n_features, n_factors, factor_share, rng)
+    data = source.sample(n_groups, n_replicates)
+    true_sd = source.true_sd
+
+    programs = {}
+    for name in ("mechanism_1", "mechanism_2", "mechanism_3"):
+        picked = rng.sample(range(n_features), k)
+        programs[name] = [(i, rng.choice((-1.0, 1.0))) for i in picked]
+
+    plan: list[tuple[int, str, float, str, str]] = []
+    g = 1
+    for mult in (1, 2, 4):
+        plan.append((g, "mechanism_1", strength * mult, "uniform", "series_rising"))
+        g += 1
+    for mult in (1, 4, 2):
+        plan.append((g, "mechanism_2", strength * mult, "uniform", "series_peaking"))
+        g += 1
+    plan.append((g, "mechanism_1", strength * 3, "uniform", "shared_mechanism"))
+    g += 1
+    plan.append((g, "mechanism_3", strength * 8, "single", "single_replicate"))
+    g += 1
+
+    groups_meta = [{"index": 0, "role": "control", "mechanism": None,
+                    "strength": 0.0, "expected_effect": 0.0, "replicates_hit": 0}]
+    for gi, prog, shift, mode, role in plan:
+        rows = data[gi]
+        hit_rows = rows if mode == "uniform" else [rows[rng.randrange(len(rows))]]
+        for row in hit_rows:
+            for i, sign in programs[prog]:
+                row[i] += sign * shift * true_sd[i]
+        # With the effect in only some replicates the median profile shrinks towards
+        # the ones without it, so the size a profile can show is scaled accordingly.
+        visible = shift * (1.0 if mode == "uniform" else 0.0)
+        groups_meta.append({
+            "index": gi, "role": role, "mechanism": prog, "strength": shift,
+            "expected_effect": visible * math.sqrt(k / n_features),
+            "replicates_hit": len(hit_rows),
+        })
+    for gi in range(g, n_groups):
+        groups_meta.append({"index": gi, "role": "inactive", "mechanism": None,
+                            "strength": 0.0, "expected_effect": 0.0,
+                            "replicates_hit": 0})
+    groups_meta.sort(key=lambda m: m["index"])
+
+    key = {
+        "note": "Answer key. Withhold it until the analysis is finished.",
+        "shape": {"groups": n_groups, "replicates": n_replicates,
+                  "features": n_features},
+        "strength_unit": "true control SDs",
+        "base_strength": strength,
+        "features_per_mechanism": k,
+        "groups": groups_meta,
+        "mechanisms": {name: {"features": [i for i, _ in feats],
+                              "signs": [s for _, s in feats]}
+                       for name, feats in programs.items()},
+        "role_notes": ROLE_NOTES,
+    }
+    return data, key
+
+
+def write_case(directory: str, data: Grouped, key: dict) -> tuple[str, str]:
+    os.makedirs(directory, exist_ok=True)
+    n_features = len(data[0][0])
+    features = [f"feature_{i + 1:03d}" for i in range(n_features)]
+    table_path = os.path.join(directory, "table.csv")
+    with open(table_path, "w", newline="", encoding="utf-8") as fh:
+        writer = csv.writer(fh)
+        writer.writerow(["sample", "group"] + features)
+        for gi, group in enumerate(data):
+            name = "control" if gi == 0 else f"group_{gi:02d}"
+            for ri, row in enumerate(group):
+                writer.writerow([f"{name}_r{ri + 1}", name] +
+                                [repr(x) for x in row])
+    key_path = os.path.join(directory, "key.json")
+    with open(key_path, "w", encoding="utf-8") as fh:
+        json.dump(key, fh, indent=2)
+    return table_path, key_path
+
+
+def read_case(directory: str) -> tuple[Grouped, dict, list[str]]:
+    key_path = os.path.join(directory, "key.json")
+    if not os.path.exists(key_path):
+        raise SystemExit(f"no key at {key_path}; scoring needs it. If it was moved "
+                         f"away for a blind analysis, put it back to score.")
+    with open(key_path, encoding="utf-8") as fh:
+        key = json.load(fh)
+    features, grouped, names = read_table(
+        os.path.join(directory, "table.csv"), "group", "control", "sample")
+    return grouped, key, names
+
+
+def score_case(data: Grouped, key: dict, reps: int, rng: random.Random) -> list[str]:
+    """Run the pipeline on a blind case and mark its answers against the key.
+
+    The threshold is derived from the case's own residuals, exactly as it would be
+    for real measurements, so no part of the key feeds into the analysis.
+    """
+    L: list[str] = []
+    p = L.append
+    n_groups, n_replicates = len(data), len(data[0])
+    n_features = len(data[0][0])
+    meta = {m["index"]: m for m in key["groups"]}
+    k = key["features_per_mechanism"]
+
+    out = run_pipeline(data, separation=True)
+    effect, profiles, spread = out["effect"], out["profiles"], out["spread"]
+
+    source = ResidualSource(data, rng)
+    neg = negative_control(source, n_groups, n_replicates, reps, 0, rng)
+    threshold = _quantile(neg["max_over_groups"], 0.95)
+
+    p("BLIND CASE SCORED AGAINST ITS KEY")
+    p(f"shape: {n_groups} groups x {n_replicates} replicates x {n_features} features")
+    p(f"threshold from the case's own residuals ({reps} draws): {threshold:.2f}")
+    p("")
+
+    p("1. WHICH GROUPS ARE ACTIVE")
+    p("  'planted' is the effect a median profile can show. A group whose shift sits")
+    p("  in one replicate has none: the median is built to discard it, so the right")
+    p("  answer there is to stay quiet, not to report it.")
+    p(f"  {'group':10s}{'reported':>10s}{'planted':>9s}  {'call':19s}{'truth':18s}")
+    hits = misses = false_alarms = quiet = ignored = 0
+    for gi in range(1, n_groups):
+        m = meta[gi]
+        visible = m["expected_effect"] > 0
+        planted_anything = m["strength"] > 0
+        called = effect[gi] > threshold
+        if visible and called:
+            mark = "found"
+            hits += 1
+        elif visible:
+            mark = "MISSED"
+            misses += 1
+        elif called:
+            mark = "FALSE ALARM"
+            false_alarms += 1
+        elif planted_anything:
+            mark = "correctly ignored"
+            ignored += 1
+        else:
+            mark = "correctly quiet"
+            quiet += 1
+        p(f"  {f'group_{gi:02d}':10s}{effect[gi]:10.2f}{m['expected_effect']:9.2f}  "
+          f"{mark:19s}{m['role']:18s}")
+    p(f"  found {hits}, missed {misses}, false alarms {false_alarms}, "
+      f"correctly quiet {quiet}, correctly ignored {ignored}")
+    if false_alarms:
+        p("  A false alarm is the serious failure: the threshold is too loose here.")
+    if misses:
+        p("  A miss at a planted size below the threshold is the detection limit")
+        p("  showing itself, not a fault; check section 6 for the sizes involved.")
+    p("")
+
+    p("2. WHICH FEATURES DRIVE EACH ACTIVE GROUP")
+    p(f"  {'group':10s}{'found':>8s}{'by chance':>11s}  mechanism")
+    for gi in range(1, n_groups):
+        m = meta[gi]
+        if not m["mechanism"] or m["strength"] <= 0:
+            continue
+        planted = set(key["mechanisms"][m["mechanism"]]["features"])
+        profile = profiles[gi]
+        top = sorted(range(n_features), key=lambda i: -abs(profile[i]))[:k]
+        recall = len(set(top) & planted) / k
+        p(f"  {f'group_{gi:02d}':10s}{100 * recall:7.0f}%{100 * k / n_features:10.0f}%"
+          f"  {m['mechanism']}")
+    p(f"  'found' is the share of the mechanism's {k} features among the top {k} by |z|.")
+    p("")
+
+    p("3. DO GROUPS SHARING A MECHANISM LOOK ALIKE")
+    same, different = [], []
+    for a in range(1, n_groups):
+        for b in range(a + 1, n_groups):
+            ma, mb = meta[a]["mechanism"], meta[b]["mechanism"]
+            if not ma or not mb or meta[a]["strength"] <= 0 or meta[b]["strength"] <= 0:
+                continue
+            c = _cosine(profiles[a], profiles[b])
+            (same if ma == mb else different).append(((a, b), c))
+    if same and different:
+        p(f"  same mechanism:      {len(same):2d} pairs, cosine "
+          f"{min(c for _, c in same):+.2f} to {max(c for _, c in same):+.2f}, "
+          f"median {_median([c for _, c in same]):+.2f}")
+        p(f"  different mechanism: {len(different):2d} pairs, cosine "
+          f"{min(c for _, c in different):+.2f} to "
+          f"{max(c for _, c in different):+.2f}, "
+          f"median {_median([c for _, c in different]):+.2f}")
+        worst_same = min(c for _, c in same)
+        best_other = max(c for _, c in different)
+        if worst_same > best_other:
+            p("  VERDICT: every same-mechanism pair is more alike than every other")
+            p("  pair, so similarity separates mechanisms cleanly on this case.")
+        else:
+            overlap = [f"group_{a:02d}/group_{b:02d}" for (a, b), c in different
+                       if c >= worst_same]
+            p(f"  VERDICT: the ranges overlap. Pairs with different mechanisms that")
+            p(f"  look at least as alike as the weakest matching pair: "
+              f"{', '.join(overlap)}.")
+            p("  Similarity alone would not separate mechanisms here.")
+    p("")
+
+    p("4. DOES THE REPORTED SERIES MATCH THE PLANTED ONE")
+    by_role: dict[str, list[int]] = {}
+    for gi in range(1, n_groups):
+        by_role.setdefault(meta[gi]["role"], []).append(gi)
+    for role in ("series_rising", "series_peaking"):
+        members = sorted(by_role.get(role, []))
+        if len(members) < 2:
+            continue
+        reported = [effect[gi] for gi in members]
+        planted = [meta[gi]["strength"] for gi in members]
+        order_ok = ([sorted(reported).index(v) for v in reported] ==
+                    [sorted(planted).index(v) for v in planted])
+        shape = " < ".join(f"{v:.2f}" for v in reported)
+        p(f"  {role:16s} planted {' < '.join(f'{v:.1f}' for v in planted)} SDs")
+        p(f"  {'':16s} reported {shape}")
+        p(f"  {'':16s} order of levels recovered: {'yes' if order_ok else 'NO'}")
+        peak_reported = members[reported.index(max(reported))]
+        peak_planted = members[planted.index(max(planted))]
+        p(f"  {'':16s} strongest level: reported group_{peak_reported:02d}, "
+          f"planted group_{peak_planted:02d}"
+          f"{'' if peak_reported == peak_planted else '  <-- wrong'}")
+    p("  A series that peaks in the middle is the useful case: a method that assumes")
+    p("  effects rise with level will force it into the wrong shape.")
+    p("")
+
+    p("5. IS THE ONE-REPLICATE GROUP RECOGNISED AS UNSTABLE")
+    unstable = by_role.get("single_replicate", [])
+    if unstable:
+        gi = unstable[0]
+        others = [spread[j] for j in range(1, n_groups)
+                  if j != gi and meta[j]["strength"] > 0]
+        p(f"  group_{gi:02d}: effect {effect[gi]:.2f}, replicate spread "
+          f"{spread[gi]:.1f}")
+        if others:
+            p(f"  other active groups: spread {min(others):.1f} to {max(others):.1f}")
+            flagged = spread[gi] > max(others)
+            p(f"  VERDICT: its replicates disagree more than any other active group's: "
+              f"{'yes' if flagged else 'NO'}")
+            if not flagged:
+                p("  Spread alone does not expose it here; a per-replicate look would.")
+        p("  Its effect sits in one replicate of "
+          f"{n_replicates}, so a median profile mostly discards it. If the pipeline")
+        p("  reports a large effect for it anyway, that effect is an artefact of one")
+        p("  replicate and must not be read as a property of the group.")
+    p("")
+
+    p("6. HOW REPORTED SIZE COMPARES WITH PLANTED SIZE")
+    pairs = [(meta[gi]["expected_effect"], effect[gi]) for gi in range(1, n_groups)
+             if meta[gi]["expected_effect"] > 0]
+    if pairs:
+        ratios = [r / e for e, r in pairs]
+        p(f"  reported / planted over {len(pairs)} groups with a visible effect: "
+          f"{min(ratios):.2f} to {max(ratios):.2f}, median {_median(ratios):.2f}")
+        p("  Above 1 is the expected bias from estimating the control SD on a few")
+        p("  replicates; it is not a sign that the case was built wrongly.")
+    return L
+
+
 # ---------------------------------------------------------------- input table
 
 def read_table(path: str, group_column: str, control_group: str,
@@ -502,8 +811,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         description="Validate a replicate-profile effect-size pipeline against "
                     "random data. Runs standalone with no input.",
         formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--groups", type=int, default=8,
-                    help="groups including the control (default 8)")
+    ap.add_argument("--groups", type=int, default=10,
+                    help="groups including the control (default 10)")
     ap.add_argument("--replicates", type=int, default=4,
                     help="replicates per group (default 4)")
     ap.add_argument("--features", type=int, default=60,
@@ -534,6 +843,15 @@ def main(argv: Sequence[str] | None = None) -> int:
                     help="a non-feature identifier column to ignore")
     ap.add_argument("--observed", action="append", default=None, metavar="NAME:VALUE",
                     help="an effect size to place against the threshold, repeatable")
+    ap.add_argument("--make-case", metavar="DIR",
+                    help="write a blind case: table.csv plus a separate key.json")
+    ap.add_argument("--score", metavar="DIR",
+                    help="score a blind case in DIR against its key")
+    ap.add_argument("--case-features", type=int, default=20,
+                    help="features per mechanism in a blind case (default 20)")
+    ap.add_argument("--case-strength", type=float, default=2.5,
+                    help="base shift of a blind case in true control SDs; levels are "
+                         "1x, 2x and 4x of it (default 2.5)")
     ap.add_argument("--out", help="write the report to this file as well")
     args = ap.parse_args(argv)
 
@@ -546,6 +864,29 @@ def main(argv: Sequence[str] | None = None) -> int:
               "the noise floor will be very high.", file=sys.stderr)
 
     rng = random.Random(args.seed)
+
+    if args.make_case and args.score:
+        raise SystemExit("--make-case and --score are separate steps; run one at a time")
+
+    if args.make_case:
+        data, key = build_case(args.groups, args.replicates, args.features,
+                               args.factors, args.factor_share, args.case_features,
+                               args.case_strength, rng)
+        table_path, key_path = write_case(args.make_case, data, key)
+        print(f"data: {table_path}")
+        print(f"key:  {key_path}")
+        print("Move the key out of reach before analysing, then score with --score.")
+        return 0
+
+    if args.score:
+        data, key, _ = read_case(args.score)
+        text = "\n".join(score_case(data, key, args.reps, rng))
+        print(text)
+        if args.out:
+            with open(args.out, "w", encoding="utf-8") as fh:
+                fh.write(text + "\n")
+        return 0
+
     grid = parse_grid(args.plant) if args.plant else [
         (1, 20), (2, 20), (3, 20), (5, 5), (5, 20), (10, 5)]
 
