@@ -170,8 +170,8 @@ function sec2(){
 
 /* ---------- section 3 ---------- */
 const DIMS={o:{name:'Об’єкт',key:f=>f.o,groups:['Nuclei','Cells','Organelles']},
-  c:{name:'Канал†',key:f=>f.c,groups:['wv1','wv2','wv3','wv4','wv5']},
-  oc:{name:'Об’єкт × канал†',key:f=>f.o+' '+f.c,groups:['Nuclei wv1','Nuclei wv2','Nuclei wv3','Nuclei wv5','Cells wv2','Cells wv3','Cells wv4','Cells wv5','Organelles wv4']},
+  c:{name:'Канал',key:f=>f.c,groups:['wv1','wv2','wv3','wv4','wv5']},
+  oc:{name:'Об’єкт × канал',key:f=>f.o+' '+f.c,groups:['Nuclei wv1','Nuclei wv2','Nuclei wv3','Nuclei wv5','Cells wv2','Cells wv3','Cells wv4','Cells wv5','Organelles wv4']},
   fam:{name:'Тип міри',key:f=>f.fam,groups:FAMS}};
 function groupStats(ci,m,dim){const g={};DIMS[dim].groups.forEach(k=>g[k]={ss:0,n:0});let tot=0;
   for(const j of m){const f=FT[j];const k=DIMS[dim].key(f);const q=PROF[ci][j]**2;g[k].ss+=q;g[k].n++;tot+=q}
@@ -181,7 +181,7 @@ function sec3matrix(){
   const dim=S.dim,groups=DIMS[dim].groups;const val=o=>S.mode==='share'?o.sh:o.en;
   const bothSame=m.length===mnb.length;
   const g0=groupStats(0,m,dim);
-  let h=`<table class="mtx"><thead><tr><th style="text-align:left">Умова</th>${groups.map(k=>{const lab=dim==='c'?`${k}<br><span class="small">${WV[k]}†</span>`:dim==='fam'?FAMN[k]:k;return `<th>${lab}<br><span class="small">n=${g0[k].n}</span></th>`}).join('')}</tr></thead><tbody>`;
+  let h=`<table class="mtx"><thead><tr><th style="text-align:left">Умова</th>${groups.map(k=>{const lab=dim==='c'?`${k}<br><span class="small">${WV[k]}</span>`:dim==='fam'?FAMN[k]:k;return `<th>${lab}<br><span class="small">n=${g0[k].n}</span></th>`}).join('')}</tr></thead><tbody>`;
   let flips=0,fl=[];
   for(let i=1;i<NC;i++){const a=groupStats(i,m,dim),b=groupStats(i,mnb,dim);
     const top=k=>groups.reduce((q,x)=>val(k[x])>val(k[q])?x:q,groups[0]);const ta=top(a),tb=top(b);if(ta!==tb){flips++;fl.push(cname(CONDS[i]))}
@@ -197,7 +197,7 @@ function sec3matrix(){
 function sec3tb(){
   const rows=D.tiebreak.filter(r=>r[0]===S.tbset);const dims=['object','channel','objchan','family'];
   const keys=[];rows.forEach(r=>{const k=r[2]+'|'+r[1];if(!keys.includes(k))keys.push(k)});
-  let h=`<table><thead><tr><th>Умова</th>${['Об’єкт','Канал†','Об’єкт×канал†','Тип міри'].map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>`;
+  let h=`<table><thead><tr><th>Умова</th>${['Об’єкт','Канал','Об’єкт×канал','Тип міри'].map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>`;
   keys.forEach(k=>{const [c,l]=k.split('|');h+=`<tr><td class="cn">${mkSvg(c,5)} ${c} ${l}</td>`+dims.map(d=>{const r=rows.find(x=>x[2]===c&&x[1]===l&&x[3]===d);const f=r[5]/r[6];return `<td>${esc(r[4])}: <b class="${f>=.8?'ok':'bad'}">${r[5]}/${r[6]}</b></td>`}).join('')+'</tr>'});
   $('#tb3').innerHTML=h+'</tbody></table><p class="small">«група: n/32» — у скількох із 32 порядків відбору найвища група лишається тією самою (зелений ≥80%, помаранчевий &lt;80%). EC20 команда цим не перевіряла.</p>';
 }
@@ -214,7 +214,7 @@ function sec3table(){
   rows.sort((a,b)=>{let r;if(k==='name')r=a.f.n.localeCompare(b.f.n);else if(k==='z')r=a.z-b.z;else if(k==='sh')r=(a.sh||0)-(b.sh||0);else r=a.abs-b.abs;return (r||a.j-b.j)*d});
   const mxz=Math.max(1e-9,...rows.map(r=>r.abs));
   const ar=kk=>S.sort.k===kk?(S.sort.d<0?' \u25BC':' \u25B2'):'';
-  let h=`<thead><tr><th class="sortable" data-k="name">Ознака${ar('name')}</th><th>Об’єкт · канал†</th><th>Тип</th><th>Прапорці</th><th class="sortable num" data-k="z">z (медіана 4 лунок)${ar('z')}</th><th class="sortable num" data-k="abs">|z|${ar('abs')}</th><th class="sortable num" data-k="sh" title="частка Σz² профілю на поточному наборі">частка Σz²${ar('sh')}</th><th>лунки (z)</th></tr></thead><tbody>`;
+  let h=`<thead><tr><th class="sortable" data-k="name">Ознака${ar('name')}</th><th>Об’єкт · канал</th><th>Тип</th><th>Прапорці</th><th class="sortable num" data-k="z">z (медіана 4 лунок)${ar('z')}</th><th class="sortable num" data-k="abs">|z|${ar('abs')}</th><th class="sortable num" data-k="sh" title="частка Σz² профілю на поточному наборі">частка Σz²${ar('sh')}</th><th>лунки (z)</th></tr></thead><tbody>`;
   rows.forEach(r=>{const f=r.f;const wm=Math.max(1e-9,...r.w.map(Math.abs));const bw=Math.round(80*r.abs/mxz);
     const col=r.z<0?'var(--neg)':'var(--pos)';
     const dots=r.w.map((v,q)=>{const x=45+45*v/wm;return `<circle cx="${x}" cy="8" r="3" fill="${col}" stroke="var(--panel)"/>`}).join('');
@@ -336,10 +336,10 @@ function sec5(){
 function hmCell(k,j,e){const r=HM.rows[k],f=FT[j],z=r.v[j];
   const cur=$('#hmcur');cur.setAttribute('x',HM.cx[j]-.5);cur.setAttribute('y',HM.ry[k]-.2);cur.style.display='';
   const fl=[f.bk?'Bckg-похідна':'',f.br?'відношення до фону':f.ra?'відношення':'',f.cnt?'Nuclei Count (життєздатність)':''].filter(Boolean).join(', ');
-  const txt=`${r.lab} × ${f.n}: z = ${sg(z,2)}${Math.abs(z)>clipOf()?' (за обрізкою шкали)':''} · ${f.o} ${f.c}† · ${FAMN[f.fam]}${fl?' · '+fl:''}`;
+  const txt=`${r.lab} × ${f.n}: z = ${sg(z,2)}${Math.abs(z)>clipOf()?' (за обрізкою шкали)':''} · ${f.o} ${f.c} · ${FAMN[f.fam]}${fl?' · '+fl:''}`;
   $('#hmread').textContent=txt;
   if(e){let ex='';if(HM.rows[k].ci!==undefined&&S.hmrows==='c'){ex='<br>лунки: '+CONDS[r.ci].wells.map(w=>w+' '+sg(ZW[w][j],1)).join(', ')}
-    showTip(`<b>${esc(f.n)}</b><br>${esc(r.lab)}: <b>z = ${sg(z,2)}</b>${ex}<br>${f.o} ${f.c}† · ${FAMN[f.fam]}${fl?'<br>'+esc(fl):''}`,e)}}
+    showTip(`<b>${esc(f.n)}</b><br>${esc(r.lab)}: <b>z = ${sg(z,2)}</b>${ex}<br>${f.o} ${f.c} · ${FAMN[f.fam]}${fl?'<br>'+esc(fl):''}`,e)}}
 function sec5init(){
   const svg=$('#hm');
   svg.onmousemove=e=>{const t=e.target;if(t.dataset&&t.dataset.r!==undefined){HM.k=+t.dataset.r;HM.j=+t.dataset.c;hmCell(HM.k,HM.j,e)}else hideTip()};
@@ -360,7 +360,7 @@ function plate(){
   let h='<h3>Розкладка (з main_plate_map_verified.csv)</h3><table class="plate"><thead><tr><th></th>'+cols.map(c=>`<th style="position:static;text-align:center">${c}</th>`).join('')+'</tr></thead><tbody>';
   rows.forEach(r=>{h+=`<tr><th style="position:static">${r}</th>`+cols.map(c=>{const w=r+c;const cd=cell[w];if(!cd)return '<td class="small">\u2014</td>';
     return `<td style="border-left:5px solid ${CV[cd.comp]}" title="${w}: ${esc(cname(cd))}">${mkSvg(cd.comp,4)} ${cd.comp==='DMSO'?'DMSO':esc(cd.comp.replace('Cmpd ','C').replace('Piperine','Pip')+' '+cd.lvl.slice(2))}</td>`}).join('')+'</tr>'});
-  $('#plate').innerHTML=h+'</tbody></table><p class="small">Ряд K порожній. Кожна умова займає рівно один ряд, DMSO — лише ряд B. Позначення: Pip = Piperine, C1 = Cmpd 1 тощо; число = рівень (20/50/90) EC.</p>';
+  $('#plate').innerHTML=h+'</tbody></table><p class="small">Ряд K порожній: EC20 для Cmpd 2 винесено в ряд O (так в офіційному описі). Кожна умова займає рівно один ряд, DMSO — лише ряд B. Позначення: Pip = Piperine, C1 = Cmpd 1 тощо; число = рівень (20/50/90) EC.</p>';
   $('#plr').innerHTML=`<h3>Що з цього випливає</h3>
   <p><b>Ряд і доза — одна й та сама змінна</b> (кожна умова в одному ряду), тож ефект ряду <b>принципово не вимірюваний</b>. Контролі стоять лише в ряду B, тому будь-яка систематика, залежна від ряду, z-оцінкою не знімається — для жодної сполуки.</p>
   <p>Стовпці 2–5 повністю схрещені з умовами, тому <b>ефект стовпця перевірено</b> перестановками (2000, seed 11) на залишках після вилучення середнього умови:</p>

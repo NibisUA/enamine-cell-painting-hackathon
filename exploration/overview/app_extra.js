@@ -41,7 +41,7 @@ function steps(){
 function axes(){
   const a=E.axes,obj=a.objects,ch=a.channels;
   let h='<table class="mtx"><thead><tr><th style="text-align:left">Об’єкт</th>'
-    +ch.map(c=>`<th>${esc(c)}<br><span class="small">${esc(a.dyes[c]||'?')}†</span></th>`).join('')
+    +ch.map(c=>`<th>${esc(c)}<br><span class="small">${esc(a.dyes[c]||'?')}</span></th>`).join('')
     +'<th>разом</th></tr></thead><tbody>';
   obj.forEach(o=>{
     let tot=0;

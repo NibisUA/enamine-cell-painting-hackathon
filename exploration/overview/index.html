@@ -128,7 +128,7 @@ footer{margin-top:24px;color:var(--muted);font-size:12.5px}
 <div class="cav" role="note">
   <div><b>Технічні повтори.</b> 4 лунки на умову — технічні повтори, не незалежні біологічні експерименти. Усі «розкиди» та інтервали — про технічну, а не біологічну впевненість.</div>
   <div><b>EC20/50/90 — рівні ефекту, не однакові мкМ.</b> Тому доза ніде не відкладена на числовій чи логарифмічній осі концентрації, лише як три категорії.</div>
-  <div><b>wv1–wv5 → барвник — припущення команди, не підтверджене.</b> Використано: wv1 ДНК, wv2 ЕР, wv3 ядерця, wv4 мембрана/Гольджі, wv5 мітохондрії. Офіційний PDF не звірено; скрізь позначено †.</div>
+  <div><b>wv1–wv5 → барвник: звірено з офіційним описом завдання.</b> wv1 ДНК, wv2 ендоплазматичний ретикулум, wv3 ядерця й РНК, wv4 плазматична мембрана з апаратом Гольджі та актиновим цитоскелетом, wv5 мітохондрії. Сегментацію клітин виконано по каналу wv3.</div>
 </div>
 
 <div class="scheme" id="scheme"></div>
@@ -139,7 +139,7 @@ footer{margin-top:24px;color:var(--muted);font-size:12.5px}
   <p>Клацніть крок, щоб розгорнути: що на вході, як саме, де лежить код, що на виході й що з цим не так. Кожен крок має рядок «перевірка» — це або незалежне відтворення, або межа, про яку треба пам’ятати далі.</p>
   <div id="steps"></div>
   <h3>Осі ознак: об’єкт × канал</h3>
-  <p>Об’єкт і канал — дві незалежні осі: одна структура міряється в кількох каналах. Числа — скільки зі 108 відібраних ознак припадає на пару; пораховано з назв самих ознак, не з рисунка. <b>Підписи барвників — припущення команди†</b>, за офіційним PDF не звірені.</p>
+  <p>Об’єкт і канал — дві незалежні осі: одна структура міряється в кількох каналах. Числа — скільки зі 108 відібраних ознак припадає на пару; пораховано з назв самих ознак, не з рисунка. <b>Підписи барвників звірені з офіційним описом завдання</b>, як і сам набір пар: Nuclei має wv1, wv2, wv3, wv5; Cells — wv2, wv3, wv4, wv5; Organelles — лише wv4.</p>
   <div class="tw" id="axes"></div>
   <div class="note"><b>Organelles існує лише в одному каналі (wv4).</b> Тому будь-який висновок «про органели» тримається на одному каналі, і якщо припущення про барвник хибне, він хибний цілком. <code>Nuclei Count</code> входить у wv1, але це життєздатність, а не морфологія.</div>
 </section>
@@ -194,7 +194,7 @@ footer{margin-top:24px;color:var(--muted);font-size:12.5px}
   </div>
   <div class="tw" id="m3"></div>
   <p class="small" id="f3"></p>
-  <p class="small">† wv→барвник — припущення команди (wv1 ДНК, wv2 ЕР, wv3 ядерця, wv4 мембрана/Гольджі, wv5 мітохондрії), офіційним PDF не підтверджене.</p>
+  <p class="small">Канали за офіційним описом: wv1 ДНК, wv2 ЕР, wv3 ядерця й РНК, wv4 мембрана, Гольджі й актин, wv5 мітохондрії (позначення JUMP: DNA, ER, RNA, AGP, Mito).</p>
 
   <h3>Наскільки стабільна «найвища група» при іншому порядку відбору ознак</h3>
   <p class="small">Команда повторила жадібне видалення корельованих дублів у 32 порядках (початковий, зворотний, 30 випадкових) і дивилась, у скількох збігається найвища група. Це готова таблиця (не перераховується тут, бо потребує 238 ознак).</p>
@@ -205,7 +205,7 @@ footer{margin-top:24px;color:var(--muted);font-size:12.5px}
   <div class="ctl">
     <label>Умова <select id="cond3"></select></label>
     <label>Об’єкт <select id="fo"><option value="">усі</option><option>Nuclei</option><option>Cells</option><option>Organelles</option></select></label>
-    <label>Канал† <select id="fc"><option value="">усі</option><option>wv1</option><option>wv2</option><option>wv3</option><option>wv4</option><option>wv5</option></select></label>
+    <label>Канал <select id="fc"><option value="">усі</option><option>wv1</option><option>wv2</option><option>wv3</option><option>wv4</option><option>wv5</option></select></label>
     <label>Тип міри <select id="ff"></select></label>
     <label>Прапорці <select id="fb"><option value="">усі</option><option value="bk">лише Bckg-похідні</option><option value="nobk">без Bckg</option><option value="ra">лише відношення (ratio)</option><option value="br">лише відношення до фону</option></select></label>
     <label>|z| ≥ <input type="number" id="fz" value="0" min="0" step="0.5" style="width:70px"></label>
@@ -335,7 +335,7 @@ footer{margin-top:24px;color:var(--muted);font-size:12.5px}
     <li>Усе залежить від відібраних 108 ознак із 238. Інший вибір із корельованої пари зсуває RMS до ≈20%; ранжування сполук усередині EC-рівня зазвичай зберігається, <b>глобальне ранжування змішаних доз — ні</b>; «найвища група» структури інколи змінюється (розділ 3).</li>
     <li>EC-рівні взято з окремого тесту життєздатності. <b>Той самий EC-рівень ≠ та сама мкМ-доза</b> для різних сполук.</li>
     <li>Частину ознак визначає щільність клітин; велика відстань від контролю сама по собі не доводить специфічного механізму, особливо де втрачено 60–90% клітин. Ознаки з Bckg та відношення до фону особливо чутливі до цього.</li>
-    <li>Відповідність wv1–wv5 → барвник — припущення команди, не підтверджене офіційним PDF.</li>
+    <li>Відповідність wv1–wv5 → барвник звірена з офіційним описом завдання (wv1 DNA, wv2 ER, wv3 RNA, wv4 AGP, wv5 Mito). Самих зображень немає, тож перевірити сегментацію чи якість фарбування неможливо — числа беруться такими, як їх видав IN Carta.</li>
     <li>Доза збігається з рядом планшета; ефект ряду не вимірюваний. Ефект стовпця не виявлено (p = 0.40) з чутливістю ≈1.8 z.</li>
     <li>Cmpd 1–3 — внутрішні сполуки зі прихованими структурами; нумерація довільна. Біологічна інтерпретація — завдання біологів; ця сторінка механізмів не стверджує.</li>
     <li><b>Показаний RMS перебільшує справжній зсув приблизно вдвічі</b> в основному завданні: SD оцінена з 4 контрольних лунок має 3 ступені свободи, і E[σ²/s²] = 3. «RMS 17,7» не означає «17,7 справжніх SD». У бонусі з 11 контрольними лунками накрутка лише ≈1,1×.</li>
@@ -522,8 +522,8 @@ function sec2(){
 
 /* ---------- section 3 ---------- */
 const DIMS={o:{name:'Об’єкт',key:f=>f.o,groups:['Nuclei','Cells','Organelles']},
-  c:{name:'Канал†',key:f=>f.c,groups:['wv1','wv2','wv3','wv4','wv5']},
-  oc:{name:'Об’єкт × канал†',key:f=>f.o+' '+f.c,groups:['Nuclei wv1','Nuclei wv2','Nuclei wv3','Nuclei wv5','Cells wv2','Cells wv3','Cells wv4','Cells wv5','Organelles wv4']},
+  c:{name:'Канал',key:f=>f.c,groups:['wv1','wv2','wv3','wv4','wv5']},
+  oc:{name:'Об’єкт × канал',key:f=>f.o+' '+f.c,groups:['Nuclei wv1','Nuclei wv2','Nuclei wv3','Nuclei wv5','Cells wv2','Cells wv3','Cells wv4','Cells wv5','Organelles wv4']},
   fam:{name:'Тип міри',key:f=>f.fam,groups:FAMS}};
 function groupStats(ci,m,dim){const g={};DIMS[dim].groups.forEach(k=>g[k]={ss:0,n:0});let tot=0;
   for(const j of m){const f=FT[j];const k=DIMS[dim].key(f);const q=PROF[ci][j]**2;g[k].ss+=q;g[k].n++;tot+=q}
@@ -533,7 +533,7 @@ function sec3matrix(){
   const dim=S.dim,groups=DIMS[dim].groups;const val=o=>S.mode==='share'?o.sh:o.en;
   const bothSame=m.length===mnb.length;
   const g0=groupStats(0,m,dim);
-  let h=`<table class="mtx"><thead><tr><th style="text-align:left">Умова</th>${groups.map(k=>{const lab=dim==='c'?`${k}<br><span class="small">${WV[k]}†</span>`:dim==='fam'?FAMN[k]:k;return `<th>${lab}<br><span class="small">n=${g0[k].n}</span></th>`}).join('')}</tr></thead><tbody>`;
+  let h=`<table class="mtx"><thead><tr><th style="text-align:left">Умова</th>${groups.map(k=>{const lab=dim==='c'?`${k}<br><span class="small">${WV[k]}</span>`:dim==='fam'?FAMN[k]:k;return `<th>${lab}<br><span class="small">n=${g0[k].n}</span></th>`}).join('')}</tr></thead><tbody>`;
   let flips=0,fl=[];
   for(let i=1;i<NC;i++){const a=groupStats(i,m,dim),b=groupStats(i,mnb,dim);
     const top=k=>groups.reduce((q,x)=>val(k[x])>val(k[q])?x:q,groups[0]);const ta=top(a),tb=top(b);if(ta!==tb){flips++;fl.push(cname(CONDS[i]))}
@@ -549,7 +549,7 @@ function sec3matrix(){
 function sec3tb(){
   const rows=D.tiebreak.filter(r=>r[0]===S.tbset);const dims=['object','channel','objchan','family'];
   const keys=[];rows.forEach(r=>{const k=r[2]+'|'+r[1];if(!keys.includes(k))keys.push(k)});
-  let h=`<table><thead><tr><th>Умова</th>${['Об’єкт','Канал†','Об’єкт×канал†','Тип міри'].map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>`;
+  let h=`<table><thead><tr><th>Умова</th>${['Об’єкт','Канал','Об’єкт×канал','Тип міри'].map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>`;
   keys.forEach(k=>{const [c,l]=k.split('|');h+=`<tr><td class="cn">${mkSvg(c,5)} ${c} ${l}</td>`+dims.map(d=>{const r=rows.find(x=>x[2]===c&&x[1]===l&&x[3]===d);const f=r[5]/r[6];return `<td>${esc(r[4])}: <b class="${f>=.8?'ok':'bad'}">${r[5]}/${r[6]}</b></td>`}).join('')+'</tr>'});
   $('#tb3').innerHTML=h+'</tbody></table><p class="small">«група: n/32» — у скількох із 32 порядків відбору найвища група лишається тією самою (зелений ≥80%, помаранчевий &lt;80%). EC20 команда цим не перевіряла.</p>';
 }
@@ -566,7 +566,7 @@ function sec3table(){
   rows.sort((a,b)=>{let r;if(k==='name')r=a.f.n.localeCompare(b.f.n);else if(k==='z')r=a.z-b.z;else if(k==='sh')r=(a.sh||0)-(b.sh||0);else r=a.abs-b.abs;return (r||a.j-b.j)*d});
   const mxz=Math.max(1e-9,...rows.map(r=>r.abs));
   const ar=kk=>S.sort.k===kk?(S.sort.d<0?' \u25BC':' \u25B2'):'';
-  let h=`<thead><tr><th class="sortable" data-k="name">Ознака${ar('name')}</th><th>Об’єкт · канал†</th><th>Тип</th><th>Прапорці</th><th class="sortable num" data-k="z">z (медіана 4 лунок)${ar('z')}</th><th class="sortable num" data-k="abs">|z|${ar('abs')}</th><th class="sortable num" data-k="sh" title="частка Σz² профілю на поточному наборі">частка Σz²${ar('sh')}</th><th>лунки (z)</th></tr></thead><tbody>`;
+  let h=`<thead><tr><th class="sortable" data-k="name">Ознака${ar('name')}</th><th>Об’єкт · канал</th><th>Тип</th><th>Прапорці</th><th class="sortable num" data-k="z">z (медіана 4 лунок)${ar('z')}</th><th class="sortable num" data-k="abs">|z|${ar('abs')}</th><th class="sortable num" data-k="sh" title="частка Σz² профілю на поточному наборі">частка Σz²${ar('sh')}</th><th>лунки (z)</th></tr></thead><tbody>`;
   rows.forEach(r=>{const f=r.f;const wm=Math.max(1e-9,...r.w.map(Math.abs));const bw=Math.round(80*r.abs/mxz);
     const col=r.z<0?'var(--neg)':'var(--pos)';
     const dots=r.w.map((v,q)=>{const x=45+45*v/wm;return `<circle cx="${x}" cy="8" r="3" fill="${col}" stroke="var(--panel)"/>`}).join('');
@@ -688,10 +688,10 @@ function sec5(){
 function hmCell(k,j,e){const r=HM.rows[k],f=FT[j],z=r.v[j];
   const cur=$('#hmcur');cur.setAttribute('x',HM.cx[j]-.5);cur.setAttribute('y',HM.ry[k]-.2);cur.style.display='';
   const fl=[f.bk?'Bckg-похідна':'',f.br?'відношення до фону':f.ra?'відношення':'',f.cnt?'Nuclei Count (життєздатність)':''].filter(Boolean).join(', ');
-  const txt=`${r.lab} × ${f.n}: z = ${sg(z,2)}${Math.abs(z)>clipOf()?' (за обрізкою шкали)':''} · ${f.o} ${f.c}† · ${FAMN[f.fam]}${fl?' · '+fl:''}`;
+  const txt=`${r.lab} × ${f.n}: z = ${sg(z,2)}${Math.abs(z)>clipOf()?' (за обрізкою шкали)':''} · ${f.o} ${f.c} · ${FAMN[f.fam]}${fl?' · '+fl:''}`;
   $('#hmread').textContent=txt;
   if(e){let ex='';if(HM.rows[k].ci!==undefined&&S.hmrows==='c'){ex='<br>лунки: '+CONDS[r.ci].wells.map(w=>w+' '+sg(ZW[w][j],1)).join(', ')}
-    showTip(`<b>${esc(f.n)}</b><br>${esc(r.lab)}: <b>z = ${sg(z,2)}</b>${ex}<br>${f.o} ${f.c}† · ${FAMN[f.fam]}${fl?'<br>'+esc(fl):''}`,e)}}
+    showTip(`<b>${esc(f.n)}</b><br>${esc(r.lab)}: <b>z = ${sg(z,2)}</b>${ex}<br>${f.o} ${f.c} · ${FAMN[f.fam]}${fl?'<br>'+esc(fl):''}`,e)}}
 function sec5init(){
   const svg=$('#hm');
   svg.onmousemove=e=>{const t=e.target;if(t.dataset&&t.dataset.r!==undefined){HM.k=+t.dataset.r;HM.j=+t.dataset.c;hmCell(HM.k,HM.j,e)}else hideTip()};
@@ -712,7 +712,7 @@ function plate(){
   let h='<h3>Розкладка (з main_plate_map_verified.csv)</h3><table class="plate"><thead><tr><th></th>'+cols.map(c=>`<th style="position:static;text-align:center">${c}</th>`).join('')+'</tr></thead><tbody>';
   rows.forEach(r=>{h+=`<tr><th style="position:static">${r}</th>`+cols.map(c=>{const w=r+c;const cd=cell[w];if(!cd)return '<td class="small">\u2014</td>';
     return `<td style="border-left:5px solid ${CV[cd.comp]}" title="${w}: ${esc(cname(cd))}">${mkSvg(cd.comp,4)} ${cd.comp==='DMSO'?'DMSO':esc(cd.comp.replace('Cmpd ','C').replace('Piperine','Pip')+' '+cd.lvl.slice(2))}</td>`}).join('')+'</tr>'});
-  $('#plate').innerHTML=h+'</tbody></table><p class="small">Ряд K порожній. Кожна умова займає рівно один ряд, DMSO — лише ряд B. Позначення: Pip = Piperine, C1 = Cmpd 1 тощо; число = рівень (20/50/90) EC.</p>';
+  $('#plate').innerHTML=h+'</tbody></table><p class="small">Ряд K порожній: EC20 для Cmpd 2 винесено в ряд O (так в офіційному описі). Кожна умова займає рівно один ряд, DMSO — лише ряд B. Позначення: Pip = Piperine, C1 = Cmpd 1 тощо; число = рівень (20/50/90) EC.</p>';
   $('#plr').innerHTML=`<h3>Що з цього випливає</h3>
   <p><b>Ряд і доза — одна й та сама змінна</b> (кожна умова в одному ряду), тож ефект ряду <b>принципово не вимірюваний</b>. Контролі стоять лише в ряду B, тому будь-яка систематика, залежна від ряду, z-оцінкою не знімається — для жодної сполуки.</p>
   <p>Стовпці 2–5 повністю схрещені з умовами, тому <b>ефект стовпця перевірено</b> перестановками (2000, seed 11) на залишках після вилучення середнього умови:</p>
@@ -794,7 +794,7 @@ function steps(){
 function axes(){
   const a=E.axes,obj=a.objects,ch=a.channels;
   let h='<table class="mtx"><thead><tr><th style="text-align:left">Об’єкт</th>'
-    +ch.map(c=>`<th>${esc(c)}<br><span class="small">${esc(a.dyes[c]||'?')}†</span></th>`).join('')
+    +ch.map(c=>`<th>${esc(c)}<br><span class="small">${esc(a.dyes[c]||'?')}</span></th>`).join('')
     +'<th>разом</th></tr></thead><tbody>';
   obj.forEach(o=>{
     let tot=0;
