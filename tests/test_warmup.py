@@ -141,5 +141,33 @@ class WarmupTests(unittest.TestCase):
                 read_measurements(path)
 
 
+
+class ControlCentring(unittest.TestCase):
+    """Z-оцінки контролю за побудовою сумуються в нуль по кожній ознаці.
+
+    Саме цим пояснюється від'ємна медіанна кореляція DMSO (-0.379), і це
+    найімовірніше питання на захисті. Число має бути відтворюваним, а не
+    переказаним, тому воно тут під тестом.
+    """
+
+    WELLS = Path(__file__).resolve().parents[1] / "results" / "warmup" / "normalized_wells.csv"
+    META = {"well", "compound", "dose", "role", "map_cell", "legend_cell",
+            "source_label", "condition"}
+
+    @unittest.skipUnless(WELLS.exists(), "пайплайн ще не запускали в цьому середовищі")
+    def test_control_z_sums_to_zero_for_every_feature(self):
+        import numpy as np
+        import pandas as pd
+
+        wells = pd.read_csv(self.WELLS)
+        features = [c for c in wells.columns if c not in self.META]
+        self.assertEqual(len(features), 108)
+        control = wells[wells.compound.eq("DMSO")][features].to_numpy(dtype=float)
+        self.assertEqual(len(control), 4, "контрольних лунок має бути рівно 4")
+        worst = float(np.abs(control.sum(axis=0)).max())
+        self.assertLess(worst, 1e-9,
+                        f"сума z по контрольних лунках відхиляється на {worst:.3e}")
+
+
 if __name__ == "__main__":
     unittest.main()
