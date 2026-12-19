@@ -110,12 +110,13 @@ def main():
         markdown("## 8. Позиційні перевірки планшета\n\n"
                  "Кожна з 13 умов займає рівно один ряд планшета, а чотири повтори - це чотири "
                  "сусідні колонки того ж ряду, тож доза й положення в цих даних не розділяються. "
-                 "Ця клітинка зводить позиційну статистику, якою розділ меж обґрунтовує, що рівний "
-                 "градієнт по рядах і вплив колонки результатів не пояснюють. Деталі - розділ 7 "
-                 "`docs/main-task-results.md`."),
+                 "Ефект ряду перевірити не можна в принципі, а ефект стовпця можна: стовпці 2-5 "
+                 "повністю перехрещені з умовою. Клітинка рахує перестановочний тест на стовпці "
+                 "разом із межею чутливості. Деталі - розділ 7 `docs/main-task-results.md`."),
         code("run_command(UV + ['run', '--locked', 'python', 'scripts/check_position.py'])\n"
              "display(pd.read_csv(PROJECT / 'results/main/position_layout.csv'))\n"
-             "display(pd.read_csv(PROJECT / 'results/main/position_columns.csv'))\n"),
+             "display(pd.read_csv(PROJECT / 'results/main/position_columns.csv'))\n"
+             "display(pd.read_csv(PROJECT / 'results/main/position_permutation.csv'))\n"),
         markdown("## 9. Бонус: окремі ознаки\n\n"
                  "19 ознак, 11 DMSO та по 3 повтори на дозу. Вибір A-E виконує команда за даними й джерелами."),
         code("display(Image(filename=str(PROJECT / 'results/bonus/feature_profiles.png')))\n"
