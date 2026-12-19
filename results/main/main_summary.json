@@ -1,0 +1,127 @@
+{
+  "features_used": 108,
+  "conditions": 13,
+  "effect_vs_noise": {
+    "conditions_above_replicate_spread": [
+      "Cmpd 1 | EC50",
+      "Cmpd 1 | EC90",
+      "Cmpd 2 | EC50",
+      "Cmpd 2 | EC90",
+      "Cmpd 3 | EC20",
+      "Cmpd 3 | EC50",
+      "Cmpd 3 | EC90",
+      "Piperine | EC50",
+      "Piperine | EC90"
+    ]
+  },
+  "separation": {
+    "treatment_pairs": 66,
+    "separated_above_1": 54,
+    "different_compounds_same_dose_pairs": 18,
+    "different_compounds_same_dose_separated": 12,
+    "weakest_same_dose_pair": {
+      "condition_1": "Cmpd 1 | EC20",
+      "condition_2": "Cmpd 3 | EC20",
+      "separation_ratio": 0.490388728559729
+    }
+  },
+  "dose_response": {
+    "Piperine": {
+      "monotonic": true,
+      "rms": [
+        2.1252367659333635,
+        6.146640494166667,
+        13.010433448978473
+      ]
+    },
+    "Cmpd 1": {
+      "monotonic": true,
+      "rms": [
+        1.3038036612975035,
+        5.757756525362376,
+        11.123167281843376
+      ]
+    },
+    "Cmpd 2": {
+      "monotonic": true,
+      "rms": [
+        6.809762769776256,
+        8.507823444236816,
+        17.702657387867088
+      ]
+    },
+    "Cmpd 3": {
+      "monotonic": false,
+      "rms": [
+        2.0075847924237316,
+        12.338905985737842,
+        7.5051207605493175
+      ]
+    }
+  },
+  "replicate_dropout": {
+    "nearest_unchanged": 46,
+    "checks": 52,
+    "max_rms_change_pct_treatments": 19.405793784085795,
+    "max_rms_change_pct_dmso": 111.57496875937971,
+    "unstable_conditions": [
+      "Cmpd 2 | EC20",
+      "Cmpd 3 | EC20",
+      "Cmpd 3 | EC50"
+    ]
+  },
+  "well_heterogeneity": {
+    "largest_within_condition_rms_range": {
+      "condition": "Cmpd 1 | EC20",
+      "condition_rms_range_ratio": 5.648159103326002
+    },
+    "wells_above_1_5x_condition_median": [
+      {
+        "condition": "Piperine | EC20",
+        "well": "E5",
+        "well_rms_z": 3.9534468798449325,
+        "cell_count": 3131
+      },
+      {
+        "condition": "Cmpd 1 | EC20",
+        "well": "H4",
+        "well_rms_z": 8.431840431645462,
+        "cell_count": 3072
+      },
+      {
+        "condition": "Cmpd 2 | EC20",
+        "well": "O3",
+        "well_rms_z": 17.309527984109515,
+        "cell_count": 2359
+      },
+      {
+        "condition": "Cmpd 3 | EC90",
+        "well": "L5",
+        "well_rms_z": 13.02471562215554,
+        "cell_count": 464
+      }
+    ]
+  },
+  "pca_explained_variance": [
+    0.5687493899882331,
+    0.12381974649417966,
+    0.10702305097970549,
+    0.07483230120001014,
+    0.044444162388529856
+  ],
+  "structures": {
+    "groups": 9,
+    "largest_mean_abs_z": {
+      "condition": "Piperine | EC90",
+      "object": "Cells",
+      "channel": "wv4",
+      "mean_abs_z": 16.839809426361875
+    }
+  },
+  "limits": [
+    "Four wells per condition are technical replicates, not independent biological experiments.",
+    "RMS and every distance here depend on the 108 retained features; a different tie-break inside the correlation filter moves RMS by up to about 20%.",
+    "EC levels come from a separate viability assay and are not a shared micromolar dose.",
+    "Density-dependent features move with cell loss, so a large distance is not by itself evidence of a specific mechanism."
+  ]
+}

@@ -2,9 +2,9 @@
 
 Приватний командний репозиторій треку **Enamine Biology** на KSE Winter Omics Hackathon 2026.
 
-**Статус:** дані отримані й перевірені. Пораховано першу версію warm-up (108 ознак, 8/12 обробок із r >= 0.8) та окремі описові профілі бонусу. Пройдено 10 локальних тестів. Попередня версія повністю виконана в Colab Pro: 7 тестів аналізу, усі клітинки та 5 графіків; 9 CSV збіглися з локальними. [Звіт запуску](docs/colab-run.md). Claude незалежно відтворив базові числа; повний аудит ще відкритий, біологічну інтерпретацію готує команда. [Виправлення й межі стійкості RMS](docs/audit-fixes.md). Оновлену версію notebook перевірено локально; повторний хмарний запуск ще потрібен. Це не позначка про офіційний залік.
+**Статус:** дані отримані й перевірені. Готові warm-up (108 ознак, 8/12 обробок із r >= 0.8), описові профілі бонусу та **технічна частина основного завдання**. Пройдено 18 локальних тестів. Claude незалежно відтворив усі базові числа й перевірив виправлення; біологічну інтерпретацію та вибір механізму X готує команда. Попередня версія ноутбука повністю виконана в Colab Pro ([звіт](docs/colab-run.md)); **поточну версію перевірено лише локально, повторний хмарний запуск ще потрібен**. Це не позначка про офіційний залік.
 
-**[Відкрити в Google Colab](https://colab.research.google.com/github/NibisUA/enamine-cell-painting-hackathon/blob/main/notebooks/enamine_colab.ipynb)** · [Інструкція Colab](docs/colab.md) · [Що роздати команді зараз](docs/task-handoff.md) · [Перші результати](docs/first-results.md)
+**[Відкрити в Google Colab](https://colab.research.google.com/github/NibisUA/enamine-cell-painting-hackathon/blob/main/notebooks/enamine_colab.ipynb)** · [Інструкція Colab](docs/colab.md) · [Результати основного завдання](docs/main-task-results.md) · [Warm-up](docs/first-results.md) · [Аудит](docs/claude-review.md)
 
 ## Мета
 
@@ -29,14 +29,17 @@ uv run python scripts/check_setup.py
 uv run python scripts/download_data.py
 uv run python -m unittest discover -s tests -v
 uv run python -m analysis.warmup
+uv run python -m analysis.main_task
 ```
 
-`uv.lock` фіксує версії залежностей. `check_setup.py` перевіряє середовище й дизайн, `download_data.py` завантажує/звіряє чотири оригінали, а `analysis.warmup` виконує розрахунки. Первинні дані не змінюються та не комітяться.
+`uv.lock` фіксує версії залежностей. `check_setup.py` перевіряє середовище й дизайн, `download_data.py` завантажує/звіряє чотири оригінали, `analysis.warmup` виконує обов'язкові кроки ТЗ, а `analysis.main_task` рахує порівняння сполук поверх тих самих профілів. Первинні дані не змінюються та не комітяться.
+
+Обидва модулі приймають `--output`; будь-який шлях повністю ізолює запуск, нічого не записуючи в `data/` чи стандартний `results/`. Це перевірено окремим тестом за хешами та часом модифікації.
 
 ## Структура
 
 ```text
-analysis/           розрахунки warm-up і бонусних профілів
+analysis/           warm-up, бонусні профілі та порівняння сполук
 data/metadata/      карти та джерела з SHA256
 data/raw/           незмінені видані дані, локально
 data/processed/     проміжні дані, локально
@@ -55,6 +58,7 @@ notebooks/          автономний ноутбук Google Colab
 - `results/warmup/profiles.csv`, `feature_selection.csv`, `replicate_correlations.csv`: повні профілі та аудит.
 - `results/warmup/top_changes.csv`, `figures/`: матеріали для біолога 2.
 - `results/bonus/feature_summary.csv`, `profiles.csv`, `feature_profiles.png`: матеріали для біолога 3.
+- `results/main/`: основне завдання — міри ефекту, розкид повторів, розділення умов, доза-ефект, зведення за структурами, перевірка вилученням повтору, PCA і 5 графіків. Пояснення й межі: [main-task-results.md](docs/main-task-results.md).
 - `results/metadata/`: перевірені карти поточного запуску; `--output` ізолює також ці файли.
 - `results/validation/`: окрема перевірка початкового й зворотного порядку відбору ознак.
 - `results/input_audit.json`: структура даних, scope й методичні параметри.

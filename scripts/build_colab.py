@@ -7,9 +7,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = [
-    "pyproject.toml", "uv.lock", "analysis/warmup.py", "scripts/download_data.py",
-    "scripts/check_setup.py", "tests/test_warmup.py", "data/metadata/plate_map.csv",
-    "data/metadata/source_manifest.json", "docs/warmup-methods.md",
+    "pyproject.toml", "uv.lock", "analysis/warmup.py", "analysis/main_task.py",
+    "scripts/download_data.py", "scripts/check_setup.py",
+    "tests/test_warmup.py", "tests/test_main_task.py", "data/metadata/plate_map.csv",
+    "data/metadata/source_manifest.json", "docs/warmup-methods.md", "docs/main-task-results.md",
 ]
 RUN_COMMAND_CODE = '''import os
 
@@ -87,11 +88,22 @@ def main():
              "display(Image(filename=str(PROJECT / 'results/warmup/figures/effect_size.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/warmup/figures/reproducibility.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/warmup/figures/top_features_heatmap.png')))\n"),
-        markdown("## 6. Бонус: окремі ознаки\n\n"
+        markdown("## 6. Основне завдання: порівняння сполук\n\n"
+                 "Ті самі 108 ознак і ті самі z-профілі, що у warm-up. Кожен показник тут - вибір команди, "
+                 "а не додаткова вимога ТЗ; обґрунтування й межі - у `docs/main-task-results.md`. "
+                 "Відношення сигнал/розкид обмежує технічну, а не біологічну впевненість."),
+        code("run_command(UV + ['run', '--locked', 'python', '-m', 'analysis.main_task'])\n"),
+        code("display(pd.read_csv(PROJECT / 'results/main/effect_measures.csv'))\n"
+             "display(Image(filename=str(PROJECT / 'results/main/figures/signal_vs_noise.png')))\n"
+             "display(Image(filename=str(PROJECT / 'results/main/figures/dose_response.png')))\n"
+             "display(Image(filename=str(PROJECT / 'results/main/figures/structure_heatmap.png')))\n"
+             "display(Image(filename=str(PROJECT / 'results/main/figures/pca_wells.png')))\n"
+             "display(Image(filename=str(PROJECT / 'results/main/figures/condition_distances.png')))\n"),
+        markdown("## 7. Бонус: окремі ознаки\n\n"
                  "19 ознак, 11 DMSO та по 3 повтори на дозу. Вибір A-E виконує команда за даними й джерелами."),
         code("display(Image(filename=str(PROJECT / 'results/bonus/feature_profiles.png')))\n"
              "display(pd.read_csv(PROJECT / 'results/bonus/feature_summary.csv'))\n"),
-        markdown("## 7. Завантажити результати\n\n"
+        markdown("## 8. Завантажити результати\n\n"
                  "ZIP містить результати, код, метадані та методику. "
                  "Експериментальні оригінали та середовище .venv в архів не додаються."),
         code("import zipfile\n"
