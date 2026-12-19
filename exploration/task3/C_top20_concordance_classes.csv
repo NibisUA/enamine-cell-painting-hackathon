@@ -1,0 +1,161 @@
+﻿level,compound,rank_noBckg,feature,z,class,"concordant(|z|>=2,same sign)",opposite_sign(|z|>=2),weak(|z|<2),object_channel,family,ratio
+EC90,Piperine,1,Nuclei Area wv1,-53.44,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv1,size/shape,0
+EC90,Piperine,2,Nuclei Grey Level Non uniformity wv1,-36.29,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv1,texture,0
+EC90,Piperine,3,Cells Intensity (Cell) wv4,32.75,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv4,intensity,0
+EC90,Piperine,4,Organelles Total Intensity wv4,28.49,shared(2),Cmpd 3,Cmpd 2,Cmpd 1,Organelles wv4,intensity,0
+EC90,Piperine,5,Cells Grey Level Non uniformity wv4,-24.96,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv4,texture,0
+EC90,Piperine,6,Cells Entropy wv4,20.42,shared(3),Cmpd 2+Cmpd 3,,Cmpd 1,Cells wv4,texture,0
+EC90,Piperine,7,Nuclei Intensity wv2,15.58,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv2,intensity,0
+EC90,Piperine,8,Nuclei Intensity wv1,14.98,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv1,intensity,0
+EC90,Piperine,9,Nuclei Energy wv1,14.46,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv1,texture,0
+EC90,Piperine,10,Cells Skewness wv4,-13.1,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv4,texture,0
+EC90,Piperine,11,Cells Energy wv4,-12.17,shared(3),Cmpd 2+Cmpd 3,,Cmpd 1,Cells wv4,texture,0
+EC90,Piperine,12,Cells Low Grey Level Run Emphasis wv4,-10.14,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv4,texture,0
+EC90,Piperine,13,Cells Intensity (Cell) wv3,9.59,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv3,intensity,0
+EC90,Piperine,14,Nuclei Intensity CV wv3,9.58,shared(3),Cmpd 2+Cmpd 3,,Cmpd 1,Nuclei wv3,texture,0
+EC90,Piperine,15,Cells Energy wv3,-8.72,shared(2),Cmpd 3,,Cmpd 1+Cmpd 2,Cells wv3,texture,0
+EC90,Piperine,16,Cells Intensity (Cell) wv2,8.58,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv2,intensity,0
+EC90,Piperine,17,Nuclei Gyration Radius wv1,-8.17,shared(3),Cmpd 1+Cmpd 2,,Cmpd 3,Nuclei wv1,size/shape,0
+EC90,Piperine,18,Cells Run Length Non uniformity wv3,7.62,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv3,texture,0
+EC90,Piperine,19,Nuclei Intensity CV wv2,7.32,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv2,texture,0
+EC90,Piperine,20,Nuclei Low Grey Level Run Emphasis wv2,-7.21,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv2,texture,0
+EC90,Cmpd 1,1,Nuclei Area wv1,-65.67,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv1,size/shape,0
+EC90,Cmpd 1,2,Nuclei Grey Level Non uniformity wv1,-37.35,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv1,texture,0
+EC90,Cmpd 1,3,Nuclei Energy wv1,17.63,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv1,texture,0
+EC90,Cmpd 1,4,Nuclei Intensity wv2,15.38,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv2,intensity,0
+EC90,Cmpd 1,5,Cells Skewness wv4,-14.65,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Cells wv4,texture,0
+EC90,Cmpd 1,6,Nuclei Intensity CV wv1,14.07,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv1,texture,0
+EC90,Cmpd 1,7,Nuclei Gyration Radius wv1,-12.5,shared(3),Piperine+Cmpd 2,,Cmpd 3,Nuclei wv1,size/shape,0
+EC90,Cmpd 1,8,Cells Grey Level Non uniformity wv4,-12.18,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Cells wv4,texture,0
+EC90,Cmpd 1,9,Cells Kurtosis wv4,-12.14,shared(3),Piperine+Cmpd 3,,Cmpd 2,Cells wv4,texture,0
+EC90,Cmpd 1,10,Nuclei Intensity wv1,11.09,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv1,intensity,0
+EC90,Cmpd 1,11,Nuclei Entropy wv5,-9.73,shared(2),Piperine,Cmpd 3,Cmpd 2,Nuclei wv5,texture,0
+EC90,Cmpd 1,12,Cells Intensity (Cell) wv2,9.4,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Cells wv2,intensity,0
+EC90,Cmpd 1,13,Cells Form Factor wv3,7.91,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Cells wv3,size/shape,0
+EC90,Cmpd 1,14,Cells Diameter wv3,-7.62,shared(3),Piperine+Cmpd 2,,Cmpd 3,Cells wv3,size/shape,0
+EC90,Cmpd 1,15,Nuclei Energy wv5,7.52,shared(2),Piperine,Cmpd 2+Cmpd 3,,Nuclei wv5,texture,0
+EC90,Cmpd 1,16,Nuclei Low Grey Level Run Emphasis wv2,-7.43,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv2,texture,0
+EC90,Cmpd 1,17,Organelles Organelle/Cyto Intensity wv4,-7.41,shared(2),Cmpd 2,,Piperine+Cmpd 3,Organelles wv4,intensity,1
+EC90,Cmpd 1,18,Cells Area wv3,-7.38,shared(3),Piperine+Cmpd 2,,Cmpd 3,Cells wv3,size/shape,0
+EC90,Cmpd 1,19,Cells Intensity Spreading wv3,-6.73,shared(3),Piperine+Cmpd 2,,Cmpd 3,Cells wv3,texture,0
+EC90,Cmpd 1,20,Cells Intensity (Cyto) wv2,6.56,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Cells wv2,intensity,0
+EC90,Cmpd 2,1,Nuclei Area wv1,-62.61,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv1,size/shape,0
+EC90,Cmpd 2,2,Nuclei Grey Level Non uniformity wv1,-57.22,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv1,texture,0
+EC90,Cmpd 2,3,Cells Light Flux wv4,31.33,shared(3),Piperine+Cmpd 3,,Cmpd 1,Cells wv4,intensity,0
+EC90,Cmpd 2,4,Nuclei Intensity wv2,30.62,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv2,intensity,0
+EC90,Cmpd 2,5,Nuclei Intensity wv1,28.89,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv1,intensity,0
+EC90,Cmpd 2,6,Cells Grey Level Non uniformity wv4,-28.56,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Cells wv4,texture,0
+EC90,Cmpd 2,7,Cells Nuc/Cyto Intensity wv2,27.49,shared(3),Piperine+Cmpd 1,,Cmpd 3,Cells wv2,intensity,1
+EC90,Cmpd 2,8,Nuclei Intensity CV wv1,23.4,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv1,texture,0
+EC90,Cmpd 2,9,Nuclei Energy wv1,20.86,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv1,texture,0
+EC90,Cmpd 2,10,Nuclei Light Flux wv3,19.17,shared(2),Cmpd 3,Piperine,Cmpd 1,Nuclei wv3,intensity,0
+EC90,Cmpd 2,11,Nuclei Intensity CV wv2,17.24,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv2,texture,0
+EC90,Cmpd 2,12,Cells Intensity Spreading wv3,-16.29,shared(3),Piperine+Cmpd 1,,Cmpd 3,Cells wv3,texture,0
+EC90,Cmpd 2,13,Nuclei Run Length Non uniformity wv5,15.87,shared(3),Piperine+Cmpd 3,,Cmpd 1,Nuclei wv5,texture,0
+EC90,Cmpd 2,14,Nuclei Total Intensity wv2,14.44,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv2,intensity,0
+EC90,Cmpd 2,15,Nuclei Total Intensity wv3,14.39,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv3,intensity,0
+EC90,Cmpd 2,16,Nuclei Intensity CV wv3,12.95,shared(3),Piperine+Cmpd 3,,Cmpd 1,Nuclei wv3,texture,0
+EC90,Cmpd 2,17,Organelles Area wv4,-12.39,shared(2),Piperine,,Cmpd 1+Cmpd 3,Organelles wv4,size/shape,0
+EC90,Cmpd 2,18,Cells Intensity (Cell) wv3,12.23,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Cells wv3,intensity,0
+EC90,Cmpd 2,19,Nuclei Total Intensity wv1,12.21,shared(3),Piperine+Cmpd 3,,Cmpd 1,Nuclei wv1,intensity,0
+EC90,Cmpd 2,20,Cells Intensity (Cell) wv2,11.28,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Cells wv2,intensity,0
+EC90,Cmpd 3,1,Organelles Total Intensity wv4,15.77,shared(2),Piperine,Cmpd 2,Cmpd 1,Organelles wv4,intensity,0
+EC90,Cmpd 3,2,Cells Entropy wv4,14.76,shared(3),Piperine+Cmpd 2,,Cmpd 1,Cells wv4,texture,0
+EC90,Cmpd 3,3,Cells Intensity (Cell) wv4,14.38,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv4,intensity,0
+EC90,Cmpd 3,4,Cells Light Flux wv4,13.18,shared(3),Piperine+Cmpd 2,,Cmpd 1,Cells wv4,intensity,0
+EC90,Cmpd 3,5,Nuclei Intensity wv2,12.94,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv2,intensity,0
+EC90,Cmpd 3,6,Nuclei Total Intensity wv2,10.9,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv2,intensity,0
+EC90,Cmpd 3,7,Cells Energy wv4,-10.56,shared(3),Piperine+Cmpd 2,,Cmpd 1,Cells wv4,texture,0
+EC90,Cmpd 3,8,Nuclei Energy wv1,10.36,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv1,texture,0
+EC90,Cmpd 3,9,Cells Energy wv3,-9.87,shared(2),Piperine,,Cmpd 1+Cmpd 2,Cells wv3,texture,0
+EC90,Cmpd 3,10,Nuclei Run Length Non uniformity wv5,9.78,shared(3),Piperine+Cmpd 2,,Cmpd 1,Nuclei wv5,texture,0
+EC90,Cmpd 3,11,Nuclei Grey Level Non uniformity wv1,-9.42,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv1,texture,0
+EC90,Cmpd 3,12,Cells Intensity (Cell) wv2,9.35,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv2,intensity,0
+EC90,Cmpd 3,13,Cells Low Grey Level Run Emphasis wv4,-8.83,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv4,texture,0
+EC90,Cmpd 3,14,Cells Total Intensity (Cell) wv2,8.79,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv2,intensity,0
+EC90,Cmpd 3,15,Cells Grey Level Non uniformity wv4,-8.75,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv4,texture,0
+EC90,Cmpd 3,16,Cells Skewness wv4,-8.45,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv4,texture,0
+EC90,Cmpd 3,17,Nuclei Total Intensity wv3,8.07,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv3,intensity,0
+EC90,Cmpd 3,18,Cells Run Length Non uniformity wv3,8.0,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv3,texture,0
+EC90,Cmpd 3,19,Cells Intensity (Cyto) wv2,7.89,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv2,intensity,0
+EC90,Cmpd 3,20,Nuclei Entropy wv2,7.38,shared(2),Cmpd 2,,Piperine+Cmpd 1,Nuclei wv2,texture,0
+EC50,Piperine,1,Nuclei Area wv1,-32.13,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv1,size/shape,0
+EC50,Piperine,2,Nuclei Grey Level Non uniformity wv1,-19.63,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv1,texture,0
+EC50,Piperine,3,Cells Grey Level Non uniformity wv4,-11.28,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv4,texture,0
+EC50,Piperine,4,Nuclei Intensity wv2,9.0,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv2,intensity,0
+EC50,Piperine,5,Cells Entropy wv4,8.84,shared(3),Cmpd 1+Cmpd 3,Cmpd 2,,Cells wv4,texture,0
+EC50,Piperine,6,Nuclei Energy wv1,8.64,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv1,texture,0
+EC50,Piperine,7,Nuclei Intensity wv1,7.27,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv1,intensity,0
+EC50,Piperine,8,Cells Energy wv4,-7.23,shared(3),Cmpd 1+Cmpd 3,Cmpd 2,,Cells wv4,texture,0
+EC50,Piperine,9,Cells Intensity (Cell) wv4,6.69,shared(3),Cmpd 1+Cmpd 3,,Cmpd 2,Cells wv4,intensity,0
+EC50,Piperine,10,Nuclei Intensity CV wv3,5.96,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv3,texture,0
+EC50,Piperine,11,Cells Diameter wv3,-5.8,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv3,size/shape,0
+EC50,Piperine,12,Nuclei Gyration Radius wv1,-5.5,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv1,size/shape,0
+EC50,Piperine,13,Organelles Organelle/Cyto Intensity wv4,5.29,shared(3),Cmpd 1+Cmpd 3,Cmpd 2,,Organelles wv4,intensity,1
+EC50,Piperine,14,Cells Intensity (Cell) wv2,5.18,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv2,intensity,0
+EC50,Piperine,15,Cells Low Grey Level Run Emphasis wv4,-5.05,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv4,texture,0
+EC50,Piperine,16,Nuclei Low Grey Level Run Emphasis wv2,-5.04,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Nuclei wv2,texture,0
+EC50,Piperine,17,Cells Area wv3,-4.97,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv3,size/shape,0
+EC50,Piperine,18,Organelles Total Intensity wv4,4.68,shared(3),Cmpd 1+Cmpd 3,,Cmpd 2,Organelles wv4,intensity,0
+EC50,Piperine,19,Cells Intensity (Cell) wv3,4.49,core(all4),Cmpd 1+Cmpd 2+Cmpd 3,,,Cells wv3,intensity,0
+EC50,Piperine,20,Nuclei Entropy wv5,-4.24,shared(3),Cmpd 1+Cmpd 2,,Cmpd 3,Nuclei wv5,texture,0
+EC50,Cmpd 1,1,Nuclei Area wv1,-27.54,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv1,size/shape,0
+EC50,Cmpd 1,2,Nuclei Grey Level Non uniformity wv1,-15.69,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv1,texture,0
+EC50,Cmpd 1,3,Cells Entropy wv4,12.33,shared(3),Piperine+Cmpd 3,Cmpd 2,,Cells wv4,texture,0
+EC50,Cmpd 1,4,Cells Energy wv4,-9.82,shared(3),Piperine+Cmpd 3,Cmpd 2,,Cells wv4,texture,0
+EC50,Cmpd 1,5,Organelles Total Intensity wv4,9.76,shared(3),Piperine+Cmpd 3,,Cmpd 2,Organelles wv4,intensity,0
+EC50,Cmpd 1,6,Cells Energy wv3,-8.82,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Cells wv3,texture,0
+EC50,Cmpd 1,7,Cells Intensity (Cell) wv4,8.56,shared(3),Piperine+Cmpd 3,,Cmpd 2,Cells wv4,intensity,0
+EC50,Cmpd 1,8,Cells Grey Level Non uniformity wv4,-7.74,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Cells wv4,texture,0
+EC50,Cmpd 1,9,Cells Low Grey Level Run Emphasis wv4,-7.6,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Cells wv4,texture,0
+EC50,Cmpd 1,10,Nuclei Energy wv1,7.38,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv1,texture,0
+EC50,Cmpd 1,11,Nuclei Intensity CV wv3,7.22,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv3,texture,0
+EC50,Cmpd 1,12,Organelles Area wv4,6.39,shared(3),Cmpd 2+Cmpd 3,,Piperine,Organelles wv4,size/shape,0
+EC50,Cmpd 1,13,Cells Kurtosis wv4,-6.29,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Cells wv4,texture,0
+EC50,Cmpd 1,14,Organelles Organelle/Cyto Intensity wv4,6.05,shared(3),Piperine+Cmpd 3,Cmpd 2,,Organelles wv4,intensity,1
+EC50,Cmpd 1,15,Nuclei Entropy wv5,-5.77,shared(3),Piperine+Cmpd 2,,Cmpd 3,Nuclei wv5,texture,0
+EC50,Cmpd 1,16,Nuclei Gyration Radius wv1,-5.65,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv1,size/shape,0
+EC50,Cmpd 1,17,Organelles Org per Cell wv4,-5.37,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Organelles wv4,size/shape,0
+EC50,Cmpd 1,18,Nuclei Energy wv5,5.06,shared(3),Piperine+Cmpd 2,,Cmpd 3,Nuclei wv5,texture,0
+EC50,Cmpd 1,19,Nuclei Intensity wv2,4.16,core(all4),Piperine+Cmpd 2+Cmpd 3,,,Nuclei wv2,intensity,0
+EC50,Cmpd 1,20,Cells Run Length Non uniformity wv3,3.84,shared(3),Cmpd 2+Cmpd 3,,Piperine,Cells wv3,texture,0
+EC50,Cmpd 2,1,Nuclei Area wv1,-53.92,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv1,size/shape,0
+EC50,Cmpd 2,2,Nuclei Grey Level Non uniformity wv1,-28.21,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv1,texture,0
+EC50,Cmpd 2,3,Nuclei Energy wv1,16.1,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv1,texture,0
+EC50,Cmpd 2,4,Cells Skewness wv4,-11.14,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Cells wv4,texture,0
+EC50,Cmpd 2,5,Nuclei Intensity wv2,10.39,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv2,intensity,0
+EC50,Cmpd 2,6,Nuclei Entropy wv5,-10.15,shared(3),Piperine+Cmpd 1,,Cmpd 3,Nuclei wv5,texture,0
+EC50,Cmpd 2,7,Nuclei Intensity CV wv1,9.45,shared(2),Cmpd 3,,Piperine+Cmpd 1,Nuclei wv1,texture,0
+EC50,Cmpd 2,8,Cells Kurtosis wv4,-9.27,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Cells wv4,texture,0
+EC50,Cmpd 2,9,Nuclei Gyration Radius wv1,-8.97,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv1,size/shape,0
+EC50,Cmpd 2,10,Nuclei Energy wv5,8.88,shared(3),Piperine+Cmpd 1,,Cmpd 3,Nuclei wv5,texture,0
+EC50,Cmpd 2,11,Nuclei Light Flux wv2,-8.88,shared(2),Cmpd 1,Cmpd 3,Piperine,Nuclei wv2,intensity,0
+EC50,Cmpd 2,12,Organelles Organelle/Cyto Intensity wv4,-8.68,compound-specific,,Piperine+Cmpd 1+Cmpd 3,,Organelles wv4,intensity,1
+EC50,Cmpd 2,13,Cells Intensity (Cell) wv2,7.87,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Cells wv2,intensity,0
+EC50,Cmpd 2,14,Cells Diameter wv3,-7.67,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Cells wv3,size/shape,0
+EC50,Cmpd 2,15,Cells Intensity CV (Cell) wv4,-7.41,compound-specific,,Piperine+Cmpd 1+Cmpd 3,,Cells wv4,texture,0
+EC50,Cmpd 2,16,Nuclei Intensity wv1,7.21,core(all4),Piperine+Cmpd 1+Cmpd 3,,,Nuclei wv1,intensity,0
+EC50,Cmpd 2,17,Organelles Intensity CV wv4,-6.9,compound-specific,,Cmpd 1+Cmpd 3,Piperine,Organelles wv4,texture,0
+EC50,Cmpd 2,18,Nuclei Skewness wv1,6.78,compound-specific,,Cmpd 3,Piperine+Cmpd 1,Nuclei wv1,texture,0
+EC50,Cmpd 2,19,Cells Intensity (Cyto) wv2,6.62,shared(3),Piperine+Cmpd 3,,Cmpd 1,Cells wv2,intensity,0
+EC50,Cmpd 2,20,Cells Light Flux wv4,-6.52,shared(2),Piperine,Cmpd 3,Cmpd 1,Cells wv4,intensity,0
+EC50,Cmpd 3,1,Nuclei Area wv1,-43.64,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv1,size/shape,0
+EC50,Cmpd 3,2,Nuclei Grey Level Non uniformity wv1,-32.41,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv1,texture,0
+EC50,Cmpd 3,3,Nuclei Intensity wv2,26.1,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv2,intensity,0
+EC50,Cmpd 3,4,Cells Grey Level Non uniformity wv4,-21.52,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv4,texture,0
+EC50,Cmpd 3,5,Nuclei Total Intensity wv2,18.24,shared(2),Piperine,,Cmpd 1+Cmpd 2,Nuclei wv2,intensity,0
+EC50,Cmpd 3,6,Nuclei Intensity wv1,16.85,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv1,intensity,0
+EC50,Cmpd 3,7,Nuclei Intensity CV wv3,14.91,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv3,texture,0
+EC50,Cmpd 3,8,Cells Intensity (Cell) wv2,14.56,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv2,intensity,0
+EC50,Cmpd 3,9,Organelles Total Intensity wv4,14.29,shared(3),Piperine+Cmpd 1,,Cmpd 2,Organelles wv4,intensity,0
+EC50,Cmpd 3,10,Cells Intensity (Cell) wv4,14.04,shared(3),Piperine+Cmpd 1,,Cmpd 2,Cells wv4,intensity,0
+EC50,Cmpd 3,11,Cells Entropy wv4,13.37,shared(3),Piperine+Cmpd 1,Cmpd 2,,Cells wv4,texture,0
+EC50,Cmpd 3,12,Cells Energy wv3,-13.12,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv3,texture,0
+EC50,Cmpd 3,13,Nuclei Energy wv1,12.6,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Nuclei wv1,texture,0
+EC50,Cmpd 3,14,Cells Total Intensity (Cell) wv2,11.86,shared(2),Cmpd 2,,Piperine+Cmpd 1,Cells wv2,intensity,0
+EC50,Cmpd 3,15,Cells Nuc/Cyto Intensity wv2,11.29,shared(2),Piperine,Cmpd 2,Cmpd 1,Cells wv2,intensity,1
+EC50,Cmpd 3,16,Cells Intensity (Cell) wv3,11.14,core(all4),Piperine+Cmpd 1+Cmpd 2,,,Cells wv3,intensity,0
+EC50,Cmpd 3,17,Nuclei Total Intensity wv3,10.83,shared(3),Piperine+Cmpd 2,,Cmpd 1,Nuclei wv3,intensity,0
+EC50,Cmpd 3,18,Organelles Organelle/Cyto Intensity wv4,10.56,shared(3),Piperine+Cmpd 1,Cmpd 2,,Organelles wv4,intensity,1
+EC50,Cmpd 3,19,Nuclei Total Intensity wv1,10.24,compound-specific,,,Piperine+Cmpd 1+Cmpd 2,Nuclei wv1,intensity,0
+EC50,Cmpd 3,20,Cells Intensity (Cyto) wv5,10.1,shared(3),Piperine+Cmpd 2,,Cmpd 1,Cells wv5,intensity,0

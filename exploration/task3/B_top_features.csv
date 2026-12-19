@@ -1,0 +1,481 @@
+﻿compound,level,set,rank,feature,median_z,object,channel,family,bckg_derived,ratio_feature,bckg_ratio,raw_pct_change_vs_DMSO_mean,DMSO_CV_pct
+Piperine,EC20,ALL108,1,Nuclei Area wv1,-12.386,Nuclei,wv1,size/shape,0,0,0,-3.6,0.29
+Piperine,EC20,ALL108,2,Cells Light Flux wv4,-5.584,Cells,wv4,intensity,0,0,0,-5.1,0.92
+Piperine,EC20,ALL108,3,Nuclei Grey Level Non uniformity wv1,-4.254,Nuclei,wv1,texture,0,0,0,-3.3,0.78
+Piperine,EC20,ALL108,4,Cells Diameter wv3,-4.253,Cells,wv3,size/shape,0,0,0,-3.9,0.92
+Piperine,EC20,ALL108,5,Nuclei Light Flux wv3,-3.827,Nuclei,wv3,intensity,0,0,0,-6.4,1.67
+Piperine,EC20,ALL108,6,Nuclei Energy wv1,3.58,Nuclei,wv1,texture,0,0,0,3.2,0.88
+Piperine,EC20,ALL108,7,Cells Cell/Bckg Intensity wv3,-3.431,Cells,wv3,background,1,1,1,-10.0,2.9
+Piperine,EC20,ALL108,8,Cells Total Intensity-Bckg (Cyto) wv5,-3.331,Cells,wv5,background,1,0,0,-8.0,2.39
+Piperine,EC20,ALL108,9,Nuclei Entropy wv5,-3.13,Nuclei,wv5,texture,0,0,0,-0.3,0.1
+Piperine,EC20,ALL108,10,Nuclei Energy wv5,2.995,Nuclei,wv5,texture,0,0,0,2.1,0.7
+Piperine,EC20,ALL108,11,Organelles Area wv4,-2.993,Organelles,wv4,size/shape,0,0,0,-10.7,3.58
+Piperine,EC20,ALL108,12,Organelles Compactness wv4,2.958,Organelles,wv4,size/shape,0,0,0,2.9,0.99
+Piperine,EC20,ALL108,13,Nuclei Light Flux wv2,-2.943,Nuclei,wv2,intensity,0,0,0,-6.9,2.35
+Piperine,EC20,ALL108,14,Nuclei Total Intensity-Bckg wv1,-2.934,Nuclei,wv1,background,1,0,0,-5.8,1.99
+Piperine,EC20,ALL108,15,Nuclei Displacement wv1,-2.908,Nuclei,wv1,position/technical,0,0,0,-2.8,0.97
+Piperine,EC20,ALL108,16,Cells Area wv3,-2.83,Cells,wv3,size/shape,0,0,0,-6.7,2.38
+Piperine,EC20,ALL108,17,Cells Cell/Bckg Intensity wv4,-2.815,Cells,wv4,background,1,1,1,-3.8,1.33
+Piperine,EC20,ALL108,18,Cells Form Factor wv3,2.683,Cells,wv3,size/shape,0,0,0,2.3,0.85
+Piperine,EC20,ALL108,19,Cells Grey Level Non uniformity wv4,-2.634,Cells,wv4,texture,0,0,0,-3.2,1.2
+Piperine,EC20,ALL108,20,Nuclei Energy wv2,2.57,Nuclei,wv2,texture,0,0,0,4.0,1.55
+Piperine,EC20,NoBckg95,1,Nuclei Area wv1,-12.386,Nuclei,wv1,size/shape,0,0,0,-3.6,0.29
+Piperine,EC20,NoBckg95,2,Cells Light Flux wv4,-5.584,Cells,wv4,intensity,0,0,0,-5.1,0.92
+Piperine,EC20,NoBckg95,3,Nuclei Grey Level Non uniformity wv1,-4.254,Nuclei,wv1,texture,0,0,0,-3.3,0.78
+Piperine,EC20,NoBckg95,4,Cells Diameter wv3,-4.253,Cells,wv3,size/shape,0,0,0,-3.9,0.92
+Piperine,EC20,NoBckg95,5,Nuclei Light Flux wv3,-3.827,Nuclei,wv3,intensity,0,0,0,-6.4,1.67
+Piperine,EC20,NoBckg95,6,Nuclei Energy wv1,3.58,Nuclei,wv1,texture,0,0,0,3.2,0.88
+Piperine,EC20,NoBckg95,7,Nuclei Entropy wv5,-3.13,Nuclei,wv5,texture,0,0,0,-0.3,0.1
+Piperine,EC20,NoBckg95,8,Nuclei Energy wv5,2.995,Nuclei,wv5,texture,0,0,0,2.1,0.7
+Piperine,EC20,NoBckg95,9,Organelles Area wv4,-2.993,Organelles,wv4,size/shape,0,0,0,-10.7,3.58
+Piperine,EC20,NoBckg95,10,Organelles Compactness wv4,2.958,Organelles,wv4,size/shape,0,0,0,2.9,0.99
+Piperine,EC20,NoBckg95,11,Nuclei Light Flux wv2,-2.943,Nuclei,wv2,intensity,0,0,0,-6.9,2.35
+Piperine,EC20,NoBckg95,12,Nuclei Displacement wv1,-2.908,Nuclei,wv1,position/technical,0,0,0,-2.8,0.97
+Piperine,EC20,NoBckg95,13,Cells Area wv3,-2.83,Cells,wv3,size/shape,0,0,0,-6.7,2.38
+Piperine,EC20,NoBckg95,14,Cells Form Factor wv3,2.683,Cells,wv3,size/shape,0,0,0,2.3,0.85
+Piperine,EC20,NoBckg95,15,Cells Grey Level Non uniformity wv4,-2.634,Cells,wv4,texture,0,0,0,-3.2,1.2
+Piperine,EC20,NoBckg95,16,Nuclei Energy wv2,2.57,Nuclei,wv2,texture,0,0,0,4.0,1.55
+Piperine,EC20,NoBckg95,17,Cells Entropy wv4,2.544,Cells,wv4,texture,0,0,0,0.9,0.35
+Piperine,EC20,NoBckg95,18,Cells Energy wv4,-2.5,Cells,wv4,texture,0,0,0,-7.2,2.87
+Piperine,EC20,NoBckg95,19,Nuclei Gyration Radius wv1,-2.333,Nuclei,wv1,size/shape,0,0,0,-1.9,0.82
+Piperine,EC20,NoBckg95,20,Cells Entropy wv2,-2.317,Cells,wv2,texture,0,0,0,-0.5,0.24
+Piperine,EC50,ALL108,1,Nuclei Area wv1,-32.13,Nuclei,wv1,size/shape,0,0,0,-9.4,0.29
+Piperine,EC50,ALL108,2,Cells Cell/Bckg Intensity wv3,24.253,Cells,wv3,background,1,1,1,70.4,2.9
+Piperine,EC50,ALL108,3,Cells Cell/Bckg Intensity wv4,23.158,Cells,wv4,background,1,1,1,30.9,1.33
+Piperine,EC50,ALL108,4,Nuclei Grey Level Non uniformity wv1,-19.626,Nuclei,wv1,texture,0,0,0,-15.4,0.78
+Piperine,EC50,ALL108,5,Cells Total Intensity-Bckg (Cyto) wv5,13.313,Cells,wv5,background,1,0,0,31.8,2.39
+Piperine,EC50,ALL108,6,Cells Intensity-Bckg(Cyto) wv2,11.72,Cells,wv2,background,1,0,0,50.9,4.35
+Piperine,EC50,ALL108,7,Cells Grey Level Non uniformity wv4,-11.277,Cells,wv4,texture,0,0,0,-13.5,1.2
+Piperine,EC50,ALL108,8,Nuclei Intensity wv2,8.998,Nuclei,wv2,intensity,0,0,0,19.2,2.14
+Piperine,EC50,ALL108,9,Cells Entropy wv4,8.842,Cells,wv4,texture,0,0,0,3.1,0.35
+Piperine,EC50,ALL108,10,Nuclei Energy wv1,8.638,Nuclei,wv1,texture,0,0,0,7.6,0.88
+Piperine,EC50,ALL108,11,Nuclei Intensity wv1,7.27,Nuclei,wv1,intensity,0,0,0,14.8,2.04
+Piperine,EC50,ALL108,12,Cells Energy wv4,-7.235,Cells,wv4,texture,0,0,0,-20.8,2.87
+Piperine,EC50,ALL108,13,Cells Bckg Intensity wv2,-6.797,Cells,wv2,background,1,0,0,-18.1,2.67
+Piperine,EC50,ALL108,14,Cells Intensity (Cell) wv4,6.686,Cells,wv4,intensity,0,0,0,49.6,7.42
+Piperine,EC50,ALL108,15,Nuclei Intensity CV wv3,5.961,Nuclei,wv3,texture,0,0,0,7.4,1.24
+Piperine,EC50,ALL108,16,Cells Diameter wv3,-5.796,Cells,wv3,size/shape,0,0,0,-5.3,0.92
+Piperine,EC50,ALL108,17,Nuclei Gyration Radius wv1,-5.505,Nuclei,wv1,size/shape,0,0,0,-4.5,0.82
+Piperine,EC50,ALL108,18,Organelles Organelle/Cyto Intensity wv4,5.291,Organelles,wv4,intensity,0,1,0,4.0,0.75
+Piperine,EC50,ALL108,19,Cells Intensity (Cell) wv2,5.185,Cells,wv2,intensity,0,0,0,16.2,3.13
+Piperine,EC50,ALL108,20,Cells Low Grey Level Run Emphasis wv4,-5.054,Cells,wv4,texture,0,0,0,-42.7,8.44
+Piperine,EC50,NoBckg95,1,Nuclei Area wv1,-32.13,Nuclei,wv1,size/shape,0,0,0,-9.4,0.29
+Piperine,EC50,NoBckg95,2,Nuclei Grey Level Non uniformity wv1,-19.626,Nuclei,wv1,texture,0,0,0,-15.4,0.78
+Piperine,EC50,NoBckg95,3,Cells Grey Level Non uniformity wv4,-11.277,Cells,wv4,texture,0,0,0,-13.5,1.2
+Piperine,EC50,NoBckg95,4,Nuclei Intensity wv2,8.998,Nuclei,wv2,intensity,0,0,0,19.2,2.14
+Piperine,EC50,NoBckg95,5,Cells Entropy wv4,8.842,Cells,wv4,texture,0,0,0,3.1,0.35
+Piperine,EC50,NoBckg95,6,Nuclei Energy wv1,8.638,Nuclei,wv1,texture,0,0,0,7.6,0.88
+Piperine,EC50,NoBckg95,7,Nuclei Intensity wv1,7.27,Nuclei,wv1,intensity,0,0,0,14.8,2.04
+Piperine,EC50,NoBckg95,8,Cells Energy wv4,-7.235,Cells,wv4,texture,0,0,0,-20.8,2.87
+Piperine,EC50,NoBckg95,9,Cells Intensity (Cell) wv4,6.686,Cells,wv4,intensity,0,0,0,49.6,7.42
+Piperine,EC50,NoBckg95,10,Nuclei Intensity CV wv3,5.961,Nuclei,wv3,texture,0,0,0,7.4,1.24
+Piperine,EC50,NoBckg95,11,Cells Diameter wv3,-5.796,Cells,wv3,size/shape,0,0,0,-5.3,0.92
+Piperine,EC50,NoBckg95,12,Nuclei Gyration Radius wv1,-5.505,Nuclei,wv1,size/shape,0,0,0,-4.5,0.82
+Piperine,EC50,NoBckg95,13,Organelles Organelle/Cyto Intensity wv4,5.291,Organelles,wv4,intensity,0,1,0,4.0,0.75
+Piperine,EC50,NoBckg95,14,Cells Intensity (Cell) wv2,5.185,Cells,wv2,intensity,0,0,0,16.2,3.13
+Piperine,EC50,NoBckg95,15,Cells Low Grey Level Run Emphasis wv4,-5.054,Cells,wv4,texture,0,0,0,-42.7,8.44
+Piperine,EC50,NoBckg95,16,Nuclei Low Grey Level Run Emphasis wv2,-5.035,Nuclei,wv2,texture,0,0,0,-23.9,4.75
+Piperine,EC50,NoBckg95,17,Cells Area wv3,-4.966,Cells,wv3,size/shape,0,0,0,-11.8,2.38
+Piperine,EC50,NoBckg95,18,Organelles Total Intensity wv4,4.681,Organelles,wv4,intensity,0,0,0,30.3,6.48
+Piperine,EC50,NoBckg95,19,Cells Intensity (Cell) wv3,4.495,Cells,wv3,intensity,0,0,0,20.6,4.59
+Piperine,EC50,NoBckg95,20,Nuclei Entropy wv5,-4.237,Nuclei,wv5,texture,0,0,0,-0.4,0.1
+Piperine,EC90,ALL108,1,Cells Cell/Bckg Intensity wv4,72.719,Cells,wv4,background,1,1,1,96.9,1.33
+Piperine,EC90,ALL108,2,Nuclei Area wv1,-53.442,Nuclei,wv1,size/shape,0,0,0,-15.7,0.29
+Piperine,EC90,ALL108,3,Cells Cell/Bckg Intensity wv3,47.21,Cells,wv3,background,1,1,1,137.1,2.9
+Piperine,EC90,ALL108,4,Nuclei Grey Level Non uniformity wv1,-36.291,Nuclei,wv1,texture,0,0,0,-28.4,0.78
+Piperine,EC90,ALL108,5,Cells Intensity (Cell) wv4,32.752,Cells,wv4,intensity,0,0,0,243.2,7.42
+Piperine,EC90,ALL108,6,Organelles Total Intensity wv4,28.493,Organelles,wv4,intensity,0,0,0,184.5,6.48
+Piperine,EC90,ALL108,7,Cells Grey Level Non uniformity wv4,-24.961,Cells,wv4,texture,0,0,0,-29.9,1.2
+Piperine,EC90,ALL108,8,Cells Entropy wv4,20.417,Cells,wv4,texture,0,0,0,7.1,0.35
+Piperine,EC90,ALL108,9,Cells Total Intensity-Bckg (Cyto) wv5,20.129,Cells,wv5,background,1,0,0,48.1,2.39
+Piperine,EC90,ALL108,10,Cells Intensity-Bckg(Cyto) wv2,16.774,Cells,wv2,background,1,0,0,72.9,4.35
+Piperine,EC90,ALL108,11,Nuclei Intensity wv2,15.584,Nuclei,wv2,intensity,0,0,0,33.3,2.14
+Piperine,EC90,ALL108,12,Nuclei Intensity wv1,14.983,Nuclei,wv1,intensity,0,0,0,30.5,2.04
+Piperine,EC90,ALL108,13,Nuclei Energy wv1,14.462,Nuclei,wv1,texture,0,0,0,12.8,0.88
+Piperine,EC90,ALL108,14,Cells Skewness wv4,-13.097,Cells,wv4,texture,0,0,0,-58.6,4.47
+Piperine,EC90,ALL108,15,Cells Energy wv4,-12.169,Cells,wv4,texture,0,0,0,-34.9,2.87
+Piperine,EC90,ALL108,16,Cells Cyto Intensity/Global Bckg wv4,11.087,Cells,wv4,background,1,1,1,89.0,8.03
+Piperine,EC90,ALL108,17,Cells Low Grey Level Run Emphasis wv4,-10.14,Cells,wv4,texture,0,0,0,-85.6,8.44
+Piperine,EC90,ALL108,18,Cells Intensity (Cell) wv3,9.586,Cells,wv3,intensity,0,0,0,44.0,4.59
+Piperine,EC90,ALL108,19,Nuclei Intensity CV wv3,9.581,Nuclei,wv3,texture,0,0,0,11.9,1.24
+Piperine,EC90,ALL108,20,Nuclei Total Intensity-Bckg wv1,9.55,Nuclei,wv1,background,1,0,0,19.0,1.99
+Piperine,EC90,NoBckg95,1,Nuclei Area wv1,-53.442,Nuclei,wv1,size/shape,0,0,0,-15.7,0.29
+Piperine,EC90,NoBckg95,2,Nuclei Grey Level Non uniformity wv1,-36.291,Nuclei,wv1,texture,0,0,0,-28.4,0.78
+Piperine,EC90,NoBckg95,3,Cells Intensity (Cell) wv4,32.752,Cells,wv4,intensity,0,0,0,243.2,7.42
+Piperine,EC90,NoBckg95,4,Organelles Total Intensity wv4,28.493,Organelles,wv4,intensity,0,0,0,184.5,6.48
+Piperine,EC90,NoBckg95,5,Cells Grey Level Non uniformity wv4,-24.961,Cells,wv4,texture,0,0,0,-29.9,1.2
+Piperine,EC90,NoBckg95,6,Cells Entropy wv4,20.417,Cells,wv4,texture,0,0,0,7.1,0.35
+Piperine,EC90,NoBckg95,7,Nuclei Intensity wv2,15.584,Nuclei,wv2,intensity,0,0,0,33.3,2.14
+Piperine,EC90,NoBckg95,8,Nuclei Intensity wv1,14.983,Nuclei,wv1,intensity,0,0,0,30.5,2.04
+Piperine,EC90,NoBckg95,9,Nuclei Energy wv1,14.462,Nuclei,wv1,texture,0,0,0,12.8,0.88
+Piperine,EC90,NoBckg95,10,Cells Skewness wv4,-13.097,Cells,wv4,texture,0,0,0,-58.6,4.47
+Piperine,EC90,NoBckg95,11,Cells Energy wv4,-12.169,Cells,wv4,texture,0,0,0,-34.9,2.87
+Piperine,EC90,NoBckg95,12,Cells Low Grey Level Run Emphasis wv4,-10.14,Cells,wv4,texture,0,0,0,-85.6,8.44
+Piperine,EC90,NoBckg95,13,Cells Intensity (Cell) wv3,9.586,Cells,wv3,intensity,0,0,0,44.0,4.59
+Piperine,EC90,NoBckg95,14,Nuclei Intensity CV wv3,9.581,Nuclei,wv3,texture,0,0,0,11.9,1.24
+Piperine,EC90,NoBckg95,15,Cells Energy wv3,-8.719,Cells,wv3,texture,0,0,0,-6.6,0.76
+Piperine,EC90,NoBckg95,16,Cells Intensity (Cell) wv2,8.582,Cells,wv2,intensity,0,0,0,26.8,3.13
+Piperine,EC90,NoBckg95,17,Nuclei Gyration Radius wv1,-8.167,Nuclei,wv1,size/shape,0,0,0,-6.7,0.82
+Piperine,EC90,NoBckg95,18,Cells Run Length Non uniformity wv3,7.615,Cells,wv3,texture,0,0,0,19.1,2.5
+Piperine,EC90,NoBckg95,19,Nuclei Intensity CV wv2,7.323,Nuclei,wv2,texture,0,0,0,21.2,2.89
+Piperine,EC90,NoBckg95,20,Nuclei Low Grey Level Run Emphasis wv2,-7.206,Nuclei,wv2,texture,0,0,0,-34.2,4.75
+Cmpd 1,EC20,ALL108,1,Cells Energy wv3,-3.773,Cells,wv3,texture,0,0,0,-2.9,0.76
+Cmpd 1,EC20,ALL108,2,Cells Entropy wv4,3.469,Cells,wv4,texture,0,0,0,1.2,0.35
+Cmpd 1,EC20,ALL108,3,Nuclei Energy wv1,3.406,Nuclei,wv1,texture,0,0,0,3.0,0.88
+Cmpd 1,EC20,ALL108,4,Cells Energy wv4,-3.228,Cells,wv4,texture,0,0,0,-9.3,2.87
+Cmpd 1,EC20,ALL108,5,Nuclei cg Y wv1,2.92,Nuclei,wv1,position/technical,0,0,0,5.7,1.94
+Cmpd 1,EC20,ALL108,6,Nuclei Displacement wv1,-2.627,Nuclei,wv1,position/technical,0,0,0,-2.5,0.97
+Cmpd 1,EC20,ALL108,7,Organelles Area wv4,2.62,Organelles,wv4,size/shape,0,0,0,9.4,3.58
+Cmpd 1,EC20,ALL108,8,Cells Max Intensity wv3,2.428,Cells,wv3,intensity,0,0,0,24.9,10.24
+Cmpd 1,EC20,ALL108,9,Cells Kurtosis wv4,-2.377,Cells,wv4,texture,0,0,0,-13.5,5.7
+Cmpd 1,EC20,ALL108,10,Organelles Total Intensity wv4,2.277,Organelles,wv4,intensity,0,0,0,14.7,6.48
+Cmpd 1,EC20,ALL108,11,Cells Low Grey Level Run Emphasis wv4,-2.211,Cells,wv4,texture,0,0,0,-18.7,8.44
+Cmpd 1,EC20,ALL108,12,Cells Grey Level Non uniformity wv4,2.109,Cells,wv4,texture,0,0,0,2.5,1.2
+Cmpd 1,EC20,ALL108,13,Cells Total Intensity-Bckg (Cyto) wv5,2.072,Cells,wv5,background,1,0,0,4.9,2.39
+Cmpd 1,EC20,ALL108,14,Cells Intensity (Cell) wv4,1.967,Cells,wv4,intensity,0,0,0,14.6,7.42
+Cmpd 1,EC20,ALL108,15,Nuclei Max Intensity wv3,1.855,Nuclei,wv3,intensity,0,0,0,17.5,9.41
+Cmpd 1,EC20,ALL108,16,Organelles Spacing wv4,1.666,Organelles,wv4,position/technical,0,0,0,3.6,2.15
+Cmpd 1,EC20,ALL108,17,Cells Intensity (Cell) wv2,1.665,Cells,wv2,intensity,0,0,0,5.2,3.13
+Cmpd 1,EC20,ALL108,18,Nuclei Intensity wv2,1.636,Nuclei,wv2,intensity,0,0,0,3.5,2.14
+Cmpd 1,EC20,ALL108,19,Nuclei Energy wv5,-1.576,Nuclei,wv5,texture,0,0,0,-1.1,0.7
+Cmpd 1,EC20,ALL108,20,Cells Intensity (Cyto) wv5,1.547,Cells,wv5,intensity,0,0,0,6.4,4.14
+Cmpd 1,EC20,NoBckg95,1,Cells Energy wv3,-3.773,Cells,wv3,texture,0,0,0,-2.9,0.76
+Cmpd 1,EC20,NoBckg95,2,Cells Entropy wv4,3.469,Cells,wv4,texture,0,0,0,1.2,0.35
+Cmpd 1,EC20,NoBckg95,3,Nuclei Energy wv1,3.406,Nuclei,wv1,texture,0,0,0,3.0,0.88
+Cmpd 1,EC20,NoBckg95,4,Cells Energy wv4,-3.228,Cells,wv4,texture,0,0,0,-9.3,2.87
+Cmpd 1,EC20,NoBckg95,5,Nuclei cg Y wv1,2.92,Nuclei,wv1,position/technical,0,0,0,5.7,1.94
+Cmpd 1,EC20,NoBckg95,6,Nuclei Displacement wv1,-2.627,Nuclei,wv1,position/technical,0,0,0,-2.5,0.97
+Cmpd 1,EC20,NoBckg95,7,Organelles Area wv4,2.62,Organelles,wv4,size/shape,0,0,0,9.4,3.58
+Cmpd 1,EC20,NoBckg95,8,Cells Max Intensity wv3,2.428,Cells,wv3,intensity,0,0,0,24.9,10.24
+Cmpd 1,EC20,NoBckg95,9,Cells Kurtosis wv4,-2.377,Cells,wv4,texture,0,0,0,-13.5,5.7
+Cmpd 1,EC20,NoBckg95,10,Organelles Total Intensity wv4,2.277,Organelles,wv4,intensity,0,0,0,14.7,6.48
+Cmpd 1,EC20,NoBckg95,11,Cells Low Grey Level Run Emphasis wv4,-2.211,Cells,wv4,texture,0,0,0,-18.7,8.44
+Cmpd 1,EC20,NoBckg95,12,Cells Grey Level Non uniformity wv4,2.109,Cells,wv4,texture,0,0,0,2.5,1.2
+Cmpd 1,EC20,NoBckg95,13,Cells Intensity (Cell) wv4,1.967,Cells,wv4,intensity,0,0,0,14.6,7.42
+Cmpd 1,EC20,NoBckg95,14,Nuclei Max Intensity wv3,1.855,Nuclei,wv3,intensity,0,0,0,17.5,9.41
+Cmpd 1,EC20,NoBckg95,15,Organelles Spacing wv4,1.666,Organelles,wv4,position/technical,0,0,0,3.6,2.15
+Cmpd 1,EC20,NoBckg95,16,Cells Intensity (Cell) wv2,1.665,Cells,wv2,intensity,0,0,0,5.2,3.13
+Cmpd 1,EC20,NoBckg95,17,Nuclei Intensity wv2,1.636,Nuclei,wv2,intensity,0,0,0,3.5,2.14
+Cmpd 1,EC20,NoBckg95,18,Nuclei Energy wv5,-1.576,Nuclei,wv5,texture,0,0,0,-1.1,0.7
+Cmpd 1,EC20,NoBckg95,19,Cells Intensity (Cyto) wv5,1.547,Cells,wv5,intensity,0,0,0,6.4,4.14
+Cmpd 1,EC20,NoBckg95,20,Cells Light Flux wv4,-1.544,Cells,wv4,intensity,0,0,0,-1.4,0.92
+Cmpd 1,EC50,ALL108,1,Nuclei Area wv1,-27.536,Nuclei,wv1,size/shape,0,0,0,-8.1,0.29
+Cmpd 1,EC50,ALL108,2,Cells Cell/Bckg Intensity wv3,22.723,Cells,wv3,background,1,1,1,66.0,2.9
+Cmpd 1,EC50,ALL108,3,Cells Cell/Bckg Intensity wv4,21.979,Cells,wv4,background,1,1,1,29.3,1.33
+Cmpd 1,EC50,ALL108,4,Nuclei Grey Level Non uniformity wv1,-15.693,Nuclei,wv1,texture,0,0,0,-12.3,0.78
+Cmpd 1,EC50,ALL108,5,Cells Entropy wv4,12.325,Cells,wv4,texture,0,0,0,4.3,0.35
+Cmpd 1,EC50,ALL108,6,Cells Total Intensity-Bckg (Cyto) wv5,10.034,Cells,wv5,background,1,0,0,24.0,2.39
+Cmpd 1,EC50,ALL108,7,Cells Energy wv4,-9.823,Cells,wv4,texture,0,0,0,-28.2,2.87
+Cmpd 1,EC50,ALL108,8,Organelles Total Intensity wv4,9.762,Organelles,wv4,intensity,0,0,0,63.2,6.48
+Cmpd 1,EC50,ALL108,9,Cells Intensity-Bckg(Cyto) wv2,9.37,Cells,wv2,background,1,0,0,40.7,4.35
+Cmpd 1,EC50,ALL108,10,Cells Bckg Intensity wv2,-8.917,Cells,wv2,background,1,0,0,-23.8,2.67
+Cmpd 1,EC50,ALL108,11,Cells Energy wv3,-8.821,Cells,wv3,texture,0,0,0,-6.7,0.76
+Cmpd 1,EC50,ALL108,12,Cells Intensity (Cell) wv4,8.555,Cells,wv4,intensity,0,0,0,63.5,7.42
+Cmpd 1,EC50,ALL108,13,Cells Grey Level Non uniformity wv4,-7.739,Cells,wv4,texture,0,0,0,-9.3,1.2
+Cmpd 1,EC50,ALL108,14,Cells Low Grey Level Run Emphasis wv4,-7.599,Cells,wv4,texture,0,0,0,-64.2,8.44
+Cmpd 1,EC50,ALL108,15,Nuclei Energy wv1,7.379,Nuclei,wv1,texture,0,0,0,6.5,0.88
+Cmpd 1,EC50,ALL108,16,Nuclei Intensity CV wv3,7.22,Nuclei,wv3,texture,0,0,0,9.0,1.24
+Cmpd 1,EC50,ALL108,17,Organelles Area wv4,6.389,Organelles,wv4,size/shape,0,0,0,22.9,3.58
+Cmpd 1,EC50,ALL108,18,Cells Kurtosis wv4,-6.287,Cells,wv4,texture,0,0,0,-35.8,5.7
+Cmpd 1,EC50,ALL108,19,Organelles Organelle/Cyto Intensity wv4,6.046,Organelles,wv4,intensity,0,1,0,4.5,0.75
+Cmpd 1,EC50,ALL108,20,Nuclei Entropy wv5,-5.765,Nuclei,wv5,texture,0,0,0,-0.6,0.1
+Cmpd 1,EC50,NoBckg95,1,Nuclei Area wv1,-27.536,Nuclei,wv1,size/shape,0,0,0,-8.1,0.29
+Cmpd 1,EC50,NoBckg95,2,Nuclei Grey Level Non uniformity wv1,-15.693,Nuclei,wv1,texture,0,0,0,-12.3,0.78
+Cmpd 1,EC50,NoBckg95,3,Cells Entropy wv4,12.325,Cells,wv4,texture,0,0,0,4.3,0.35
+Cmpd 1,EC50,NoBckg95,4,Cells Energy wv4,-9.823,Cells,wv4,texture,0,0,0,-28.2,2.87
+Cmpd 1,EC50,NoBckg95,5,Organelles Total Intensity wv4,9.762,Organelles,wv4,intensity,0,0,0,63.2,6.48
+Cmpd 1,EC50,NoBckg95,6,Cells Energy wv3,-8.821,Cells,wv3,texture,0,0,0,-6.7,0.76
+Cmpd 1,EC50,NoBckg95,7,Cells Intensity (Cell) wv4,8.555,Cells,wv4,intensity,0,0,0,63.5,7.42
+Cmpd 1,EC50,NoBckg95,8,Cells Grey Level Non uniformity wv4,-7.739,Cells,wv4,texture,0,0,0,-9.3,1.2
+Cmpd 1,EC50,NoBckg95,9,Cells Low Grey Level Run Emphasis wv4,-7.599,Cells,wv4,texture,0,0,0,-64.2,8.44
+Cmpd 1,EC50,NoBckg95,10,Nuclei Energy wv1,7.379,Nuclei,wv1,texture,0,0,0,6.5,0.88
+Cmpd 1,EC50,NoBckg95,11,Nuclei Intensity CV wv3,7.22,Nuclei,wv3,texture,0,0,0,9.0,1.24
+Cmpd 1,EC50,NoBckg95,12,Organelles Area wv4,6.389,Organelles,wv4,size/shape,0,0,0,22.9,3.58
+Cmpd 1,EC50,NoBckg95,13,Cells Kurtosis wv4,-6.287,Cells,wv4,texture,0,0,0,-35.8,5.7
+Cmpd 1,EC50,NoBckg95,14,Organelles Organelle/Cyto Intensity wv4,6.046,Organelles,wv4,intensity,0,1,0,4.5,0.75
+Cmpd 1,EC50,NoBckg95,15,Nuclei Entropy wv5,-5.765,Nuclei,wv5,texture,0,0,0,-0.6,0.1
+Cmpd 1,EC50,NoBckg95,16,Nuclei Gyration Radius wv1,-5.649,Nuclei,wv1,size/shape,0,0,0,-4.6,0.82
+Cmpd 1,EC50,NoBckg95,17,Organelles Org per Cell wv4,-5.368,Organelles,wv4,size/shape,0,0,0,-26.9,5.01
+Cmpd 1,EC50,NoBckg95,18,Nuclei Energy wv5,5.058,Nuclei,wv5,texture,0,0,0,3.5,0.7
+Cmpd 1,EC50,NoBckg95,19,Nuclei Intensity wv2,4.161,Nuclei,wv2,intensity,0,0,0,8.9,2.14
+Cmpd 1,EC50,NoBckg95,20,Cells Run Length Non uniformity wv3,3.845,Cells,wv3,texture,0,0,0,9.6,2.5
+Cmpd 1,EC90,ALL108,1,Nuclei Area wv1,-65.674,Nuclei,wv1,size/shape,0,0,0,-19.3,0.29
+Cmpd 1,EC90,ALL108,2,Cells Cell/Bckg Intensity wv3,53.016,Cells,wv3,background,1,1,1,154.0,2.9
+Cmpd 1,EC90,ALL108,3,Nuclei Grey Level Non uniformity wv1,-37.347,Nuclei,wv1,texture,0,0,0,-29.3,0.78
+Cmpd 1,EC90,ALL108,4,Cells Total Intensity-Bckg (Cyto) wv5,23.258,Cells,wv5,background,1,0,0,55.5,2.39
+Cmpd 1,EC90,ALL108,5,Cells Intensity-Bckg(Cyto) wv2,23.141,Cells,wv2,background,1,0,0,100.6,4.35
+Cmpd 1,EC90,ALL108,6,Cells Cell/Bckg Intensity wv4,17.836,Cells,wv4,background,1,1,1,23.8,1.33
+Cmpd 1,EC90,ALL108,7,Nuclei Energy wv1,17.628,Nuclei,wv1,texture,0,0,0,15.6,0.88
+Cmpd 1,EC90,ALL108,8,Nuclei Intensity/Global Bckg wv1,16.649,Nuclei,wv1,background,1,1,1,230.2,13.82
+Cmpd 1,EC90,ALL108,9,Nuclei Intensity wv2,15.375,Nuclei,wv2,intensity,0,0,0,32.8,2.14
+Cmpd 1,EC90,ALL108,10,Cells Skewness wv4,-14.652,Cells,wv4,texture,0,0,0,-65.5,4.47
+Cmpd 1,EC90,ALL108,11,Nuclei Intensity CV wv1,14.066,Nuclei,wv1,texture,0,0,0,18.2,1.29
+Cmpd 1,EC90,ALL108,12,Nuclei Gyration Radius wv1,-12.505,Nuclei,wv1,size/shape,0,0,0,-10.2,0.82
+Cmpd 1,EC90,ALL108,13,Cells Grey Level Non uniformity wv4,-12.183,Cells,wv4,texture,0,0,0,-14.6,1.2
+Cmpd 1,EC90,ALL108,14,Cells Kurtosis wv4,-12.144,Cells,wv4,texture,0,0,0,-69.2,5.7
+Cmpd 1,EC90,ALL108,15,Nuclei Intensity wv1,11.093,Nuclei,wv1,intensity,0,0,0,22.6,2.04
+Cmpd 1,EC90,ALL108,16,Cells Cyto Intensity/Global Bckg wv3,10.914,Cells,wv3,background,1,1,1,197.2,18.07
+Cmpd 1,EC90,ALL108,17,Nuclei Entropy wv5,-9.73,Nuclei,wv5,texture,0,0,0,-1.0,0.1
+Cmpd 1,EC90,ALL108,18,Cells Intensity (Cell) wv2,9.396,Cells,wv2,intensity,0,0,0,29.4,3.13
+Cmpd 1,EC90,ALL108,19,Nuclei Total Intensity-Bckg wv1,8.678,Nuclei,wv1,background,1,0,0,17.3,1.99
+Cmpd 1,EC90,ALL108,20,Cells Form Factor wv3,7.908,Cells,wv3,size/shape,0,0,0,6.7,0.85
+Cmpd 1,EC90,NoBckg95,1,Nuclei Area wv1,-65.674,Nuclei,wv1,size/shape,0,0,0,-19.3,0.29
+Cmpd 1,EC90,NoBckg95,2,Nuclei Grey Level Non uniformity wv1,-37.347,Nuclei,wv1,texture,0,0,0,-29.3,0.78
+Cmpd 1,EC90,NoBckg95,3,Nuclei Energy wv1,17.628,Nuclei,wv1,texture,0,0,0,15.6,0.88
+Cmpd 1,EC90,NoBckg95,4,Nuclei Intensity wv2,15.375,Nuclei,wv2,intensity,0,0,0,32.8,2.14
+Cmpd 1,EC90,NoBckg95,5,Cells Skewness wv4,-14.652,Cells,wv4,texture,0,0,0,-65.5,4.47
+Cmpd 1,EC90,NoBckg95,6,Nuclei Intensity CV wv1,14.066,Nuclei,wv1,texture,0,0,0,18.2,1.29
+Cmpd 1,EC90,NoBckg95,7,Nuclei Gyration Radius wv1,-12.505,Nuclei,wv1,size/shape,0,0,0,-10.2,0.82
+Cmpd 1,EC90,NoBckg95,8,Cells Grey Level Non uniformity wv4,-12.183,Cells,wv4,texture,0,0,0,-14.6,1.2
+Cmpd 1,EC90,NoBckg95,9,Cells Kurtosis wv4,-12.144,Cells,wv4,texture,0,0,0,-69.2,5.7
+Cmpd 1,EC90,NoBckg95,10,Nuclei Intensity wv1,11.093,Nuclei,wv1,intensity,0,0,0,22.6,2.04
+Cmpd 1,EC90,NoBckg95,11,Nuclei Entropy wv5,-9.73,Nuclei,wv5,texture,0,0,0,-1.0,0.1
+Cmpd 1,EC90,NoBckg95,12,Cells Intensity (Cell) wv2,9.396,Cells,wv2,intensity,0,0,0,29.4,3.13
+Cmpd 1,EC90,NoBckg95,13,Cells Form Factor wv3,7.908,Cells,wv3,size/shape,0,0,0,6.7,0.85
+Cmpd 1,EC90,NoBckg95,14,Cells Diameter wv3,-7.616,Cells,wv3,size/shape,0,0,0,-7.0,0.92
+Cmpd 1,EC90,NoBckg95,15,Nuclei Energy wv5,7.522,Nuclei,wv5,texture,0,0,0,5.2,0.7
+Cmpd 1,EC90,NoBckg95,16,Nuclei Low Grey Level Run Emphasis wv2,-7.429,Nuclei,wv2,texture,0,0,0,-35.3,4.75
+Cmpd 1,EC90,NoBckg95,17,Organelles Organelle/Cyto Intensity wv4,-7.406,Organelles,wv4,intensity,0,1,0,-5.5,0.75
+Cmpd 1,EC90,NoBckg95,18,Cells Area wv3,-7.383,Cells,wv3,size/shape,0,0,0,-17.6,2.38
+Cmpd 1,EC90,NoBckg95,19,Cells Intensity Spreading wv3,-6.732,Cells,wv3,texture,0,0,0,-4.4,0.65
+Cmpd 1,EC90,NoBckg95,20,Cells Intensity (Cyto) wv2,6.557,Cells,wv2,intensity,0,0,0,25.2,3.84
+Cmpd 2,EC20,ALL108,1,Cells Cell/Bckg Intensity wv3,29.859,Cells,wv3,background,1,1,1,86.7,2.9
+Cmpd 2,EC20,ALL108,2,Cells Cell/Bckg Intensity wv4,23.957,Cells,wv4,background,1,1,1,31.9,1.33
+Cmpd 2,EC20,ALL108,3,Nuclei Area wv1,-21.689,Nuclei,wv1,size/shape,0,0,0,-6.4,0.29
+Cmpd 2,EC20,ALL108,4,Nuclei Grey Level Non uniformity wv1,-19.387,Nuclei,wv1,texture,0,0,0,-15.2,0.78
+Cmpd 2,EC20,ALL108,5,Cells Total Intensity-Bckg (Cyto) wv5,18.641,Cells,wv5,background,1,0,0,44.5,2.39
+Cmpd 2,EC20,ALL108,6,Cells Intensity-Bckg(Cyto) wv2,15.389,Cells,wv2,background,1,0,0,66.9,4.35
+Cmpd 2,EC20,ALL108,7,Nuclei Intensity wv2,14.852,Nuclei,wv2,intensity,0,0,0,31.7,2.14
+Cmpd 2,EC20,ALL108,8,Cells Entropy wv4,12.031,Cells,wv4,texture,0,0,0,4.2,0.35
+Cmpd 2,EC20,ALL108,9,Nuclei Energy wv1,11.36,Nuclei,wv1,texture,0,0,0,10.0,0.88
+Cmpd 2,EC20,ALL108,10,Nuclei Total Intensity wv2,10.321,Nuclei,wv2,intensity,0,0,0,26.4,2.56
+Cmpd 2,EC20,ALL108,11,Organelles Total Intensity wv4,9.991,Organelles,wv4,intensity,0,0,0,64.7,6.48
+Cmpd 2,EC20,ALL108,12,Cells Energy wv3,-9.835,Cells,wv3,texture,0,0,0,-7.4,0.76
+Cmpd 2,EC20,ALL108,13,Nuclei Intensity wv1,9.128,Nuclei,wv1,intensity,0,0,0,18.6,2.04
+Cmpd 2,EC20,ALL108,14,Cells Intensity (Cell) wv2,8.881,Cells,wv2,intensity,0,0,0,27.8,3.13
+Cmpd 2,EC20,ALL108,15,Cells Energy wv4,-8.657,Cells,wv4,texture,0,0,0,-24.8,2.87
+Cmpd 2,EC20,ALL108,16,Cells Intensity (Cell) wv4,8.123,Cells,wv4,intensity,0,0,0,60.3,7.42
+Cmpd 2,EC20,ALL108,17,Cells Total Intensity (Cell) wv2,7.352,Cells,wv2,intensity,0,0,0,23.3,3.17
+Cmpd 2,EC20,ALL108,18,Cells Grey Level Non uniformity wv4,-7.008,Cells,wv4,texture,0,0,0,-8.4,1.2
+Cmpd 2,EC20,ALL108,19,Cells Intensity (Cyto) wv5,6.808,Cells,wv5,intensity,0,0,0,28.2,4.14
+Cmpd 2,EC20,ALL108,20,Cells Intensity (Cyto) wv2,6.648,Cells,wv2,intensity,0,0,0,25.6,3.84
+Cmpd 2,EC20,NoBckg95,1,Nuclei Area wv1,-21.689,Nuclei,wv1,size/shape,0,0,0,-6.4,0.29
+Cmpd 2,EC20,NoBckg95,2,Nuclei Grey Level Non uniformity wv1,-19.387,Nuclei,wv1,texture,0,0,0,-15.2,0.78
+Cmpd 2,EC20,NoBckg95,3,Nuclei Intensity wv2,14.852,Nuclei,wv2,intensity,0,0,0,31.7,2.14
+Cmpd 2,EC20,NoBckg95,4,Cells Entropy wv4,12.031,Cells,wv4,texture,0,0,0,4.2,0.35
+Cmpd 2,EC20,NoBckg95,5,Nuclei Energy wv1,11.36,Nuclei,wv1,texture,0,0,0,10.0,0.88
+Cmpd 2,EC20,NoBckg95,6,Nuclei Total Intensity wv2,10.321,Nuclei,wv2,intensity,0,0,0,26.4,2.56
+Cmpd 2,EC20,NoBckg95,7,Organelles Total Intensity wv4,9.991,Organelles,wv4,intensity,0,0,0,64.7,6.48
+Cmpd 2,EC20,NoBckg95,8,Cells Energy wv3,-9.835,Cells,wv3,texture,0,0,0,-7.4,0.76
+Cmpd 2,EC20,NoBckg95,9,Nuclei Intensity wv1,9.128,Nuclei,wv1,intensity,0,0,0,18.6,2.04
+Cmpd 2,EC20,NoBckg95,10,Cells Intensity (Cell) wv2,8.881,Cells,wv2,intensity,0,0,0,27.8,3.13
+Cmpd 2,EC20,NoBckg95,11,Cells Energy wv4,-8.657,Cells,wv4,texture,0,0,0,-24.8,2.87
+Cmpd 2,EC20,NoBckg95,12,Cells Intensity (Cell) wv4,8.123,Cells,wv4,intensity,0,0,0,60.3,7.42
+Cmpd 2,EC20,NoBckg95,13,Cells Total Intensity (Cell) wv2,7.352,Cells,wv2,intensity,0,0,0,23.3,3.17
+Cmpd 2,EC20,NoBckg95,14,Cells Grey Level Non uniformity wv4,-7.008,Cells,wv4,texture,0,0,0,-8.4,1.2
+Cmpd 2,EC20,NoBckg95,15,Cells Intensity (Cyto) wv5,6.808,Cells,wv5,intensity,0,0,0,28.2,4.14
+Cmpd 2,EC20,NoBckg95,16,Cells Intensity (Cyto) wv2,6.648,Cells,wv2,intensity,0,0,0,25.6,3.84
+Cmpd 2,EC20,NoBckg95,17,Nuclei Low Grey Level Run Emphasis wv2,-6.334,Nuclei,wv2,texture,0,0,0,-30.1,4.75
+Cmpd 2,EC20,NoBckg95,18,Cells Intensity (Cell) wv3,6.319,Cells,wv3,intensity,0,0,0,29.0,4.59
+Cmpd 2,EC20,NoBckg95,19,Organelles Organelle/Cyto Intensity wv4,6.252,Organelles,wv4,intensity,0,1,0,4.7,0.75
+Cmpd 2,EC20,NoBckg95,20,Nuclei Total Intensity wv3,5.671,Nuclei,wv3,intensity,0,0,0,27.5,4.85
+Cmpd 2,EC50,ALL108,1,Nuclei Area wv1,-53.919,Nuclei,wv1,size/shape,0,0,0,-15.8,0.29
+Cmpd 2,EC50,ALL108,2,Cells Cell/Bckg Intensity wv3,31.278,Cells,wv3,background,1,1,1,90.8,2.9
+Cmpd 2,EC50,ALL108,3,Nuclei Grey Level Non uniformity wv1,-28.206,Nuclei,wv1,texture,0,0,0,-22.1,0.78
+Cmpd 2,EC50,ALL108,4,Cells Intensity-Bckg(Cyto) wv2,18.826,Cells,wv2,background,1,0,0,81.8,4.35
+Cmpd 2,EC50,ALL108,5,Nuclei Energy wv1,16.105,Nuclei,wv1,texture,0,0,0,14.2,0.88
+Cmpd 2,EC50,ALL108,6,Cells Total Intensity-Bckg (Cyto) wv5,15.688,Cells,wv5,background,1,0,0,37.5,2.39
+Cmpd 2,EC50,ALL108,7,Nuclei Intensity/Global Bckg wv1,13.968,Nuclei,wv1,background,1,1,1,193.1,13.82
+Cmpd 2,EC50,ALL108,8,Cells Skewness wv4,-11.139,Cells,wv4,texture,0,0,0,-49.8,4.47
+Cmpd 2,EC50,ALL108,9,Cells Cyto Intensity/Global Bckg wv3,10.539,Cells,wv3,background,1,1,1,190.4,18.07
+Cmpd 2,EC50,ALL108,10,Nuclei Intensity wv2,10.387,Nuclei,wv2,intensity,0,0,0,22.2,2.14
+Cmpd 2,EC50,ALL108,11,Nuclei Entropy wv5,-10.154,Nuclei,wv5,texture,0,0,0,-1.0,0.1
+Cmpd 2,EC50,ALL108,12,Nuclei Intensity CV wv1,9.448,Nuclei,wv1,texture,0,0,0,12.2,1.29
+Cmpd 2,EC50,ALL108,13,Cells Kurtosis wv4,-9.268,Cells,wv4,texture,0,0,0,-52.8,5.7
+Cmpd 2,EC50,ALL108,14,Nuclei Gyration Radius wv1,-8.966,Nuclei,wv1,size/shape,0,0,0,-7.3,0.82
+Cmpd 2,EC50,ALL108,15,Nuclei Energy wv5,8.88,Nuclei,wv5,texture,0,0,0,6.2,0.7
+Cmpd 2,EC50,ALL108,16,Nuclei Light Flux wv2,-8.878,Nuclei,wv2,intensity,0,0,0,-20.8,2.35
+Cmpd 2,EC50,ALL108,17,Organelles Organelle/Cyto Intensity wv4,-8.683,Organelles,wv4,intensity,0,1,0,-6.5,0.75
+Cmpd 2,EC50,ALL108,18,Cells Intensity (Cell) wv2,7.866,Cells,wv2,intensity,0,0,0,24.6,3.13
+Cmpd 2,EC50,ALL108,19,Cells Diameter wv3,-7.669,Cells,wv3,size/shape,0,0,0,-7.0,0.92
+Cmpd 2,EC50,ALL108,20,Cells Intensity CV (Cell) wv4,-7.409,Cells,wv4,texture,0,0,0,-23.0,3.11
+Cmpd 2,EC50,NoBckg95,1,Nuclei Area wv1,-53.919,Nuclei,wv1,size/shape,0,0,0,-15.8,0.29
+Cmpd 2,EC50,NoBckg95,2,Nuclei Grey Level Non uniformity wv1,-28.206,Nuclei,wv1,texture,0,0,0,-22.1,0.78
+Cmpd 2,EC50,NoBckg95,3,Nuclei Energy wv1,16.105,Nuclei,wv1,texture,0,0,0,14.2,0.88
+Cmpd 2,EC50,NoBckg95,4,Cells Skewness wv4,-11.139,Cells,wv4,texture,0,0,0,-49.8,4.47
+Cmpd 2,EC50,NoBckg95,5,Nuclei Intensity wv2,10.387,Nuclei,wv2,intensity,0,0,0,22.2,2.14
+Cmpd 2,EC50,NoBckg95,6,Nuclei Entropy wv5,-10.154,Nuclei,wv5,texture,0,0,0,-1.0,0.1
+Cmpd 2,EC50,NoBckg95,7,Nuclei Intensity CV wv1,9.448,Nuclei,wv1,texture,0,0,0,12.2,1.29
+Cmpd 2,EC50,NoBckg95,8,Cells Kurtosis wv4,-9.268,Cells,wv4,texture,0,0,0,-52.8,5.7
+Cmpd 2,EC50,NoBckg95,9,Nuclei Gyration Radius wv1,-8.966,Nuclei,wv1,size/shape,0,0,0,-7.3,0.82
+Cmpd 2,EC50,NoBckg95,10,Nuclei Energy wv5,8.88,Nuclei,wv5,texture,0,0,0,6.2,0.7
+Cmpd 2,EC50,NoBckg95,11,Nuclei Light Flux wv2,-8.878,Nuclei,wv2,intensity,0,0,0,-20.8,2.35
+Cmpd 2,EC50,NoBckg95,12,Organelles Organelle/Cyto Intensity wv4,-8.683,Organelles,wv4,intensity,0,1,0,-6.5,0.75
+Cmpd 2,EC50,NoBckg95,13,Cells Intensity (Cell) wv2,7.866,Cells,wv2,intensity,0,0,0,24.6,3.13
+Cmpd 2,EC50,NoBckg95,14,Cells Diameter wv3,-7.669,Cells,wv3,size/shape,0,0,0,-7.0,0.92
+Cmpd 2,EC50,NoBckg95,15,Cells Intensity CV (Cell) wv4,-7.409,Cells,wv4,texture,0,0,0,-23.0,3.11
+Cmpd 2,EC50,NoBckg95,16,Nuclei Intensity wv1,7.208,Nuclei,wv1,intensity,0,0,0,14.7,2.04
+Cmpd 2,EC50,NoBckg95,17,Organelles Intensity CV wv4,-6.902,Organelles,wv4,texture,0,0,0,-25.4,3.68
+Cmpd 2,EC50,NoBckg95,18,Nuclei Skewness wv1,6.778,Nuclei,wv1,texture,0,0,0,29.1,4.29
+Cmpd 2,EC50,NoBckg95,19,Cells Intensity (Cyto) wv2,6.623,Cells,wv2,intensity,0,0,0,25.5,3.84
+Cmpd 2,EC50,NoBckg95,20,Cells Light Flux wv4,-6.522,Cells,wv4,intensity,0,0,0,-6.0,0.92
+Cmpd 2,EC90,ALL108,1,Cells Cell/Bckg Intensity wv3,87.482,Cells,wv3,background,1,1,1,254.0,2.9
+Cmpd 2,EC90,ALL108,2,Nuclei Area wv1,-62.614,Nuclei,wv1,size/shape,0,0,0,-18.4,0.29
+Cmpd 2,EC90,ALL108,3,Nuclei Grey Level Non uniformity wv1,-57.217,Nuclei,wv1,texture,0,0,0,-44.8,0.78
+Cmpd 2,EC90,ALL108,4,Nuclei Intensity/Global Bckg wv1,55.257,Nuclei,wv1,background,1,1,1,763.9,13.82
+Cmpd 2,EC90,ALL108,5,Cells Cell/Bckg Intensity wv4,48.675,Cells,wv4,background,1,1,1,64.9,1.33
+Cmpd 2,EC90,ALL108,6,Cells Total Intensity-Bckg (Cyto) wv5,38.567,Cells,wv5,background,1,0,0,92.1,2.39
+Cmpd 2,EC90,ALL108,7,Nuclei Total Intensity-Bckg wv1,35.035,Nuclei,wv1,background,1,0,0,69.6,1.99
+Cmpd 2,EC90,ALL108,8,Cells Light Flux wv4,31.331,Cells,wv4,intensity,0,0,0,28.8,0.92
+Cmpd 2,EC90,ALL108,9,Nuclei Intensity wv2,30.62,Nuclei,wv2,intensity,0,0,0,65.4,2.14
+Cmpd 2,EC90,ALL108,10,Nuclei Intensity wv1,28.888,Nuclei,wv1,intensity,0,0,0,58.9,2.04
+Cmpd 2,EC90,ALL108,11,Cells Grey Level Non uniformity wv4,-28.56,Cells,wv4,texture,0,0,0,-34.2,1.2
+Cmpd 2,EC90,ALL108,12,Cells Nuc/Cyto Intensity wv2,27.488,Cells,wv2,intensity,0,1,0,57.4,2.09
+Cmpd 2,EC90,ALL108,13,Cells Intensity-Bckg(Cyto) wv2,25.707,Cells,wv2,background,1,0,0,111.7,4.35
+Cmpd 2,EC90,ALL108,14,Nuclei Intensity CV wv1,23.404,Nuclei,wv1,texture,0,0,0,30.2,1.29
+Cmpd 2,EC90,ALL108,15,Nuclei Energy wv1,20.864,Nuclei,wv1,texture,0,0,0,18.5,0.88
+Cmpd 2,EC90,ALL108,16,Cells Cyto Intensity/Global Bckg wv3,20.583,Cells,wv3,background,1,1,1,371.9,18.07
+Cmpd 2,EC90,ALL108,17,Nuclei Light Flux wv3,19.168,Nuclei,wv3,intensity,0,0,0,32.0,1.67
+Cmpd 2,EC90,ALL108,18,Nuclei Intensity CV wv2,17.235,Nuclei,wv2,texture,0,0,0,49.9,2.89
+Cmpd 2,EC90,ALL108,19,Cells Intensity Spreading wv3,-16.288,Cells,wv3,texture,0,0,0,-10.6,0.65
+Cmpd 2,EC90,ALL108,20,Nuclei Run Length Non uniformity wv5,15.871,Nuclei,wv5,texture,0,0,0,30.7,1.93
+Cmpd 2,EC90,NoBckg95,1,Nuclei Area wv1,-62.614,Nuclei,wv1,size/shape,0,0,0,-18.4,0.29
+Cmpd 2,EC90,NoBckg95,2,Nuclei Grey Level Non uniformity wv1,-57.217,Nuclei,wv1,texture,0,0,0,-44.8,0.78
+Cmpd 2,EC90,NoBckg95,3,Cells Light Flux wv4,31.331,Cells,wv4,intensity,0,0,0,28.8,0.92
+Cmpd 2,EC90,NoBckg95,4,Nuclei Intensity wv2,30.62,Nuclei,wv2,intensity,0,0,0,65.4,2.14
+Cmpd 2,EC90,NoBckg95,5,Nuclei Intensity wv1,28.888,Nuclei,wv1,intensity,0,0,0,58.9,2.04
+Cmpd 2,EC90,NoBckg95,6,Cells Grey Level Non uniformity wv4,-28.56,Cells,wv4,texture,0,0,0,-34.2,1.2
+Cmpd 2,EC90,NoBckg95,7,Cells Nuc/Cyto Intensity wv2,27.488,Cells,wv2,intensity,0,1,0,57.4,2.09
+Cmpd 2,EC90,NoBckg95,8,Nuclei Intensity CV wv1,23.404,Nuclei,wv1,texture,0,0,0,30.2,1.29
+Cmpd 2,EC90,NoBckg95,9,Nuclei Energy wv1,20.864,Nuclei,wv1,texture,0,0,0,18.5,0.88
+Cmpd 2,EC90,NoBckg95,10,Nuclei Light Flux wv3,19.168,Nuclei,wv3,intensity,0,0,0,32.0,1.67
+Cmpd 2,EC90,NoBckg95,11,Nuclei Intensity CV wv2,17.235,Nuclei,wv2,texture,0,0,0,49.9,2.89
+Cmpd 2,EC90,NoBckg95,12,Cells Intensity Spreading wv3,-16.288,Cells,wv3,texture,0,0,0,-10.6,0.65
+Cmpd 2,EC90,NoBckg95,13,Nuclei Run Length Non uniformity wv5,15.871,Nuclei,wv5,texture,0,0,0,30.7,1.93
+Cmpd 2,EC90,NoBckg95,14,Nuclei Total Intensity wv2,14.436,Nuclei,wv2,intensity,0,0,0,36.9,2.56
+Cmpd 2,EC90,NoBckg95,15,Nuclei Total Intensity wv3,14.387,Nuclei,wv3,intensity,0,0,0,69.8,4.85
+Cmpd 2,EC90,NoBckg95,16,Nuclei Intensity CV wv3,12.946,Nuclei,wv3,texture,0,0,0,16.1,1.24
+Cmpd 2,EC90,NoBckg95,17,Organelles Area wv4,-12.393,Organelles,wv4,size/shape,0,0,0,-44.4,3.58
+Cmpd 2,EC90,NoBckg95,18,Cells Intensity (Cell) wv3,12.233,Cells,wv3,intensity,0,0,0,56.1,4.59
+Cmpd 2,EC90,NoBckg95,19,Nuclei Total Intensity wv1,12.214,Nuclei,wv1,intensity,0,0,0,30.7,2.51
+Cmpd 2,EC90,NoBckg95,20,Cells Intensity (Cell) wv2,11.282,Cells,wv2,intensity,0,0,0,35.3,3.13
+Cmpd 3,EC20,ALL108,1,Nuclei Area wv1,-11.366,Nuclei,wv1,size/shape,0,0,0,-3.3,0.29
+Cmpd 3,EC20,ALL108,2,Nuclei Grey Level Non uniformity wv1,-7.345,Nuclei,wv1,texture,0,0,0,-5.8,0.78
+Cmpd 3,EC20,ALL108,3,Cells Cell/Bckg Intensity wv3,4.239,Cells,wv3,background,1,1,1,12.3,2.9
+Cmpd 3,EC20,ALL108,4,Cells Light Flux wv4,-4.006,Cells,wv4,intensity,0,0,0,-3.7,0.92
+Cmpd 3,EC20,ALL108,5,Cells Entropy wv4,3.874,Cells,wv4,texture,0,0,0,1.3,0.35
+Cmpd 3,EC20,ALL108,6,Nuclei Energy wv1,3.794,Nuclei,wv1,texture,0,0,0,3.4,0.88
+Cmpd 3,EC20,ALL108,7,Organelles Total Intensity wv4,3.417,Organelles,wv4,intensity,0,0,0,22.1,6.48
+Cmpd 3,EC20,ALL108,8,Cells Energy wv4,-3.157,Cells,wv4,texture,0,0,0,-9.1,2.87
+Cmpd 3,EC20,ALL108,9,Cells Total Intensity-Bckg (Cyto) wv5,3.075,Cells,wv5,background,1,0,0,7.3,2.39
+Cmpd 3,EC20,ALL108,10,Nuclei Intensity wv2,3.051,Nuclei,wv2,intensity,0,0,0,6.5,2.14
+Cmpd 3,EC20,ALL108,11,Cells Cell/Bckg Intensity wv4,2.897,Cells,wv4,background,1,1,1,3.9,1.33
+Cmpd 3,EC20,ALL108,12,Cells Intensity (Cell) wv4,2.684,Cells,wv4,intensity,0,0,0,19.9,7.42
+Cmpd 3,EC20,ALL108,13,Organelles Area wv4,2.684,Organelles,wv4,size/shape,0,0,0,9.6,3.58
+Cmpd 3,EC20,ALL108,14,Nuclei Intensity wv1,2.681,Nuclei,wv1,intensity,0,0,0,5.5,2.04
+Cmpd 3,EC20,ALL108,15,Nuclei Light Flux wv3,-2.382,Nuclei,wv3,intensity,0,0,0,-4.0,1.67
+Cmpd 3,EC20,ALL108,16,Cells Intensity-Bckg(Cyto) wv2,2.343,Cells,wv2,background,1,0,0,10.2,4.35
+Cmpd 3,EC20,ALL108,17,Nuclei cg Y wv1,2.307,Nuclei,wv1,position/technical,0,0,0,4.5,1.94
+Cmpd 3,EC20,ALL108,18,Organelles Org per Cell wv4,-2.293,Organelles,wv4,size/shape,0,0,0,-11.5,5.01
+Cmpd 3,EC20,ALL108,19,Cells Low Grey Level Run Emphasis wv4,-2.25,Cells,wv4,texture,0,0,0,-19.0,8.44
+Cmpd 3,EC20,ALL108,20,Organelles Elongation wv4,2.2,Organelles,wv4,size/shape,0,0,0,1.1,0.51
+Cmpd 3,EC20,NoBckg95,1,Nuclei Area wv1,-11.366,Nuclei,wv1,size/shape,0,0,0,-3.3,0.29
+Cmpd 3,EC20,NoBckg95,2,Nuclei Grey Level Non uniformity wv1,-7.345,Nuclei,wv1,texture,0,0,0,-5.8,0.78
+Cmpd 3,EC20,NoBckg95,3,Cells Light Flux wv4,-4.006,Cells,wv4,intensity,0,0,0,-3.7,0.92
+Cmpd 3,EC20,NoBckg95,4,Cells Entropy wv4,3.874,Cells,wv4,texture,0,0,0,1.3,0.35
+Cmpd 3,EC20,NoBckg95,5,Nuclei Energy wv1,3.794,Nuclei,wv1,texture,0,0,0,3.4,0.88
+Cmpd 3,EC20,NoBckg95,6,Organelles Total Intensity wv4,3.417,Organelles,wv4,intensity,0,0,0,22.1,6.48
+Cmpd 3,EC20,NoBckg95,7,Cells Energy wv4,-3.157,Cells,wv4,texture,0,0,0,-9.1,2.87
+Cmpd 3,EC20,NoBckg95,8,Nuclei Intensity wv2,3.051,Nuclei,wv2,intensity,0,0,0,6.5,2.14
+Cmpd 3,EC20,NoBckg95,9,Cells Intensity (Cell) wv4,2.684,Cells,wv4,intensity,0,0,0,19.9,7.42
+Cmpd 3,EC20,NoBckg95,10,Organelles Area wv4,2.684,Organelles,wv4,size/shape,0,0,0,9.6,3.58
+Cmpd 3,EC20,NoBckg95,11,Nuclei Intensity wv1,2.681,Nuclei,wv1,intensity,0,0,0,5.5,2.04
+Cmpd 3,EC20,NoBckg95,12,Nuclei Light Flux wv3,-2.382,Nuclei,wv3,intensity,0,0,0,-4.0,1.67
+Cmpd 3,EC20,NoBckg95,13,Nuclei cg Y wv1,2.307,Nuclei,wv1,position/technical,0,0,0,4.5,1.94
+Cmpd 3,EC20,NoBckg95,14,Organelles Org per Cell wv4,-2.293,Organelles,wv4,size/shape,0,0,0,-11.5,5.01
+Cmpd 3,EC20,NoBckg95,15,Cells Low Grey Level Run Emphasis wv4,-2.25,Cells,wv4,texture,0,0,0,-19.0,8.44
+Cmpd 3,EC20,NoBckg95,16,Organelles Elongation wv4,2.2,Organelles,wv4,size/shape,0,0,0,1.1,0.51
+Cmpd 3,EC20,NoBckg95,17,Nuclei Low Grey Level Run Emphasis wv2,-2.079,Nuclei,wv2,texture,0,0,0,-9.9,4.75
+Cmpd 3,EC20,NoBckg95,18,Cells Intensity (Cell) wv2,2.06,Cells,wv2,intensity,0,0,0,6.4,3.13
+Cmpd 3,EC20,NoBckg95,19,Nuclei Intensity CV wv3,1.924,Nuclei,wv3,texture,0,0,0,2.4,1.24
+Cmpd 3,EC20,NoBckg95,20,Cells Form Factor wv3,1.899,Cells,wv3,size/shape,0,0,0,1.6,0.85
+Cmpd 3,EC50,ALL108,1,Cells Cell/Bckg Intensity wv3,53.156,Cells,wv3,background,1,1,1,154.4,2.9
+Cmpd 3,EC50,ALL108,2,Cells Cell/Bckg Intensity wv4,46.064,Cells,wv4,background,1,1,1,61.4,1.33
+Cmpd 3,EC50,ALL108,3,Nuclei Area wv1,-43.643,Nuclei,wv1,size/shape,0,0,0,-12.8,0.29
+Cmpd 3,EC50,ALL108,4,Cells Total Intensity-Bckg (Cyto) wv5,41.062,Cells,wv5,background,1,0,0,98.1,2.39
+Cmpd 3,EC50,ALL108,5,Nuclei Grey Level Non uniformity wv1,-32.412,Nuclei,wv1,texture,0,0,0,-25.4,0.78
+Cmpd 3,EC50,ALL108,6,Nuclei Intensity wv2,26.101,Nuclei,wv2,intensity,0,0,0,55.7,2.14
+Cmpd 3,EC50,ALL108,7,Cells Intensity-Bckg(Cyto) wv2,25.422,Cells,wv2,background,1,0,0,110.5,4.35
+Cmpd 3,EC50,ALL108,8,Cells Grey Level Non uniformity wv4,-21.524,Cells,wv4,texture,0,0,0,-25.8,1.2
+Cmpd 3,EC50,ALL108,9,Nuclei Total Intensity-Bckg wv1,19.899,Nuclei,wv1,background,1,0,0,39.6,1.99
+Cmpd 3,EC50,ALL108,10,Nuclei Total Intensity wv2,18.239,Nuclei,wv2,intensity,0,0,0,46.6,2.56
+Cmpd 3,EC50,ALL108,11,Nuclei Intensity wv1,16.846,Nuclei,wv1,intensity,0,0,0,34.3,2.04
+Cmpd 3,EC50,ALL108,12,Nuclei Intensity CV wv3,14.908,Nuclei,wv3,texture,0,0,0,18.6,1.24
+Cmpd 3,EC50,ALL108,13,Cells Intensity (Cell) wv2,14.557,Cells,wv2,intensity,0,0,0,45.5,3.13
+Cmpd 3,EC50,ALL108,14,Organelles Total Intensity wv4,14.287,Organelles,wv4,intensity,0,0,0,92.5,6.48
+Cmpd 3,EC50,ALL108,15,Cells Intensity (Cell) wv4,14.044,Cells,wv4,intensity,0,0,0,104.3,7.42
+Cmpd 3,EC50,ALL108,16,Cells Entropy wv4,13.373,Cells,wv4,texture,0,0,0,4.7,0.35
+Cmpd 3,EC50,ALL108,17,Cells Energy wv3,-13.12,Cells,wv3,texture,0,0,0,-9.9,0.76
+Cmpd 3,EC50,ALL108,18,Nuclei Energy wv1,12.601,Nuclei,wv1,texture,0,0,0,11.1,0.88
+Cmpd 3,EC50,ALL108,19,Cells Total Intensity (Cell) wv2,11.863,Cells,wv2,intensity,0,0,0,37.6,3.17
+Cmpd 3,EC50,ALL108,20,Cells Nuc/Cyto Intensity wv2,11.287,Cells,wv2,intensity,0,1,0,23.6,2.09
+Cmpd 3,EC50,NoBckg95,1,Nuclei Area wv1,-43.643,Nuclei,wv1,size/shape,0,0,0,-12.8,0.29
+Cmpd 3,EC50,NoBckg95,2,Nuclei Grey Level Non uniformity wv1,-32.412,Nuclei,wv1,texture,0,0,0,-25.4,0.78
+Cmpd 3,EC50,NoBckg95,3,Nuclei Intensity wv2,26.101,Nuclei,wv2,intensity,0,0,0,55.7,2.14
+Cmpd 3,EC50,NoBckg95,4,Cells Grey Level Non uniformity wv4,-21.524,Cells,wv4,texture,0,0,0,-25.8,1.2
+Cmpd 3,EC50,NoBckg95,5,Nuclei Total Intensity wv2,18.239,Nuclei,wv2,intensity,0,0,0,46.6,2.56
+Cmpd 3,EC50,NoBckg95,6,Nuclei Intensity wv1,16.846,Nuclei,wv1,intensity,0,0,0,34.3,2.04
+Cmpd 3,EC50,NoBckg95,7,Nuclei Intensity CV wv3,14.908,Nuclei,wv3,texture,0,0,0,18.6,1.24
+Cmpd 3,EC50,NoBckg95,8,Cells Intensity (Cell) wv2,14.557,Cells,wv2,intensity,0,0,0,45.5,3.13
+Cmpd 3,EC50,NoBckg95,9,Organelles Total Intensity wv4,14.287,Organelles,wv4,intensity,0,0,0,92.5,6.48
+Cmpd 3,EC50,NoBckg95,10,Cells Intensity (Cell) wv4,14.044,Cells,wv4,intensity,0,0,0,104.3,7.42
+Cmpd 3,EC50,NoBckg95,11,Cells Entropy wv4,13.373,Cells,wv4,texture,0,0,0,4.7,0.35
+Cmpd 3,EC50,NoBckg95,12,Cells Energy wv3,-13.12,Cells,wv3,texture,0,0,0,-9.9,0.76
+Cmpd 3,EC50,NoBckg95,13,Nuclei Energy wv1,12.601,Nuclei,wv1,texture,0,0,0,11.1,0.88
+Cmpd 3,EC50,NoBckg95,14,Cells Total Intensity (Cell) wv2,11.863,Cells,wv2,intensity,0,0,0,37.6,3.17
+Cmpd 3,EC50,NoBckg95,15,Cells Nuc/Cyto Intensity wv2,11.287,Cells,wv2,intensity,0,1,0,23.6,2.09
+Cmpd 3,EC50,NoBckg95,16,Cells Intensity (Cell) wv3,11.145,Cells,wv3,intensity,0,0,0,51.1,4.59
+Cmpd 3,EC50,NoBckg95,17,Nuclei Total Intensity wv3,10.826,Nuclei,wv3,intensity,0,0,0,52.5,4.85
+Cmpd 3,EC50,NoBckg95,18,Organelles Organelle/Cyto Intensity wv4,10.563,Organelles,wv4,intensity,0,1,0,7.9,0.75
+Cmpd 3,EC50,NoBckg95,19,Nuclei Total Intensity wv1,10.244,Nuclei,wv1,intensity,0,0,0,25.8,2.51
+Cmpd 3,EC50,NoBckg95,20,Cells Intensity (Cyto) wv5,10.1,Cells,wv5,intensity,0,0,0,41.8,4.14
+Cmpd 3,EC90,ALL108,1,Cells Cell/Bckg Intensity wv3,29.673,Cells,wv3,background,1,1,1,86.2,2.9
+Cmpd 3,EC90,ALL108,2,Cells Cell/Bckg Intensity wv4,26.427,Cells,wv4,background,1,1,1,35.2,1.33
+Cmpd 3,EC90,ALL108,3,Cells Total Intensity-Bckg (Cyto) wv5,23.286,Cells,wv5,background,1,0,0,55.6,2.39
+Cmpd 3,EC90,ALL108,4,Organelles Total Intensity wv4,15.765,Organelles,wv4,intensity,0,0,0,102.1,6.48
+Cmpd 3,EC90,ALL108,5,Cells Entropy wv4,14.764,Cells,wv4,texture,0,0,0,5.1,0.35
+Cmpd 3,EC90,ALL108,6,Cells Intensity-Bckg(Cyto) wv2,14.712,Cells,wv2,background,1,0,0,63.9,4.35
+Cmpd 3,EC90,ALL108,7,Cells Intensity (Cell) wv4,14.383,Cells,wv4,intensity,0,0,0,106.8,7.42
+Cmpd 3,EC90,ALL108,8,Nuclei Intensity/Global Bckg wv1,14.051,Nuclei,wv1,background,1,1,1,194.3,13.82
+Cmpd 3,EC90,ALL108,9,Cells Light Flux wv4,13.182,Cells,wv4,intensity,0,0,0,12.1,0.92
+Cmpd 3,EC90,ALL108,10,Nuclei Intensity wv2,12.937,Nuclei,wv2,intensity,0,0,0,27.6,2.14
+Cmpd 3,EC90,ALL108,11,Nuclei Total Intensity wv2,10.897,Nuclei,wv2,intensity,0,0,0,27.9,2.56
+Cmpd 3,EC90,ALL108,12,Cells Cyto Intensity/Global Bckg wv3,10.605,Cells,wv3,background,1,1,1,191.6,18.07
+Cmpd 3,EC90,ALL108,13,Cells Energy wv4,-10.56,Cells,wv4,texture,0,0,0,-30.3,2.87
+Cmpd 3,EC90,ALL108,14,Nuclei Energy wv1,10.362,Nuclei,wv1,texture,0,0,0,9.2,0.88
+Cmpd 3,EC90,ALL108,15,Cells Energy wv3,-9.874,Cells,wv3,texture,0,0,0,-7.5,0.76
+Cmpd 3,EC90,ALL108,16,Nuclei Run Length Non uniformity wv5,9.777,Nuclei,wv5,texture,0,0,0,18.9,1.93
+Cmpd 3,EC90,ALL108,17,Nuclei Grey Level Non uniformity wv1,-9.42,Nuclei,wv1,texture,0,0,0,-7.4,0.78
+Cmpd 3,EC90,ALL108,18,Cells Intensity (Cell) wv2,9.353,Cells,wv2,intensity,0,0,0,29.2,3.13
+Cmpd 3,EC90,ALL108,19,Cells Low Grey Level Run Emphasis wv4,-8.827,Cells,wv4,texture,0,0,0,-74.5,8.44
+Cmpd 3,EC90,ALL108,20,Cells Total Intensity (Cell) wv2,8.786,Cells,wv2,intensity,0,0,0,27.9,3.17
+Cmpd 3,EC90,NoBckg95,1,Organelles Total Intensity wv4,15.765,Organelles,wv4,intensity,0,0,0,102.1,6.48
+Cmpd 3,EC90,NoBckg95,2,Cells Entropy wv4,14.764,Cells,wv4,texture,0,0,0,5.1,0.35
+Cmpd 3,EC90,NoBckg95,3,Cells Intensity (Cell) wv4,14.383,Cells,wv4,intensity,0,0,0,106.8,7.42
+Cmpd 3,EC90,NoBckg95,4,Cells Light Flux wv4,13.182,Cells,wv4,intensity,0,0,0,12.1,0.92
+Cmpd 3,EC90,NoBckg95,5,Nuclei Intensity wv2,12.937,Nuclei,wv2,intensity,0,0,0,27.6,2.14
+Cmpd 3,EC90,NoBckg95,6,Nuclei Total Intensity wv2,10.897,Nuclei,wv2,intensity,0,0,0,27.9,2.56
+Cmpd 3,EC90,NoBckg95,7,Cells Energy wv4,-10.56,Cells,wv4,texture,0,0,0,-30.3,2.87
+Cmpd 3,EC90,NoBckg95,8,Nuclei Energy wv1,10.362,Nuclei,wv1,texture,0,0,0,9.2,0.88
+Cmpd 3,EC90,NoBckg95,9,Cells Energy wv3,-9.874,Cells,wv3,texture,0,0,0,-7.5,0.76
+Cmpd 3,EC90,NoBckg95,10,Nuclei Run Length Non uniformity wv5,9.777,Nuclei,wv5,texture,0,0,0,18.9,1.93
+Cmpd 3,EC90,NoBckg95,11,Nuclei Grey Level Non uniformity wv1,-9.42,Nuclei,wv1,texture,0,0,0,-7.4,0.78
+Cmpd 3,EC90,NoBckg95,12,Cells Intensity (Cell) wv2,9.353,Cells,wv2,intensity,0,0,0,29.2,3.13
+Cmpd 3,EC90,NoBckg95,13,Cells Low Grey Level Run Emphasis wv4,-8.827,Cells,wv4,texture,0,0,0,-74.5,8.44
+Cmpd 3,EC90,NoBckg95,14,Cells Total Intensity (Cell) wv2,8.786,Cells,wv2,intensity,0,0,0,27.9,3.17
+Cmpd 3,EC90,NoBckg95,15,Cells Grey Level Non uniformity wv4,-8.749,Cells,wv4,texture,0,0,0,-10.5,1.2
+Cmpd 3,EC90,NoBckg95,16,Cells Skewness wv4,-8.45,Cells,wv4,texture,0,0,0,-37.8,4.47
+Cmpd 3,EC90,NoBckg95,17,Nuclei Total Intensity wv3,8.067,Nuclei,wv3,intensity,0,0,0,39.2,4.85
+Cmpd 3,EC90,NoBckg95,18,Cells Run Length Non uniformity wv3,7.998,Cells,wv3,texture,0,0,0,20.0,2.5
+Cmpd 3,EC90,NoBckg95,19,Cells Intensity (Cyto) wv2,7.887,Cells,wv2,intensity,0,0,0,30.3,3.84
+Cmpd 3,EC90,NoBckg95,20,Nuclei Entropy wv2,7.378,Nuclei,wv2,texture,0,0,0,1.3,0.18

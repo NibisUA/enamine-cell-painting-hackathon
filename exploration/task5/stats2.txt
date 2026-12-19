@@ -1,0 +1,9 @@
+reproducible (median replicate cosine >= 0.8): Piperine | EC50 0.95, Piperine | EC90 0.96, Cmpd 1 | EC50 0.89, Cmpd 1 | EC90 0.98, Cmpd 2 | EC50 0.96, Cmpd 2 | EC90 0.98, Cmpd 3 | EC50 0.83, Cmpd 3 | EC90 0.94
+not reproducible: Piperine | EC20 0.64, Cmpd 1 | EC20 0.10, Cmpd 2 | EC20 0.64, Cmpd 3 | EC20 0.74
+cross-compound cosine among 8 reproducible conditions: n=24 min 0.54 median 0.80 max 0.97
+lowest: Cmpd 2 | EC50/Cmpd 3 | EC90 0.54; Cmpd 1 | EC90/Cmpd 3 | EC90 0.63; Piperine | EC90/Cmpd 2 | EC50 0.69
+same level EC50: cos range 0.71..0.94; Piperine/Cmpd 1 0.94, Piperine/Cmpd 2 0.81, Piperine/Cmpd 3 0.91, Cmpd 1/Cmpd 2 0.75, Cmpd 1/Cmpd 3 0.85, Cmpd 2/Cmpd 3 0.71
+same level EC90: cos range 0.63..0.85; Piperine/Cmpd 1 0.79, Piperine/Cmpd 2 0.78, Piperine/Cmpd 3 0.78, Cmpd 1/Cmpd 2 0.85, Cmpd 1/Cmpd 3 0.63, Cmpd 2/Cmpd 3 0.76
+largest |cos108 - cos95noBckg|: Piperine | EC20/Piperine | EC90 0.35 (0.28 vs 0.62); Piperine | EC20/Piperine | EC50 0.34 (0.42 vs 0.76); Cmpd 3 | EC50/Piperine | EC20 0.32 (0.10 vs 0.42)
+max |diff| among reproducible pairs: 0.20
+same compound EC50 vs EC90 cosine: Piperine 0.93, Cmpd 1 0.82, Cmpd 2 0.74, Cmpd 3 0.85

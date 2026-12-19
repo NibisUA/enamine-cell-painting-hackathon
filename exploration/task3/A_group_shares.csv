@@ -1,0 +1,793 @@
+﻿compound,level,set,dimension,group,n_features,share_sumsq,expected_share_by_n,enrichment,rank_share,rank_enrichment
+Piperine,EC20,ALL108,object,Nuclei,46,0.5794,0.42593,1.36,1,1
+Piperine,EC20,ALL108,object,Cells,51,0.36278,0.47222,0.768,2,2
+Piperine,EC20,ALL108,object,Organelles,11,0.05782,0.10185,0.568,3,3
+Piperine,EC20,ALL108,channel,wv1,23,0.44191,0.21296,2.075,1,1
+Piperine,EC20,ALL108,channel,wv4,24,0.20939,0.22222,0.942,2,2
+Piperine,EC20,ALL108,channel,wv3,29,0.17722,0.26852,0.66,3,4
+Piperine,EC20,ALL108,channel,wv5,12,0.08649,0.11111,0.778,4,3
+Piperine,EC20,ALL108,channel,wv2,20,0.08499,0.18519,0.459,5,5
+Piperine,EC20,ALL108,objchan,Nuclei wv1,23,0.44191,0.21296,2.075,1,1
+Piperine,EC20,ALL108,objchan,Cells wv4,13,0.15157,0.12037,1.259,2,2
+Piperine,EC20,ALL108,objchan,Cells wv3,21,0.13184,0.19444,0.678,3,5
+Piperine,EC20,ALL108,objchan,Organelles wv4,11,0.05782,0.10185,0.568,4,8
+Piperine,EC20,ALL108,objchan,Nuclei wv2,9,0.04869,0.08333,0.584,5,7
+Piperine,EC20,ALL108,objchan,Nuclei wv3,8,0.04539,0.07407,0.613,6,6
+Piperine,EC20,ALL108,objchan,Nuclei wv5,6,0.04341,0.05556,0.781,7,3
+Piperine,EC20,ALL108,objchan,Cells wv5,6,0.04308,0.05556,0.775,8,4
+Piperine,EC20,ALL108,objchan,Cells wv2,11,0.03629,0.10185,0.356,9,9
+Piperine,EC20,ALL108,family,size/shape,18,0.46251,0.16667,2.775,1,1
+Piperine,EC20,ALL108,family,texture,45,0.25539,0.41667,0.613,2,4
+Piperine,EC20,ALL108,family,intensity,25,0.15779,0.23148,0.682,3,3
+Piperine,EC20,ALL108,family,background,13,0.10472,0.12037,0.87,4,2
+Piperine,EC20,ALL108,family,position/technical,6,0.01929,0.05556,0.347,5,5
+Piperine,EC20,ALL108,family,count,1,0.0003,0.00926,0.033,6,6
+Piperine,EC20,NoBckg95,object,Nuclei,43,0.62513,0.45263,1.381,1,1
+Piperine,EC20,NoBckg95,object,Cells,41,0.31028,0.43158,0.719,2,2
+Piperine,EC20,NoBckg95,object,Organelles,11,0.06459,0.11579,0.558,3,3
+Piperine,EC20,NoBckg95,channel,wv1,20,0.47156,0.21053,2.24,1,1
+Piperine,EC20,NoBckg95,channel,wv4,21,0.20544,0.22105,0.929,2,2
+Piperine,EC20,NoBckg95,channel,wv3,25,0.15921,0.26316,0.605,3,4
+Piperine,EC20,NoBckg95,channel,wv2,18,0.09259,0.18947,0.489,4,5
+Piperine,EC20,NoBckg95,channel,wv5,11,0.0712,0.11579,0.615,5,3
+Piperine,EC20,NoBckg95,objchan,Nuclei wv1,20,0.47156,0.21053,2.24,1,1
+Piperine,EC20,NoBckg95,objchan,Cells wv4,10,0.14085,0.10526,1.338,2,2
+Piperine,EC20,NoBckg95,objchan,Cells wv3,17,0.10851,0.17895,0.606,3,4
+Piperine,EC20,NoBckg95,objchan,Organelles wv4,11,0.06459,0.11579,0.558,4,7
+Piperine,EC20,NoBckg95,objchan,Nuclei wv2,9,0.05439,0.09474,0.574,5,6
+Piperine,EC20,NoBckg95,objchan,Nuclei wv3,8,0.0507,0.08421,0.602,6,5
+Piperine,EC20,NoBckg95,objchan,Nuclei wv5,6,0.04849,0.06316,0.768,7,3
+Piperine,EC20,NoBckg95,objchan,Cells wv2,9,0.0382,0.09474,0.403,8,9
+Piperine,EC20,NoBckg95,objchan,Cells wv5,5,0.02272,0.05263,0.432,9,8
+Piperine,EC20,NoBckg95,family,size/shape,18,0.51661,0.18947,2.727,1,1
+Piperine,EC20,NoBckg95,family,texture,45,0.28526,0.47368,0.602,2,3
+Piperine,EC20,NoBckg95,family,intensity,25,0.17624,0.26316,0.67,3,2
+Piperine,EC20,NoBckg95,family,position/technical,6,0.02155,0.06316,0.341,4,4
+Piperine,EC20,NoBckg95,family,count,1,0.00034,0.01053,0.032,5,5
+Piperine,EC20,NoBckg_NoCount94,object,Nuclei,42,0.625,0.44681,1.399,1,1
+Piperine,EC20,NoBckg_NoCount94,object,Cells,41,0.31039,0.43617,0.712,2,2
+Piperine,EC20,NoBckg_NoCount94,object,Organelles,11,0.06461,0.11702,0.552,3,3
+Piperine,EC20,NoBckg_NoCount94,channel,wv1,19,0.47138,0.20213,2.332,1,1
+Piperine,EC20,NoBckg_NoCount94,channel,wv4,21,0.20551,0.2234,0.92,2,2
+Piperine,EC20,NoBckg_NoCount94,channel,wv3,25,0.15926,0.26596,0.599,3,4
+Piperine,EC20,NoBckg_NoCount94,channel,wv2,18,0.09262,0.19149,0.484,4,5
+Piperine,EC20,NoBckg_NoCount94,channel,wv5,11,0.07123,0.11702,0.609,5,3
+Piperine,EC20,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.47138,0.20213,2.332,1,1
+Piperine,EC20,NoBckg_NoCount94,objchan,Cells wv4,10,0.1409,0.10638,1.324,2,2
+Piperine,EC20,NoBckg_NoCount94,objchan,Cells wv3,17,0.10855,0.18085,0.6,3,4
+Piperine,EC20,NoBckg_NoCount94,objchan,Organelles wv4,11,0.06461,0.11702,0.552,4,7
+Piperine,EC20,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.05441,0.09574,0.568,5,6
+Piperine,EC20,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.05071,0.08511,0.596,6,5
+Piperine,EC20,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.0485,0.06383,0.76,7,3
+Piperine,EC20,NoBckg_NoCount94,objchan,Cells wv2,9,0.03821,0.09574,0.399,8,9
+Piperine,EC20,NoBckg_NoCount94,objchan,Cells wv5,5,0.02272,0.05319,0.427,9,8
+Piperine,EC20,NoBckg_NoCount94,family,size/shape,18,0.51678,0.19149,2.699,1,1
+Piperine,EC20,NoBckg_NoCount94,family,texture,45,0.28536,0.47872,0.596,2,3
+Piperine,EC20,NoBckg_NoCount94,family,intensity,25,0.1763,0.26596,0.663,3,2
+Piperine,EC20,NoBckg_NoCount94,family,position/technical,6,0.02155,0.06383,0.338,4,4
+Piperine,EC50,ALL108,object,Cells,51,0.5208,0.47222,1.103,1,1
+Piperine,EC50,ALL108,object,Nuclei,46,0.45836,0.42593,1.076,2,2
+Piperine,EC50,ALL108,object,Organelles,11,0.02084,0.10185,0.205,3,3
+Piperine,EC50,ALL108,channel,wv1,23,0.39896,0.21296,1.873,1,1
+Piperine,EC50,ALL108,channel,wv4,24,0.24444,0.22222,1.1,2,2
+Piperine,EC50,ALL108,channel,wv3,29,0.20673,0.26852,0.77,3,3
+Piperine,EC50,ALL108,channel,wv2,20,0.09072,0.18519,0.49,4,5
+Piperine,EC50,ALL108,channel,wv5,12,0.05915,0.11111,0.532,5,4
+Piperine,EC50,ALL108,objchan,Nuclei wv1,23,0.39896,0.21296,1.873,1,1
+Piperine,EC50,ALL108,objchan,Cells wv4,13,0.2236,0.12037,1.858,2,2
+Piperine,EC50,ALL108,objchan,Cells wv3,21,0.18781,0.19444,0.966,3,3
+Piperine,EC50,ALL108,objchan,Cells wv2,11,0.06015,0.10185,0.591,4,5
+Piperine,EC50,ALL108,objchan,Cells wv5,6,0.04924,0.05556,0.886,5,4
+Piperine,EC50,ALL108,objchan,Nuclei wv2,9,0.03057,0.08333,0.367,6,6
+Piperine,EC50,ALL108,objchan,Organelles wv4,11,0.02084,0.10185,0.205,7,8
+Piperine,EC50,ALL108,objchan,Nuclei wv3,8,0.01892,0.07407,0.255,8,7
+Piperine,EC50,ALL108,objchan,Nuclei wv5,6,0.00991,0.05556,0.178,9,9
+Piperine,EC50,ALL108,family,background,13,0.38018,0.12037,3.158,1,1
+Piperine,EC50,ALL108,family,size/shape,18,0.28942,0.16667,1.737,2,2
+Piperine,EC50,ALL108,family,texture,45,0.23413,0.41667,0.562,3,3
+Piperine,EC50,ALL108,family,intensity,25,0.09418,0.23148,0.407,4,4
+Piperine,EC50,ALL108,family,position/technical,6,0.0019,0.05556,0.034,5,5
+Piperine,EC50,ALL108,family,count,1,0.00019,0.00926,0.02,6,6
+Piperine,EC50,NoBckg95,object,Nuclei,43,0.73026,0.45263,1.613,1,1
+Piperine,EC50,NoBckg95,object,Cells,41,0.23612,0.43158,0.547,2,2
+Piperine,EC50,NoBckg95,object,Organelles,11,0.03362,0.11579,0.29,3,3
+Piperine,EC50,NoBckg95,channel,wv1,20,0.63443,0.21053,3.014,1,1
+Piperine,EC50,NoBckg95,channel,wv4,21,0.17717,0.22105,0.801,2,2
+Piperine,EC50,NoBckg95,channel,wv3,25,0.08927,0.26316,0.339,3,4
+Piperine,EC50,NoBckg95,channel,wv2,18,0.07378,0.18947,0.389,4,3
+Piperine,EC50,NoBckg95,channel,wv5,11,0.02535,0.11579,0.219,5,5
+Piperine,EC50,NoBckg95,objchan,Nuclei wv1,20,0.63443,0.21053,3.014,1,1
+Piperine,EC50,NoBckg95,objchan,Cells wv4,10,0.14354,0.10526,1.364,2,2
+Piperine,EC50,NoBckg95,objchan,Cells wv3,17,0.05874,0.17895,0.328,3,5
+Piperine,EC50,NoBckg95,objchan,Nuclei wv2,9,0.04932,0.09474,0.521,4,3
+Piperine,EC50,NoBckg95,objchan,Organelles wv4,11,0.03362,0.11579,0.29,5,6
+Piperine,EC50,NoBckg95,objchan,Nuclei wv3,8,0.03052,0.08421,0.362,6,4
+Piperine,EC50,NoBckg95,objchan,Cells wv2,9,0.02446,0.09474,0.258,7,7
+Piperine,EC50,NoBckg95,objchan,Nuclei wv5,6,0.01599,0.06316,0.253,8,8
+Piperine,EC50,NoBckg95,objchan,Cells wv5,5,0.00937,0.05263,0.178,9,9
+Piperine,EC50,NoBckg95,family,size/shape,18,0.46695,0.18947,2.464,1,1
+Piperine,EC50,NoBckg95,family,texture,45,0.37774,0.47368,0.797,2,2
+Piperine,EC50,NoBckg95,family,intensity,25,0.15195,0.26316,0.577,3,3
+Piperine,EC50,NoBckg95,family,position/technical,6,0.00307,0.06316,0.049,4,4
+Piperine,EC50,NoBckg95,family,count,1,0.0003,0.01053,0.029,5,5
+Piperine,EC50,NoBckg_NoCount94,object,Nuclei,42,0.73018,0.44681,1.634,1,1
+Piperine,EC50,NoBckg_NoCount94,object,Cells,41,0.23619,0.43617,0.542,2,2
+Piperine,EC50,NoBckg_NoCount94,object,Organelles,11,0.03363,0.11702,0.287,3,3
+Piperine,EC50,NoBckg_NoCount94,channel,wv1,19,0.63432,0.20213,3.138,1,1
+Piperine,EC50,NoBckg_NoCount94,channel,wv4,21,0.17722,0.2234,0.793,2,2
+Piperine,EC50,NoBckg_NoCount94,channel,wv3,25,0.08929,0.26596,0.336,3,4
+Piperine,EC50,NoBckg_NoCount94,channel,wv2,18,0.07381,0.19149,0.385,4,3
+Piperine,EC50,NoBckg_NoCount94,channel,wv5,11,0.02536,0.11702,0.217,5,5
+Piperine,EC50,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.63432,0.20213,3.138,1,1
+Piperine,EC50,NoBckg_NoCount94,objchan,Cells wv4,10,0.14359,0.10638,1.35,2,2
+Piperine,EC50,NoBckg_NoCount94,objchan,Cells wv3,17,0.05876,0.18085,0.325,3,5
+Piperine,EC50,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.04934,0.09574,0.515,4,3
+Piperine,EC50,NoBckg_NoCount94,objchan,Organelles wv4,11,0.03363,0.11702,0.287,5,6
+Piperine,EC50,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.03053,0.08511,0.359,6,4
+Piperine,EC50,NoBckg_NoCount94,objchan,Cells wv2,9,0.02447,0.09574,0.256,7,7
+Piperine,EC50,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.01599,0.06383,0.251,8,8
+Piperine,EC50,NoBckg_NoCount94,objchan,Cells wv5,5,0.00937,0.05319,0.176,9,9
+Piperine,EC50,NoBckg_NoCount94,family,size/shape,18,0.46709,0.19149,2.439,1,1
+Piperine,EC50,NoBckg_NoCount94,family,texture,45,0.37785,0.47872,0.789,2,2
+Piperine,EC50,NoBckg_NoCount94,family,intensity,25,0.15199,0.26596,0.571,3,3
+Piperine,EC50,NoBckg_NoCount94,family,position/technical,6,0.00307,0.06383,0.048,4,4
+Piperine,EC90,ALL108,object,Cells,51,0.64382,0.47222,1.363,1,1
+Piperine,EC90,ALL108,object,Nuclei,46,0.30822,0.42593,0.724,2,2
+Piperine,EC90,ALL108,object,Organelles,11,0.04796,0.10185,0.471,3,3
+Piperine,EC90,ALL108,channel,wv4,24,0.48872,0.22222,2.199,1,1
+Piperine,EC90,ALL108,channel,wv1,23,0.26962,0.21296,1.266,2,2
+Piperine,EC90,ALL108,channel,wv3,29,0.16206,0.26852,0.604,3,3
+Piperine,EC90,ALL108,channel,wv2,20,0.05034,0.18519,0.272,4,4
+Piperine,EC90,ALL108,channel,wv5,12,0.02926,0.11111,0.263,5,5
+Piperine,EC90,ALL108,objchan,Cells wv4,13,0.44075,0.12037,3.662,1,1
+Piperine,EC90,ALL108,objchan,Nuclei wv1,23,0.26962,0.21296,1.266,2,2
+Piperine,EC90,ALL108,objchan,Cells wv3,21,0.15049,0.19444,0.774,3,3
+Piperine,EC90,ALL108,objchan,Organelles wv4,11,0.04796,0.10185,0.471,4,4
+Piperine,EC90,ALL108,objchan,Cells wv2,11,0.0283,0.10185,0.278,5,6
+Piperine,EC90,ALL108,objchan,Cells wv5,6,0.02428,0.05556,0.437,6,5
+Piperine,EC90,ALL108,objchan,Nuclei wv2,9,0.02204,0.08333,0.264,7,7
+Piperine,EC90,ALL108,objchan,Nuclei wv3,8,0.01157,0.07407,0.156,8,8
+Piperine,EC90,ALL108,objchan,Nuclei wv5,6,0.00499,0.05556,0.09,9,9
+Piperine,EC90,ALL108,family,background,13,0.47167,0.12037,3.918,1,1
+Piperine,EC90,ALL108,family,texture,45,0.19877,0.41667,0.477,2,4
+Piperine,EC90,ALL108,family,size/shape,18,0.17127,0.16667,1.028,3,2
+Piperine,EC90,ALL108,family,intensity,25,0.15663,0.23148,0.677,4,3
+Piperine,EC90,ALL108,family,position/technical,6,0.00126,0.05556,0.023,5,6
+Piperine,EC90,ALL108,family,count,1,0.00041,0.00926,0.044,6,5
+Piperine,EC90,NoBckg95,object,Nuclei,43,0.56965,0.45263,1.259,1,1
+Piperine,EC90,NoBckg95,object,Cells,41,0.33957,0.43158,0.787,2,2
+Piperine,EC90,NoBckg95,object,Organelles,11,0.09078,0.11579,0.784,3,3
+Piperine,EC90,NoBckg95,channel,wv1,20,0.4966,0.21053,2.359,1,1
+Piperine,EC90,NoBckg95,channel,wv4,21,0.35948,0.22105,1.626,2,2
+Piperine,EC90,NoBckg95,channel,wv3,25,0.06965,0.26316,0.265,3,4
+Piperine,EC90,NoBckg95,channel,wv2,18,0.06083,0.18947,0.321,4,3
+Piperine,EC90,NoBckg95,channel,wv5,11,0.01344,0.11579,0.116,5,5
+Piperine,EC90,NoBckg95,objchan,Nuclei wv1,20,0.4966,0.21053,2.359,1,2
+Piperine,EC90,NoBckg95,objchan,Cells wv4,10,0.2687,0.10526,2.553,2,1
+Piperine,EC90,NoBckg95,objchan,Organelles wv4,11,0.09078,0.11579,0.784,3,3
+Piperine,EC90,NoBckg95,objchan,Cells wv3,17,0.04775,0.17895,0.267,4,5
+Piperine,EC90,NoBckg95,objchan,Nuclei wv2,9,0.04172,0.09474,0.44,5,4
+Piperine,EC90,NoBckg95,objchan,Nuclei wv3,8,0.0219,0.08421,0.26,6,6
+Piperine,EC90,NoBckg95,objchan,Cells wv2,9,0.01911,0.09474,0.202,7,7
+Piperine,EC90,NoBckg95,objchan,Nuclei wv5,6,0.00944,0.06316,0.149,8,8
+Piperine,EC90,NoBckg95,objchan,Cells wv5,5,0.004,0.05263,0.076,9,9
+Piperine,EC90,NoBckg95,family,texture,45,0.37622,0.47368,0.794,1,3
+Piperine,EC90,NoBckg95,family,size/shape,18,0.32416,0.18947,1.711,2,1
+Piperine,EC90,NoBckg95,family,intensity,25,0.29645,0.26316,1.127,3,2
+Piperine,EC90,NoBckg95,family,position/technical,6,0.00239,0.06316,0.038,4,5
+Piperine,EC90,NoBckg95,family,count,1,0.00078,0.01053,0.074,5,4
+Piperine,EC90,NoBckg_NoCount94,object,Nuclei,42,0.56932,0.44681,1.274,1,1
+Piperine,EC90,NoBckg_NoCount94,object,Cells,41,0.33983,0.43617,0.779,2,2
+Piperine,EC90,NoBckg_NoCount94,object,Organelles,11,0.09085,0.11702,0.776,3,3
+Piperine,EC90,NoBckg_NoCount94,channel,wv1,19,0.49621,0.20213,2.455,1,1
+Piperine,EC90,NoBckg_NoCount94,channel,wv4,21,0.35976,0.2234,1.61,2,2
+Piperine,EC90,NoBckg_NoCount94,channel,wv3,25,0.0697,0.26596,0.262,3,4
+Piperine,EC90,NoBckg_NoCount94,channel,wv2,18,0.06088,0.19149,0.318,4,3
+Piperine,EC90,NoBckg_NoCount94,channel,wv5,11,0.01345,0.11702,0.115,5,5
+Piperine,EC90,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.49621,0.20213,2.455,1,2
+Piperine,EC90,NoBckg_NoCount94,objchan,Cells wv4,10,0.26891,0.10638,2.528,2,1
+Piperine,EC90,NoBckg_NoCount94,objchan,Organelles wv4,11,0.09085,0.11702,0.776,3,3
+Piperine,EC90,NoBckg_NoCount94,objchan,Cells wv3,17,0.04779,0.18085,0.264,4,5
+Piperine,EC90,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.04175,0.09574,0.436,5,4
+Piperine,EC90,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.02191,0.08511,0.257,6,6
+Piperine,EC90,NoBckg_NoCount94,objchan,Cells wv2,9,0.01913,0.09574,0.2,7,7
+Piperine,EC90,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.00945,0.06383,0.148,8,8
+Piperine,EC90,NoBckg_NoCount94,objchan,Cells wv5,5,0.004,0.05319,0.075,9,9
+Piperine,EC90,NoBckg_NoCount94,family,texture,45,0.37651,0.47872,0.786,1,3
+Piperine,EC90,NoBckg_NoCount94,family,size/shape,18,0.32441,0.19149,1.694,2,1
+Piperine,EC90,NoBckg_NoCount94,family,intensity,25,0.29668,0.26596,1.116,3,2
+Piperine,EC90,NoBckg_NoCount94,family,position/technical,6,0.00239,0.06383,0.037,4,4
+Cmpd 1,EC20,ALL108,object,Cells,51,0.55645,0.47222,1.178,1,1
+Cmpd 1,EC20,ALL108,object,Nuclei,46,0.3323,0.42593,0.78,2,3
+Cmpd 1,EC20,ALL108,object,Organelles,11,0.11124,0.10185,1.092,3,2
+Cmpd 1,EC20,ALL108,channel,wv4,24,0.36541,0.22222,1.644,1,1
+Cmpd 1,EC20,ALL108,channel,wv3,29,0.23363,0.26852,0.87,2,3
+Cmpd 1,EC20,ALL108,channel,wv1,23,0.19788,0.21296,0.929,3,2
+Cmpd 1,EC20,ALL108,channel,wv2,20,0.11644,0.18519,0.629,4,5
+Cmpd 1,EC20,ALL108,channel,wv5,12,0.08664,0.11111,0.78,5,4
+Cmpd 1,EC20,ALL108,objchan,Cells wv4,13,0.25417,0.12037,2.112,1,1
+Cmpd 1,EC20,ALL108,objchan,Nuclei wv1,23,0.19788,0.21296,0.929,2,4
+Cmpd 1,EC20,ALL108,objchan,Cells wv3,21,0.17268,0.19444,0.888,3,5
+Cmpd 1,EC20,ALL108,objchan,Organelles wv4,11,0.11124,0.10185,1.092,4,2
+Cmpd 1,EC20,ALL108,objchan,Cells wv2,11,0.0721,0.10185,0.708,5,7
+Cmpd 1,EC20,ALL108,objchan,Nuclei wv3,8,0.06094,0.07407,0.823,6,6
+Cmpd 1,EC20,ALL108,objchan,Cells wv5,6,0.0575,0.05556,1.035,7,3
+Cmpd 1,EC20,ALL108,objchan,Nuclei wv2,9,0.04434,0.08333,0.532,8,8
+Cmpd 1,EC20,ALL108,objchan,Nuclei wv5,6,0.02914,0.05556,0.524,9,9
+Cmpd 1,EC20,ALL108,family,texture,45,0.50967,0.41667,1.223,1,2
+Cmpd 1,EC20,ALL108,family,intensity,25,0.23166,0.23148,1.001,2,3
+Cmpd 1,EC20,ALL108,family,position/technical,6,0.10728,0.05556,1.931,3,1
+Cmpd 1,EC20,ALL108,family,size/shape,18,0.10031,0.16667,0.602,4,4
+Cmpd 1,EC20,ALL108,family,background,13,0.05098,0.12037,0.424,5,5
+Cmpd 1,EC20,ALL108,family,count,1,0.00011,0.00926,0.011,6,6
+Cmpd 1,EC20,NoBckg95,object,Cells,41,0.53359,0.43158,1.236,1,1
+Cmpd 1,EC20,NoBckg95,object,Nuclei,43,0.3492,0.45263,0.771,2,3
+Cmpd 1,EC20,NoBckg95,object,Organelles,11,0.11722,0.11579,1.012,3,2
+Cmpd 1,EC20,NoBckg95,channel,wv4,21,0.37477,0.22105,1.695,1,1
+Cmpd 1,EC20,NoBckg95,channel,wv3,25,0.23942,0.26316,0.91,2,3
+Cmpd 1,EC20,NoBckg95,channel,wv1,20,0.20755,0.21053,0.986,3,2
+Cmpd 1,EC20,NoBckg95,channel,wv2,18,0.11161,0.18947,0.589,4,4
+Cmpd 1,EC20,NoBckg95,channel,wv5,11,0.06665,0.11579,0.576,5,5
+Cmpd 1,EC20,NoBckg95,objchan,Cells wv4,10,0.25756,0.10526,2.447,1,1
+Cmpd 1,EC20,NoBckg95,objchan,Nuclei wv1,20,0.20755,0.21053,0.986,2,3
+Cmpd 1,EC20,NoBckg95,objchan,Cells wv3,17,0.1752,0.17895,0.979,3,4
+Cmpd 1,EC20,NoBckg95,objchan,Organelles wv4,11,0.11722,0.11579,1.012,4,2
+Cmpd 1,EC20,NoBckg95,objchan,Cells wv2,9,0.06488,0.09474,0.685,5,6
+Cmpd 1,EC20,NoBckg95,objchan,Nuclei wv3,8,0.06422,0.08421,0.763,6,5
+Cmpd 1,EC20,NoBckg95,objchan,Nuclei wv2,9,0.04672,0.09474,0.493,7,8
+Cmpd 1,EC20,NoBckg95,objchan,Cells wv5,5,0.03595,0.05263,0.683,8,7
+Cmpd 1,EC20,NoBckg95,objchan,Nuclei wv5,6,0.0307,0.06316,0.486,9,9
+Cmpd 1,EC20,NoBckg95,family,texture,45,0.53705,0.47368,1.134,1,2
+Cmpd 1,EC20,NoBckg95,family,intensity,25,0.2441,0.26316,0.928,2,3
+Cmpd 1,EC20,NoBckg95,family,position/technical,6,0.11304,0.06316,1.79,3,1
+Cmpd 1,EC20,NoBckg95,family,size/shape,18,0.1057,0.18947,0.558,4,4
+Cmpd 1,EC20,NoBckg95,family,count,1,0.00011,0.01053,0.011,5,5
+Cmpd 1,EC20,NoBckg_NoCount94,object,Cells,41,0.53365,0.43617,1.223,1,1
+Cmpd 1,EC20,NoBckg_NoCount94,object,Nuclei,42,0.34912,0.44681,0.781,2,3
+Cmpd 1,EC20,NoBckg_NoCount94,object,Organelles,11,0.11723,0.11702,1.002,3,2
+Cmpd 1,EC20,NoBckg_NoCount94,channel,wv4,21,0.37482,0.2234,1.678,1,1
+Cmpd 1,EC20,NoBckg_NoCount94,channel,wv3,25,0.23944,0.26596,0.9,2,3
+Cmpd 1,EC20,NoBckg_NoCount94,channel,wv1,19,0.20746,0.20213,1.026,3,2
+Cmpd 1,EC20,NoBckg_NoCount94,channel,wv2,18,0.11162,0.19149,0.583,4,4
+Cmpd 1,EC20,NoBckg_NoCount94,channel,wv5,11,0.06666,0.11702,0.57,5,5
+Cmpd 1,EC20,NoBckg_NoCount94,objchan,Cells wv4,10,0.25759,0.10638,2.421,1,1
+Cmpd 1,EC20,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.20746,0.20213,1.026,2,2
+Cmpd 1,EC20,NoBckg_NoCount94,objchan,Cells wv3,17,0.17522,0.18085,0.969,3,4
+Cmpd 1,EC20,NoBckg_NoCount94,objchan,Organelles wv4,11,0.11723,0.11702,1.002,4,3
+Cmpd 1,EC20,NoBckg_NoCount94,objchan,Cells wv2,9,0.06489,0.09574,0.678,5,6
+Cmpd 1,EC20,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.06422,0.08511,0.755,6,5
+Cmpd 1,EC20,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.04673,0.09574,0.488,7,8
+Cmpd 1,EC20,NoBckg_NoCount94,objchan,Cells wv5,5,0.03595,0.05319,0.676,8,7
+Cmpd 1,EC20,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.03071,0.06383,0.481,9,9
+Cmpd 1,EC20,NoBckg_NoCount94,family,texture,45,0.53711,0.47872,1.122,1,2
+Cmpd 1,EC20,NoBckg_NoCount94,family,intensity,25,0.24413,0.26596,0.918,2,3
+Cmpd 1,EC20,NoBckg_NoCount94,family,position/technical,6,0.11306,0.06383,1.771,3,1
+Cmpd 1,EC20,NoBckg_NoCount94,family,size/shape,18,0.10571,0.19149,0.552,4,4
+Cmpd 1,EC50,ALL108,object,Cells,51,0.55957,0.47222,1.185,1,1
+Cmpd 1,EC50,ALL108,object,Nuclei,46,0.37234,0.42593,0.874,2,2
+Cmpd 1,EC50,ALL108,object,Organelles,11,0.06809,0.10185,0.669,3,3
+Cmpd 1,EC50,ALL108,channel,wv4,24,0.34908,0.22222,1.571,1,1
+Cmpd 1,EC50,ALL108,channel,wv1,23,0.32221,0.21296,1.513,2,2
+Cmpd 1,EC50,ALL108,channel,wv3,29,0.21665,0.26852,0.807,3,3
+Cmpd 1,EC50,ALL108,channel,wv2,20,0.0606,0.18519,0.327,4,5
+Cmpd 1,EC50,ALL108,channel,wv5,12,0.05144,0.11111,0.463,5,4
+Cmpd 1,EC50,ALL108,objchan,Nuclei wv1,23,0.32221,0.21296,1.513,1,2
+Cmpd 1,EC50,ALL108,objchan,Cells wv4,13,0.28099,0.12037,2.334,2,1
+Cmpd 1,EC50,ALL108,objchan,Cells wv3,21,0.19558,0.19444,1.006,3,3
+Cmpd 1,EC50,ALL108,objchan,Organelles wv4,11,0.06809,0.10185,0.669,4,4
+Cmpd 1,EC50,ALL108,objchan,Cells wv2,11,0.05108,0.10185,0.502,5,6
+Cmpd 1,EC50,ALL108,objchan,Cells wv5,6,0.0319,0.05556,0.574,6,5
+Cmpd 1,EC50,ALL108,objchan,Nuclei wv3,8,0.02107,0.07407,0.284,7,8
+Cmpd 1,EC50,ALL108,objchan,Nuclei wv5,6,0.01954,0.05556,0.352,8,7
+Cmpd 1,EC50,ALL108,objchan,Nuclei wv2,9,0.00952,0.08333,0.114,9,9
+Cmpd 1,EC50,ALL108,family,background,13,0.37355,0.12037,3.103,1,1
+Cmpd 1,EC50,ALL108,family,texture,45,0.28582,0.41667,0.686,2,3
+Cmpd 1,EC50,ALL108,family,size/shape,18,0.25725,0.16667,1.544,3,2
+Cmpd 1,EC50,ALL108,family,intensity,25,0.07862,0.23148,0.34,4,4
+Cmpd 1,EC50,ALL108,family,position/technical,6,0.00443,0.05556,0.08,5,5
+Cmpd 1,EC50,ALL108,family,count,1,0.00033,0.00926,0.036,6,6
+Cmpd 1,EC50,NoBckg95,object,Nuclei,43,0.58746,0.45263,1.298,1,1
+Cmpd 1,EC50,NoBckg95,object,Cells,41,0.30385,0.43158,0.704,2,3
+Cmpd 1,EC50,NoBckg95,object,Organelles,11,0.10869,0.11579,0.939,3,2
+Cmpd 1,EC50,NoBckg95,channel,wv1,20,0.50744,0.21053,2.41,1,1
+Cmpd 1,EC50,NoBckg95,channel,wv4,21,0.33309,0.22105,1.507,2,2
+Cmpd 1,EC50,NoBckg95,channel,wv3,25,0.10009,0.26316,0.38,3,3
+Cmpd 1,EC50,NoBckg95,channel,wv5,11,0.03723,0.11579,0.322,4,4
+Cmpd 1,EC50,NoBckg95,channel,wv2,18,0.02215,0.18947,0.117,5,5
+Cmpd 1,EC50,NoBckg95,objchan,Nuclei wv1,20,0.50744,0.21053,2.41,1,1
+Cmpd 1,EC50,NoBckg95,objchan,Cells wv4,10,0.2244,0.10526,2.132,2,2
+Cmpd 1,EC50,NoBckg95,objchan,Organelles wv4,11,0.10869,0.11579,0.939,3,3
+Cmpd 1,EC50,NoBckg95,objchan,Cells wv3,17,0.06645,0.17895,0.371,4,6
+Cmpd 1,EC50,NoBckg95,objchan,Nuclei wv3,8,0.03364,0.08421,0.399,5,5
+Cmpd 1,EC50,NoBckg95,objchan,Nuclei wv5,6,0.03119,0.06316,0.494,6,4
+Cmpd 1,EC50,NoBckg95,objchan,Nuclei wv2,9,0.0152,0.09474,0.16,7,7
+Cmpd 1,EC50,NoBckg95,objchan,Cells wv2,9,0.00695,0.09474,0.073,8,9
+Cmpd 1,EC50,NoBckg95,objchan,Cells wv5,5,0.00604,0.05263,0.115,9,8
+Cmpd 1,EC50,NoBckg95,family,texture,45,0.45625,0.47368,0.963,1,2
+Cmpd 1,EC50,NoBckg95,family,size/shape,18,0.41065,0.18947,2.167,2,1
+Cmpd 1,EC50,NoBckg95,family,intensity,25,0.1255,0.26316,0.477,3,3
+Cmpd 1,EC50,NoBckg95,family,position/technical,6,0.00707,0.06316,0.112,4,4
+Cmpd 1,EC50,NoBckg95,family,count,1,0.00053,0.01053,0.05,5,5
+Cmpd 1,EC50,NoBckg_NoCount94,object,Nuclei,42,0.58724,0.44681,1.314,1,1
+Cmpd 1,EC50,NoBckg_NoCount94,object,Cells,41,0.30401,0.43617,0.697,2,3
+Cmpd 1,EC50,NoBckg_NoCount94,object,Organelles,11,0.10875,0.11702,0.929,3,2
+Cmpd 1,EC50,NoBckg_NoCount94,channel,wv1,19,0.50718,0.20213,2.509,1,1
+Cmpd 1,EC50,NoBckg_NoCount94,channel,wv4,21,0.33327,0.2234,1.492,2,2
+Cmpd 1,EC50,NoBckg_NoCount94,channel,wv3,25,0.10014,0.26596,0.377,3,3
+Cmpd 1,EC50,NoBckg_NoCount94,channel,wv5,11,0.03725,0.11702,0.318,4,4
+Cmpd 1,EC50,NoBckg_NoCount94,channel,wv2,18,0.02216,0.19149,0.116,5,5
+Cmpd 1,EC50,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.50718,0.20213,2.509,1,1
+Cmpd 1,EC50,NoBckg_NoCount94,objchan,Cells wv4,10,0.22452,0.10638,2.11,2,2
+Cmpd 1,EC50,NoBckg_NoCount94,objchan,Organelles wv4,11,0.10875,0.11702,0.929,3,3
+Cmpd 1,EC50,NoBckg_NoCount94,objchan,Cells wv3,17,0.06649,0.18085,0.368,4,6
+Cmpd 1,EC50,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.03365,0.08511,0.395,5,5
+Cmpd 1,EC50,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.03121,0.06383,0.489,6,4
+Cmpd 1,EC50,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.01521,0.09574,0.159,7,7
+Cmpd 1,EC50,NoBckg_NoCount94,objchan,Cells wv2,9,0.00696,0.09574,0.073,8,9
+Cmpd 1,EC50,NoBckg_NoCount94,objchan,Cells wv5,5,0.00604,0.05319,0.114,9,8
+Cmpd 1,EC50,NoBckg_NoCount94,family,texture,45,0.45649,0.47872,0.954,1,2
+Cmpd 1,EC50,NoBckg_NoCount94,family,size/shape,18,0.41087,0.19149,2.146,2,1
+Cmpd 1,EC50,NoBckg_NoCount94,family,intensity,25,0.12556,0.26596,0.472,3,3
+Cmpd 1,EC50,NoBckg_NoCount94,family,position/technical,6,0.00708,0.06383,0.111,4,4
+Cmpd 1,EC90,ALL108,object,Nuclei,46,0.5707,0.42593,1.34,1,1
+Cmpd 1,EC90,ALL108,object,Cells,51,0.41754,0.47222,0.884,2,2
+Cmpd 1,EC90,ALL108,object,Organelles,11,0.01176,0.10185,0.115,3,3
+Cmpd 1,EC90,ALL108,channel,wv1,23,0.52542,0.21296,2.467,1,1
+Cmpd 1,EC90,ALL108,channel,wv3,29,0.25359,0.26852,0.944,2,2
+Cmpd 1,EC90,ALL108,channel,wv2,20,0.08752,0.18519,0.473,3,4
+Cmpd 1,EC90,ALL108,channel,wv4,24,0.07755,0.22222,0.349,4,5
+Cmpd 1,EC90,ALL108,channel,wv5,12,0.05592,0.11111,0.503,5,3
+Cmpd 1,EC90,ALL108,objchan,Nuclei wv1,23,0.52542,0.21296,2.467,1,1
+Cmpd 1,EC90,ALL108,objchan,Cells wv3,21,0.24969,0.19444,1.284,2,2
+Cmpd 1,EC90,ALL108,objchan,Cells wv4,13,0.06579,0.12037,0.547,3,5
+Cmpd 1,EC90,ALL108,objchan,Cells wv2,11,0.05875,0.10185,0.577,4,4
+Cmpd 1,EC90,ALL108,objchan,Cells wv5,6,0.04332,0.05556,0.78,5,3
+Cmpd 1,EC90,ALL108,objchan,Nuclei wv2,9,0.02877,0.08333,0.345,6,6
+Cmpd 1,EC90,ALL108,objchan,Nuclei wv5,6,0.0126,0.05556,0.227,7,7
+Cmpd 1,EC90,ALL108,objchan,Organelles wv4,11,0.01176,0.10185,0.115,8,8
+Cmpd 1,EC90,ALL108,objchan,Nuclei wv3,8,0.00391,0.07407,0.053,9,9
+Cmpd 1,EC90,ALL108,family,background,13,0.35941,0.12037,2.986,1,1
+Cmpd 1,EC90,ALL108,family,size/shape,18,0.35875,0.16667,2.153,2,2
+Cmpd 1,EC90,ALL108,family,texture,45,0.22237,0.41667,0.534,3,3
+Cmpd 1,EC90,ALL108,family,intensity,25,0.05387,0.23148,0.233,4,4
+Cmpd 1,EC90,ALL108,family,position/technical,6,0.00381,0.05556,0.069,5,6
+Cmpd 1,EC90,ALL108,family,count,1,0.00179,0.00926,0.193,6,5
+Cmpd 1,EC90,NoBckg95,object,Nuclei,43,0.84882,0.45263,1.875,1,1
+Cmpd 1,EC90,NoBckg95,object,Cells,41,0.13283,0.43158,0.308,2,2
+Cmpd 1,EC90,NoBckg95,object,Organelles,11,0.01836,0.11579,0.159,3,3
+Cmpd 1,EC90,NoBckg95,channel,wv1,20,0.77813,0.21053,3.696,1,1
+Cmpd 1,EC90,NoBckg95,channel,wv4,21,0.08368,0.22105,0.379,2,2
+Cmpd 1,EC90,NoBckg95,channel,wv2,18,0.06757,0.18947,0.357,3,3
+Cmpd 1,EC90,NoBckg95,channel,wv3,25,0.04653,0.26316,0.177,4,5
+Cmpd 1,EC90,NoBckg95,channel,wv5,11,0.02409,0.11579,0.208,5,4
+Cmpd 1,EC90,NoBckg95,objchan,Nuclei wv1,20,0.77813,0.21053,3.696,1,1
+Cmpd 1,EC90,NoBckg95,objchan,Cells wv4,10,0.06532,0.10526,0.621,2,2
+Cmpd 1,EC90,NoBckg95,objchan,Nuclei wv2,9,0.04492,0.09474,0.474,3,3
+Cmpd 1,EC90,NoBckg95,objchan,Cells wv3,17,0.04043,0.17895,0.226,4,6
+Cmpd 1,EC90,NoBckg95,objchan,Cells wv2,9,0.02265,0.09474,0.239,5,5
+Cmpd 1,EC90,NoBckg95,objchan,Nuclei wv5,6,0.01967,0.06316,0.311,6,4
+Cmpd 1,EC90,NoBckg95,objchan,Organelles wv4,11,0.01836,0.11579,0.159,7,7
+Cmpd 1,EC90,NoBckg95,objchan,Nuclei wv3,8,0.0061,0.08421,0.072,8,9
+Cmpd 1,EC90,NoBckg95,objchan,Cells wv5,5,0.00442,0.05263,0.084,9,8
+Cmpd 1,EC90,NoBckg95,family,size/shape,18,0.56004,0.18947,2.956,1,1
+Cmpd 1,EC90,NoBckg95,family,texture,45,0.34713,0.47368,0.733,2,2
+Cmpd 1,EC90,NoBckg95,family,intensity,25,0.08409,0.26316,0.32,3,3
+Cmpd 1,EC90,NoBckg95,family,position/technical,6,0.00595,0.06316,0.094,4,5
+Cmpd 1,EC90,NoBckg95,family,count,1,0.00279,0.01053,0.265,5,4
+Cmpd 1,EC90,NoBckg_NoCount94,object,Nuclei,42,0.84839,0.44681,1.899,1,1
+Cmpd 1,EC90,NoBckg_NoCount94,object,Cells,41,0.1332,0.43617,0.305,2,2
+Cmpd 1,EC90,NoBckg_NoCount94,object,Organelles,11,0.01841,0.11702,0.157,3,3
+Cmpd 1,EC90,NoBckg_NoCount94,channel,wv1,19,0.77751,0.20213,3.847,1,1
+Cmpd 1,EC90,NoBckg_NoCount94,channel,wv4,21,0.08392,0.2234,0.376,2,2
+Cmpd 1,EC90,NoBckg_NoCount94,channel,wv2,18,0.06775,0.19149,0.354,3,3
+Cmpd 1,EC90,NoBckg_NoCount94,channel,wv3,25,0.04666,0.26596,0.175,4,5
+Cmpd 1,EC90,NoBckg_NoCount94,channel,wv5,11,0.02416,0.11702,0.206,5,4
+Cmpd 1,EC90,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.77751,0.20213,3.847,1,1
+Cmpd 1,EC90,NoBckg_NoCount94,objchan,Cells wv4,10,0.06551,0.10638,0.616,2,2
+Cmpd 1,EC90,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.04504,0.09574,0.47,3,3
+Cmpd 1,EC90,NoBckg_NoCount94,objchan,Cells wv3,17,0.04054,0.18085,0.224,4,6
+Cmpd 1,EC90,NoBckg_NoCount94,objchan,Cells wv2,9,0.02271,0.09574,0.237,5,5
+Cmpd 1,EC90,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.01972,0.06383,0.309,6,4
+Cmpd 1,EC90,NoBckg_NoCount94,objchan,Organelles wv4,11,0.01841,0.11702,0.157,7,7
+Cmpd 1,EC90,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.00611,0.08511,0.072,8,9
+Cmpd 1,EC90,NoBckg_NoCount94,objchan,Cells wv5,5,0.00444,0.05319,0.083,9,8
+Cmpd 1,EC90,NoBckg_NoCount94,family,size/shape,18,0.5616,0.19149,2.933,1,1
+Cmpd 1,EC90,NoBckg_NoCount94,family,texture,45,0.3481,0.47872,0.727,2,2
+Cmpd 1,EC90,NoBckg_NoCount94,family,intensity,25,0.08433,0.26596,0.317,3,3
+Cmpd 1,EC90,NoBckg_NoCount94,family,position/technical,6,0.00597,0.06383,0.093,4,4
+Cmpd 2,EC20,ALL108,object,Cells,51,0.60918,0.47222,1.29,1,1
+Cmpd 2,EC20,ALL108,object,Nuclei,46,0.34178,0.42593,0.802,2,2
+Cmpd 2,EC20,ALL108,object,Organelles,11,0.04905,0.10185,0.482,3,3
+Cmpd 2,EC20,ALL108,channel,wv3,29,0.25231,0.26852,0.94,1,4
+Cmpd 2,EC20,ALL108,channel,wv4,24,0.25101,0.22222,1.13,2,1
+Cmpd 2,EC20,ALL108,channel,wv1,23,0.23763,0.21296,1.116,3,2
+Cmpd 2,EC20,ALL108,channel,wv2,20,0.17569,0.18519,0.949,4,3
+Cmpd 2,EC20,ALL108,channel,wv5,12,0.08335,0.11111,0.75,5,5
+Cmpd 2,EC20,ALL108,objchan,Nuclei wv1,23,0.23763,0.21296,1.116,1,4
+Cmpd 2,EC20,ALL108,objchan,Cells wv3,21,0.23516,0.19444,1.209,2,3
+Cmpd 2,EC20,ALL108,objchan,Cells wv4,13,0.20197,0.12037,1.678,3,1
+Cmpd 2,EC20,ALL108,objchan,Cells wv2,11,0.09244,0.10185,0.908,4,6
+Cmpd 2,EC20,ALL108,objchan,Nuclei wv2,9,0.08325,0.08333,0.999,5,5
+Cmpd 2,EC20,ALL108,objchan,Cells wv5,6,0.07961,0.05556,1.433,6,2
+Cmpd 2,EC20,ALL108,objchan,Organelles wv4,11,0.04905,0.10185,0.482,7,7
+Cmpd 2,EC20,ALL108,objchan,Nuclei wv3,8,0.01715,0.07407,0.232,8,8
+Cmpd 2,EC20,ALL108,objchan,Nuclei wv5,6,0.00374,0.05556,0.067,9,9
+Cmpd 2,EC20,ALL108,family,background,13,0.43683,0.12037,3.629,1,1
+Cmpd 2,EC20,ALL108,family,texture,45,0.23912,0.41667,0.574,2,4
+Cmpd 2,EC20,ALL108,family,intensity,25,0.19601,0.23148,0.847,3,2
+Cmpd 2,EC20,ALL108,family,size/shape,18,0.12086,0.16667,0.725,4,3
+Cmpd 2,EC20,ALL108,family,position/technical,6,0.00606,0.05556,0.109,5,6
+Cmpd 2,EC20,ALL108,family,count,1,0.00111,0.00926,0.12,6,5
+Cmpd 2,EC20,NoBckg95,object,Nuclei,43,0.58642,0.45263,1.296,1,1
+Cmpd 2,EC20,NoBckg95,object,Cells,41,0.32649,0.43158,0.757,2,2
+Cmpd 2,EC20,NoBckg95,object,Organelles,11,0.08709,0.11579,0.752,3,3
+Cmpd 2,EC20,NoBckg95,channel,wv1,20,0.40149,0.21053,1.907,1,1
+Cmpd 2,EC20,NoBckg95,channel,wv4,21,0.23386,0.22105,1.058,2,3
+Cmpd 2,EC20,NoBckg95,channel,wv2,18,0.21801,0.18947,1.151,3,2
+Cmpd 2,EC20,NoBckg95,channel,wv3,25,0.12183,0.26316,0.463,4,4
+Cmpd 2,EC20,NoBckg95,channel,wv5,11,0.0248,0.11579,0.214,5,5
+Cmpd 2,EC20,NoBckg95,objchan,Nuclei wv1,20,0.40149,0.21053,1.907,1,1
+Cmpd 2,EC20,NoBckg95,objchan,Nuclei wv2,9,0.14783,0.09474,1.56,2,2
+Cmpd 2,EC20,NoBckg95,objchan,Cells wv4,10,0.14677,0.10526,1.394,3,3
+Cmpd 2,EC20,NoBckg95,objchan,Cells wv3,17,0.09137,0.17895,0.511,4,6
+Cmpd 2,EC20,NoBckg95,objchan,Organelles wv4,11,0.08709,0.11579,0.752,5,4
+Cmpd 2,EC20,NoBckg95,objchan,Cells wv2,9,0.07018,0.09474,0.741,6,5
+Cmpd 2,EC20,NoBckg95,objchan,Nuclei wv3,8,0.03046,0.08421,0.362,7,7
+Cmpd 2,EC20,NoBckg95,objchan,Cells wv5,5,0.01816,0.05263,0.345,8,8
+Cmpd 2,EC20,NoBckg95,objchan,Nuclei wv5,6,0.00664,0.06316,0.105,9,9
+Cmpd 2,EC20,NoBckg95,family,texture,45,0.4246,0.47368,0.896,1,3
+Cmpd 2,EC20,NoBckg95,family,intensity,25,0.34805,0.26316,1.323,2,1
+Cmpd 2,EC20,NoBckg95,family,size/shape,18,0.21461,0.18947,1.133,3,2
+Cmpd 2,EC20,NoBckg95,family,position/technical,6,0.01076,0.06316,0.17,4,5
+Cmpd 2,EC20,NoBckg95,family,count,1,0.00198,0.01053,0.188,5,4
+Cmpd 2,EC20,NoBckg_NoCount94,object,Nuclei,42,0.5856,0.44681,1.311,1,1
+Cmpd 2,EC20,NoBckg_NoCount94,object,Cells,41,0.32714,0.43617,0.75,2,2
+Cmpd 2,EC20,NoBckg_NoCount94,object,Organelles,11,0.08726,0.11702,0.746,3,3
+Cmpd 2,EC20,NoBckg_NoCount94,channel,wv1,19,0.40031,0.20213,1.98,1,1
+Cmpd 2,EC20,NoBckg_NoCount94,channel,wv4,21,0.23433,0.2234,1.049,2,3
+Cmpd 2,EC20,NoBckg_NoCount94,channel,wv2,18,0.21844,0.19149,1.141,3,2
+Cmpd 2,EC20,NoBckg_NoCount94,channel,wv3,25,0.12207,0.26596,0.459,4,4
+Cmpd 2,EC20,NoBckg_NoCount94,channel,wv5,11,0.02485,0.11702,0.212,5,5
+Cmpd 2,EC20,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.40031,0.20213,1.98,1,1
+Cmpd 2,EC20,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.14812,0.09574,1.547,2,2
+Cmpd 2,EC20,NoBckg_NoCount94,objchan,Cells wv4,10,0.14706,0.10638,1.382,3,3
+Cmpd 2,EC20,NoBckg_NoCount94,objchan,Cells wv3,17,0.09155,0.18085,0.506,4,6
+Cmpd 2,EC20,NoBckg_NoCount94,objchan,Organelles wv4,11,0.08726,0.11702,0.746,5,4
+Cmpd 2,EC20,NoBckg_NoCount94,objchan,Cells wv2,9,0.07032,0.09574,0.734,6,5
+Cmpd 2,EC20,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.03052,0.08511,0.359,7,7
+Cmpd 2,EC20,NoBckg_NoCount94,objchan,Cells wv5,5,0.0182,0.05319,0.342,8,8
+Cmpd 2,EC20,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.00665,0.06383,0.104,9,9
+Cmpd 2,EC20,NoBckg_NoCount94,family,texture,45,0.42545,0.47872,0.889,1,3
+Cmpd 2,EC20,NoBckg_NoCount94,family,intensity,25,0.34874,0.26596,1.311,2,1
+Cmpd 2,EC20,NoBckg_NoCount94,family,size/shape,18,0.21504,0.19149,1.123,3,2
+Cmpd 2,EC20,NoBckg_NoCount94,family,position/technical,6,0.01078,0.06383,0.169,4,4
+Cmpd 2,EC50,ALL108,object,Nuclei,46,0.64449,0.42593,1.513,1,1
+Cmpd 2,EC50,ALL108,object,Cells,51,0.331,0.47222,0.701,2,2
+Cmpd 2,EC50,ALL108,object,Organelles,11,0.02451,0.10185,0.241,3,3
+Cmpd 2,EC50,ALL108,channel,wv1,23,0.57983,0.21296,2.723,1,1
+Cmpd 2,EC50,ALL108,channel,wv3,29,0.18189,0.26852,0.677,2,2
+Cmpd 2,EC50,ALL108,channel,wv2,20,0.10455,0.18519,0.565,3,3
+Cmpd 2,EC50,ALL108,channel,wv4,24,0.07294,0.22222,0.328,4,5
+Cmpd 2,EC50,ALL108,channel,wv5,12,0.06079,0.11111,0.547,5,4
+Cmpd 2,EC50,ALL108,objchan,Nuclei wv1,23,0.57983,0.21296,2.723,1,1
+Cmpd 2,EC50,ALL108,objchan,Cells wv3,21,0.17374,0.19444,0.893,2,2
+Cmpd 2,EC50,ALL108,objchan,Cells wv2,11,0.07254,0.10185,0.712,3,3
+Cmpd 2,EC50,ALL108,objchan,Cells wv4,13,0.04844,0.12037,0.402,4,6
+Cmpd 2,EC50,ALL108,objchan,Cells wv5,6,0.03629,0.05556,0.653,5,4
+Cmpd 2,EC50,ALL108,objchan,Nuclei wv2,9,0.03201,0.08333,0.384,6,7
+Cmpd 2,EC50,ALL108,objchan,Organelles wv4,11,0.02451,0.10185,0.241,7,8
+Cmpd 2,EC50,ALL108,objchan,Nuclei wv5,6,0.02449,0.05556,0.441,8,5
+Cmpd 2,EC50,ALL108,objchan,Nuclei wv3,8,0.00815,0.07407,0.11,9,9
+Cmpd 2,EC50,ALL108,family,size/shape,18,0.4092,0.16667,2.455,1,1
+Cmpd 2,EC50,ALL108,family,texture,45,0.25929,0.41667,0.622,2,3
+Cmpd 2,EC50,ALL108,family,background,13,0.25421,0.12037,2.112,3,2
+Cmpd 2,EC50,ALL108,family,intensity,25,0.07347,0.23148,0.317,4,4
+Cmpd 2,EC50,ALL108,family,count,1,0.00282,0.00926,0.304,5,5
+Cmpd 2,EC50,ALL108,family,position/technical,6,0.00101,0.05556,0.018,6,6
+Cmpd 2,EC50,NoBckg95,object,Nuclei,43,0.82745,0.45263,1.828,1,1
+Cmpd 2,EC50,NoBckg95,object,Cells,41,0.13969,0.43158,0.324,2,2
+Cmpd 2,EC50,NoBckg95,object,Organelles,11,0.03286,0.11579,0.284,3,3
+Cmpd 2,EC50,NoBckg95,channel,wv1,20,0.74076,0.21053,3.519,1,1
+Cmpd 2,EC50,NoBckg95,channel,wv4,21,0.09587,0.22105,0.434,2,2
+Cmpd 2,EC50,NoBckg95,channel,wv2,18,0.0737,0.18947,0.389,3,3
+Cmpd 2,EC50,NoBckg95,channel,wv3,25,0.05037,0.26316,0.191,4,5
+Cmpd 2,EC50,NoBckg95,channel,wv5,11,0.03929,0.11579,0.339,5,4
+Cmpd 2,EC50,NoBckg95,objchan,Nuclei wv1,20,0.74076,0.21053,3.519,1,1
+Cmpd 2,EC50,NoBckg95,objchan,Cells wv4,10,0.06301,0.10526,0.599,2,2
+Cmpd 2,EC50,NoBckg95,objchan,Nuclei wv2,9,0.04292,0.09474,0.453,3,4
+Cmpd 2,EC50,NoBckg95,objchan,Cells wv3,17,0.03944,0.17895,0.22,4,7
+Cmpd 2,EC50,NoBckg95,objchan,Organelles wv4,11,0.03286,0.11579,0.284,5,6
+Cmpd 2,EC50,NoBckg95,objchan,Nuclei wv5,6,0.03284,0.06316,0.52,6,3
+Cmpd 2,EC50,NoBckg95,objchan,Cells wv2,9,0.03079,0.09474,0.325,7,5
+Cmpd 2,EC50,NoBckg95,objchan,Nuclei wv3,8,0.01093,0.08421,0.13,8,8
+Cmpd 2,EC50,NoBckg95,objchan,Cells wv5,5,0.00645,0.05263,0.123,9,9
+Cmpd 2,EC50,NoBckg95,family,size/shape,18,0.54868,0.18947,2.896,1,1
+Cmpd 2,EC50,NoBckg95,family,texture,45,0.34767,0.47368,0.734,2,2
+Cmpd 2,EC50,NoBckg95,family,intensity,25,0.09851,0.26316,0.374,3,3
+Cmpd 2,EC50,NoBckg95,family,count,1,0.00378,0.01053,0.359,4,4
+Cmpd 2,EC50,NoBckg95,family,position/technical,6,0.00136,0.06316,0.022,5,5
+Cmpd 2,EC50,NoBckg_NoCount94,object,Nuclei,42,0.8268,0.44681,1.85,1,1
+Cmpd 2,EC50,NoBckg_NoCount94,object,Cells,41,0.14022,0.43617,0.321,2,2
+Cmpd 2,EC50,NoBckg_NoCount94,object,Organelles,11,0.03299,0.11702,0.282,3,3
+Cmpd 2,EC50,NoBckg_NoCount94,channel,wv1,19,0.73978,0.20213,3.66,1,1
+Cmpd 2,EC50,NoBckg_NoCount94,channel,wv4,21,0.09623,0.2234,0.431,2,2
+Cmpd 2,EC50,NoBckg_NoCount94,channel,wv2,18,0.07398,0.19149,0.386,3,3
+Cmpd 2,EC50,NoBckg_NoCount94,channel,wv3,25,0.05057,0.26596,0.19,4,5
+Cmpd 2,EC50,NoBckg_NoCount94,channel,wv5,11,0.03944,0.11702,0.337,5,4
+Cmpd 2,EC50,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.73978,0.20213,3.66,1,1
+Cmpd 2,EC50,NoBckg_NoCount94,objchan,Cells wv4,10,0.06325,0.10638,0.595,2,2
+Cmpd 2,EC50,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.04308,0.09574,0.45,3,4
+Cmpd 2,EC50,NoBckg_NoCount94,objchan,Cells wv3,17,0.03959,0.18085,0.219,4,7
+Cmpd 2,EC50,NoBckg_NoCount94,objchan,Organelles wv4,11,0.03299,0.11702,0.282,5,6
+Cmpd 2,EC50,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.03297,0.06383,0.516,6,3
+Cmpd 2,EC50,NoBckg_NoCount94,objchan,Cells wv2,9,0.0309,0.09574,0.323,7,5
+Cmpd 2,EC50,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.01097,0.08511,0.129,8,8
+Cmpd 2,EC50,NoBckg_NoCount94,objchan,Cells wv5,5,0.00648,0.05319,0.122,9,9
+Cmpd 2,EC50,NoBckg_NoCount94,family,size/shape,18,0.55076,0.19149,2.876,1,1
+Cmpd 2,EC50,NoBckg_NoCount94,family,texture,45,0.34899,0.47872,0.729,2,2
+Cmpd 2,EC50,NoBckg_NoCount94,family,intensity,25,0.09889,0.26596,0.372,3,3
+Cmpd 2,EC50,NoBckg_NoCount94,family,position/technical,6,0.00136,0.06383,0.021,4,4
+Cmpd 2,EC90,ALL108,object,Nuclei,46,0.49403,0.42593,1.16,1,1
+Cmpd 2,EC90,ALL108,object,Cells,51,0.49185,0.47222,1.042,2,2
+Cmpd 2,EC90,ALL108,object,Organelles,11,0.01413,0.10185,0.139,3,3
+Cmpd 2,EC90,ALL108,channel,wv1,23,0.40667,0.21296,1.91,1,1
+Cmpd 2,EC90,ALL108,channel,wv3,29,0.28737,0.26852,1.07,2,2
+Cmpd 2,EC90,ALL108,channel,wv4,24,0.14398,0.22222,0.648,3,3
+Cmpd 2,EC90,ALL108,channel,wv2,20,0.10564,0.18519,0.57,4,4
+Cmpd 2,EC90,ALL108,channel,wv5,12,0.05633,0.11111,0.507,5,5
+Cmpd 2,EC90,ALL108,objchan,Nuclei wv1,23,0.40667,0.21296,1.91,1,1
+Cmpd 2,EC90,ALL108,objchan,Cells wv3,21,0.263,0.19444,1.353,2,2
+Cmpd 2,EC90,ALL108,objchan,Cells wv4,13,0.12986,0.12037,1.079,3,3
+Cmpd 2,EC90,ALL108,objchan,Cells wv2,11,0.05347,0.10185,0.525,4,6
+Cmpd 2,EC90,ALL108,objchan,Nuclei wv2,9,0.05218,0.08333,0.626,5,5
+Cmpd 2,EC90,ALL108,objchan,Cells wv5,6,0.04552,0.05556,0.819,6,4
+Cmpd 2,EC90,ALL108,objchan,Nuclei wv3,8,0.02437,0.07407,0.329,7,7
+Cmpd 2,EC90,ALL108,objchan,Organelles wv4,11,0.01413,0.10185,0.139,8,9
+Cmpd 2,EC90,ALL108,objchan,Nuclei wv5,6,0.01081,0.05556,0.195,9,8
+Cmpd 2,EC90,ALL108,family,background,13,0.50264,0.12037,4.176,1,1
+Cmpd 2,EC90,ALL108,family,texture,45,0.20626,0.41667,0.495,2,4
+Cmpd 2,EC90,ALL108,family,intensity,25,0.14978,0.23148,0.647,3,3
+Cmpd 2,EC90,ALL108,family,size/shape,18,0.13882,0.16667,0.833,4,2
+Cmpd 2,EC90,ALL108,family,count,1,0.00151,0.00926,0.163,5,5
+Cmpd 2,EC90,ALL108,family,position/technical,6,0.00097,0.05556,0.018,6,6
+Cmpd 2,EC90,NoBckg95,object,Nuclei,43,0.73844,0.45263,1.631,1,1
+Cmpd 2,EC90,NoBckg95,object,Cells,41,0.23316,0.43158,0.54,2,2
+Cmpd 2,EC90,NoBckg95,object,Organelles,11,0.0284,0.11579,0.245,3,3
+Cmpd 2,EC90,NoBckg95,channel,wv1,20,0.5628,0.21053,2.673,1,1
+Cmpd 2,EC90,NoBckg95,channel,wv2,18,0.16897,0.18947,0.892,2,2
+Cmpd 2,EC90,NoBckg95,channel,wv4,21,0.14835,0.22105,0.671,3,3
+Cmpd 2,EC90,NoBckg95,channel,wv3,25,0.09497,0.26316,0.361,4,4
+Cmpd 2,EC90,NoBckg95,channel,wv5,11,0.02491,0.11579,0.215,5,5
+Cmpd 2,EC90,NoBckg95,objchan,Nuclei wv1,20,0.5628,0.21053,2.673,1,1
+Cmpd 2,EC90,NoBckg95,objchan,Cells wv4,10,0.11995,0.10526,1.139,2,2
+Cmpd 2,EC90,NoBckg95,objchan,Nuclei wv2,9,0.10491,0.09474,1.107,3,3
+Cmpd 2,EC90,NoBckg95,objchan,Cells wv2,9,0.06407,0.09474,0.676,4,4
+Cmpd 2,EC90,NoBckg95,objchan,Nuclei wv3,8,0.049,0.08421,0.582,5,5
+Cmpd 2,EC90,NoBckg95,objchan,Cells wv3,17,0.04598,0.17895,0.257,6,7
+Cmpd 2,EC90,NoBckg95,objchan,Organelles wv4,11,0.0284,0.11579,0.245,7,8
+Cmpd 2,EC90,NoBckg95,objchan,Nuclei wv5,6,0.02174,0.06316,0.344,8,6
+Cmpd 2,EC90,NoBckg95,objchan,Cells wv5,5,0.00317,0.05263,0.06,9,9
+Cmpd 2,EC90,NoBckg95,family,texture,45,0.41472,0.47368,0.876,1,3
+Cmpd 2,EC90,NoBckg95,family,intensity,25,0.30116,0.26316,1.144,2,2
+Cmpd 2,EC90,NoBckg95,family,size/shape,18,0.27912,0.18947,1.473,3,1
+Cmpd 2,EC90,NoBckg95,family,count,1,0.00304,0.01053,0.289,4,4
+Cmpd 2,EC90,NoBckg95,family,position/technical,6,0.00196,0.06316,0.031,5,5
+Cmpd 2,EC90,NoBckg_NoCount94,object,Nuclei,42,0.73764,0.44681,1.651,1,1
+Cmpd 2,EC90,NoBckg_NoCount94,object,Cells,41,0.23387,0.43617,0.536,2,2
+Cmpd 2,EC90,NoBckg_NoCount94,object,Organelles,11,0.02849,0.11702,0.243,3,3
+Cmpd 2,EC90,NoBckg_NoCount94,channel,wv1,19,0.56147,0.20213,2.778,1,1
+Cmpd 2,EC90,NoBckg_NoCount94,channel,wv2,18,0.16949,0.19149,0.885,2,2
+Cmpd 2,EC90,NoBckg_NoCount94,channel,wv4,21,0.1488,0.2234,0.666,3,3
+Cmpd 2,EC90,NoBckg_NoCount94,channel,wv3,25,0.09526,0.26596,0.358,4,4
+Cmpd 2,EC90,NoBckg_NoCount94,channel,wv5,11,0.02498,0.11702,0.213,5,5
+Cmpd 2,EC90,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.56147,0.20213,2.778,1,1
+Cmpd 2,EC90,NoBckg_NoCount94,objchan,Cells wv4,10,0.12031,0.10638,1.131,2,2
+Cmpd 2,EC90,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.10522,0.09574,1.099,3,3
+Cmpd 2,EC90,NoBckg_NoCount94,objchan,Cells wv2,9,0.06426,0.09574,0.671,4,4
+Cmpd 2,EC90,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.04915,0.08511,0.577,5,5
+Cmpd 2,EC90,NoBckg_NoCount94,objchan,Cells wv3,17,0.04612,0.18085,0.255,6,7
+Cmpd 2,EC90,NoBckg_NoCount94,objchan,Organelles wv4,11,0.02849,0.11702,0.243,7,8
+Cmpd 2,EC90,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.0218,0.06383,0.342,8,6
+Cmpd 2,EC90,NoBckg_NoCount94,objchan,Cells wv5,5,0.00318,0.05319,0.06,9,9
+Cmpd 2,EC90,NoBckg_NoCount94,family,texture,45,0.41599,0.47872,0.869,1,3
+Cmpd 2,EC90,NoBckg_NoCount94,family,intensity,25,0.30208,0.26596,1.136,2,2
+Cmpd 2,EC90,NoBckg_NoCount94,family,size/shape,18,0.27997,0.19149,1.462,3,1
+Cmpd 2,EC90,NoBckg_NoCount94,family,position/technical,6,0.00197,0.06383,0.031,4,4
+Cmpd 3,EC20,ALL108,object,Nuclei,46,0.5755,0.42593,1.351,1,1
+Cmpd 3,EC20,ALL108,object,Cells,51,0.33122,0.47222,0.701,2,3
+Cmpd 3,EC20,ALL108,object,Organelles,11,0.09328,0.10185,0.916,3,2
+Cmpd 3,EC20,ALL108,channel,wv1,23,0.50062,0.21296,2.351,1,1
+Cmpd 3,EC20,ALL108,channel,wv4,24,0.2567,0.22222,1.155,2,2
+Cmpd 3,EC20,ALL108,channel,wv3,29,0.12078,0.26852,0.45,3,4
+Cmpd 3,EC20,ALL108,channel,wv2,20,0.08702,0.18519,0.47,4,3
+Cmpd 3,EC20,ALL108,channel,wv5,12,0.03488,0.11111,0.314,5,5
+Cmpd 3,EC20,ALL108,objchan,Nuclei wv1,23,0.50062,0.21296,2.351,1,1
+Cmpd 3,EC20,ALL108,objchan,Cells wv4,13,0.16342,0.12037,1.358,2,2
+Cmpd 3,EC20,ALL108,objchan,Organelles wv4,11,0.09328,0.10185,0.916,3,3
+Cmpd 3,EC20,ALL108,objchan,Cells wv3,21,0.09272,0.19444,0.477,4,6
+Cmpd 3,EC20,ALL108,objchan,Cells wv2,11,0.04384,0.10185,0.43,5,7
+Cmpd 3,EC20,ALL108,objchan,Nuclei wv2,9,0.04319,0.08333,0.518,6,5
+Cmpd 3,EC20,ALL108,objchan,Cells wv5,6,0.03125,0.05556,0.562,7,4
+Cmpd 3,EC20,ALL108,objchan,Nuclei wv3,8,0.02806,0.07407,0.379,8,8
+Cmpd 3,EC20,ALL108,objchan,Nuclei wv5,6,0.00364,0.05556,0.065,9,9
+Cmpd 3,EC20,ALL108,family,size/shape,18,0.37908,0.16667,2.274,1,1
+Cmpd 3,EC20,ALL108,family,texture,45,0.29819,0.41667,0.716,2,4
+Cmpd 3,EC20,ALL108,family,intensity,25,0.18502,0.23148,0.799,3,3
+Cmpd 3,EC20,ALL108,family,background,13,0.11576,0.12037,0.962,4,2
+Cmpd 3,EC20,ALL108,family,position/technical,6,0.02063,0.05556,0.371,5,5
+Cmpd 3,EC20,ALL108,family,count,1,0.00132,0.00926,0.142,6,6
+Cmpd 3,EC20,NoBckg95,object,Nuclei,43,0.64764,0.45263,1.431,1,1
+Cmpd 3,EC20,NoBckg95,object,Cells,41,0.24687,0.43158,0.572,2,3
+Cmpd 3,EC20,NoBckg95,object,Organelles,11,0.10549,0.11579,0.911,3,2
+Cmpd 3,EC20,NoBckg95,channel,wv1,20,0.56296,0.21053,2.674,1,1
+Cmpd 3,EC20,NoBckg95,channel,wv4,21,0.26302,0.22105,1.19,2,2
+Cmpd 3,EC20,NoBckg95,channel,wv3,25,0.0801,0.26316,0.304,3,4
+Cmpd 3,EC20,NoBckg95,channel,wv2,18,0.07903,0.18947,0.417,4,3
+Cmpd 3,EC20,NoBckg95,channel,wv5,11,0.01489,0.11579,0.129,5,5
+Cmpd 3,EC20,NoBckg95,objchan,Nuclei wv1,20,0.56296,0.21053,2.674,1,1
+Cmpd 3,EC20,NoBckg95,objchan,Cells wv4,10,0.15753,0.10526,1.497,2,2
+Cmpd 3,EC20,NoBckg95,objchan,Organelles wv4,11,0.10549,0.11579,0.911,3,3
+Cmpd 3,EC20,NoBckg95,objchan,Nuclei wv2,9,0.04884,0.09474,0.516,4,4
+Cmpd 3,EC20,NoBckg95,objchan,Cells wv3,17,0.04837,0.17895,0.27,5,7
+Cmpd 3,EC20,NoBckg95,objchan,Nuclei wv3,8,0.03173,0.08421,0.377,6,5
+Cmpd 3,EC20,NoBckg95,objchan,Cells wv2,9,0.03019,0.09474,0.319,7,6
+Cmpd 3,EC20,NoBckg95,objchan,Cells wv5,5,0.01078,0.05263,0.205,8,8
+Cmpd 3,EC20,NoBckg95,objchan,Nuclei wv5,6,0.00411,0.06316,0.065,9,9
+Cmpd 3,EC20,NoBckg95,family,size/shape,18,0.42871,0.18947,2.263,1,1
+Cmpd 3,EC20,NoBckg95,family,texture,45,0.33723,0.47368,0.712,2,3
+Cmpd 3,EC20,NoBckg95,family,intensity,25,0.20924,0.26316,0.795,3,2
+Cmpd 3,EC20,NoBckg95,family,position/technical,6,0.02333,0.06316,0.369,4,4
+Cmpd 3,EC20,NoBckg95,family,count,1,0.00149,0.01053,0.142,5,5
+Cmpd 3,EC20,NoBckg_NoCount94,object,Nuclei,42,0.64712,0.44681,1.448,1,1
+Cmpd 3,EC20,NoBckg_NoCount94,object,Cells,41,0.24724,0.43617,0.567,2,3
+Cmpd 3,EC20,NoBckg_NoCount94,object,Organelles,11,0.10565,0.11702,0.903,3,2
+Cmpd 3,EC20,NoBckg_NoCount94,channel,wv1,19,0.5623,0.20213,2.782,1,1
+Cmpd 3,EC20,NoBckg_NoCount94,channel,wv4,21,0.26341,0.2234,1.179,2,2
+Cmpd 3,EC20,NoBckg_NoCount94,channel,wv3,25,0.08022,0.26596,0.302,3,4
+Cmpd 3,EC20,NoBckg_NoCount94,channel,wv2,18,0.07915,0.19149,0.413,4,3
+Cmpd 3,EC20,NoBckg_NoCount94,channel,wv5,11,0.01491,0.11702,0.127,5,5
+Cmpd 3,EC20,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.5623,0.20213,2.782,1,1
+Cmpd 3,EC20,NoBckg_NoCount94,objchan,Cells wv4,10,0.15777,0.10638,1.483,2,2
+Cmpd 3,EC20,NoBckg_NoCount94,objchan,Organelles wv4,11,0.10565,0.11702,0.903,3,3
+Cmpd 3,EC20,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.04891,0.09574,0.511,4,4
+Cmpd 3,EC20,NoBckg_NoCount94,objchan,Cells wv3,17,0.04844,0.18085,0.268,5,7
+Cmpd 3,EC20,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.03178,0.08511,0.373,6,5
+Cmpd 3,EC20,NoBckg_NoCount94,objchan,Cells wv2,9,0.03024,0.09574,0.316,7,6
+Cmpd 3,EC20,NoBckg_NoCount94,objchan,Cells wv5,5,0.01079,0.05319,0.203,8,8
+Cmpd 3,EC20,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.00412,0.06383,0.065,9,9
+Cmpd 3,EC20,NoBckg_NoCount94,family,size/shape,18,0.42935,0.19149,2.242,1,1
+Cmpd 3,EC20,NoBckg_NoCount94,family,texture,45,0.33773,0.47872,0.705,2,3
+Cmpd 3,EC20,NoBckg_NoCount94,family,intensity,25,0.20956,0.26596,0.788,3,2
+Cmpd 3,EC20,NoBckg_NoCount94,family,position/technical,6,0.02336,0.06383,0.366,4,4
+Cmpd 3,EC50,ALL108,object,Cells,51,0.6123,0.47222,1.297,1,1
+Cmpd 3,EC50,ALL108,object,Nuclei,46,0.36247,0.42593,0.851,2,2
+Cmpd 3,EC50,ALL108,object,Organelles,11,0.02523,0.10185,0.248,3,3
+Cmpd 3,EC50,ALL108,channel,wv1,23,0.25624,0.21296,1.203,1,1
+Cmpd 3,EC50,ALL108,channel,wv3,29,0.24567,0.26852,0.915,2,4
+Cmpd 3,EC50,ALL108,channel,wv4,24,0.22667,0.22222,1.02,3,3
+Cmpd 3,EC50,ALL108,channel,wv2,20,0.15571,0.18519,0.841,4,5
+Cmpd 3,EC50,ALL108,channel,wv5,12,0.1157,0.11111,1.041,5,2
+Cmpd 3,EC50,ALL108,objchan,Nuclei wv1,23,0.25624,0.21296,1.203,1,3
+Cmpd 3,EC50,ALL108,objchan,Cells wv3,21,0.22109,0.19444,1.137,2,4
+Cmpd 3,EC50,ALL108,objchan,Cells wv4,13,0.20145,0.12037,1.674,3,2
+Cmpd 3,EC50,ALL108,objchan,Cells wv5,6,0.10923,0.05556,1.966,4,1
+Cmpd 3,EC50,ALL108,objchan,Cells wv2,11,0.08054,0.10185,0.791,5,6
+Cmpd 3,EC50,ALL108,objchan,Nuclei wv2,9,0.07517,0.08333,0.902,6,5
+Cmpd 3,EC50,ALL108,objchan,Organelles wv4,11,0.02523,0.10185,0.248,7,8
+Cmpd 3,EC50,ALL108,objchan,Nuclei wv3,8,0.02459,0.07407,0.332,8,7
+Cmpd 3,EC50,ALL108,objchan,Nuclei wv5,6,0.00647,0.05556,0.116,9,9
+Cmpd 3,EC50,ALL108,family,background,13,0.48385,0.12037,4.02,1,1
+Cmpd 3,EC50,ALL108,family,texture,45,0.19425,0.41667,0.466,2,4
+Cmpd 3,EC50,ALL108,family,intensity,25,0.18339,0.23148,0.792,3,3
+Cmpd 3,EC50,ALL108,family,size/shape,18,0.13332,0.16667,0.8,4,2
+Cmpd 3,EC50,ALL108,family,position/technical,6,0.00401,0.05556,0.072,5,6
+Cmpd 3,EC50,ALL108,family,count,1,0.00118,0.00926,0.127,6,5
+Cmpd 3,EC50,NoBckg95,object,Nuclei,43,0.64187,0.45263,1.418,1,1
+Cmpd 3,EC50,NoBckg95,object,Cells,41,0.30925,0.43158,0.717,2,2
+Cmpd 3,EC50,NoBckg95,object,Organelles,11,0.04888,0.11579,0.422,3,3
+Cmpd 3,EC50,NoBckg95,channel,wv1,20,0.43607,0.21053,2.071,1,1
+Cmpd 3,EC50,NoBckg95,channel,wv2,18,0.22508,0.18947,1.188,2,2
+Cmpd 3,EC50,NoBckg95,channel,wv4,21,0.1827,0.22105,0.827,3,3
+Cmpd 3,EC50,NoBckg95,channel,wv3,25,0.13065,0.26316,0.496,4,4
+Cmpd 3,EC50,NoBckg95,channel,wv5,11,0.02549,0.11579,0.22,5,5
+Cmpd 3,EC50,NoBckg95,objchan,Nuclei wv1,20,0.43607,0.21053,2.071,1,1
+Cmpd 3,EC50,NoBckg95,objchan,Nuclei wv2,9,0.14563,0.09474,1.537,2,2
+Cmpd 3,EC50,NoBckg95,objchan,Cells wv4,10,0.13382,0.10526,1.271,3,3
+Cmpd 3,EC50,NoBckg95,objchan,Cells wv3,17,0.08302,0.17895,0.464,4,6
+Cmpd 3,EC50,NoBckg95,objchan,Cells wv2,9,0.07945,0.09474,0.839,5,4
+Cmpd 3,EC50,NoBckg95,objchan,Organelles wv4,11,0.04888,0.11579,0.422,6,7
+Cmpd 3,EC50,NoBckg95,objchan,Nuclei wv3,8,0.04763,0.08421,0.566,7,5
+Cmpd 3,EC50,NoBckg95,objchan,Cells wv5,5,0.01296,0.05263,0.246,8,8
+Cmpd 3,EC50,NoBckg95,objchan,Nuclei wv5,6,0.01254,0.06316,0.199,9,9
+Cmpd 3,EC50,NoBckg95,family,texture,45,0.37635,0.47368,0.795,1,3
+Cmpd 3,EC50,NoBckg95,family,intensity,25,0.35531,0.26316,1.35,2,2
+Cmpd 3,EC50,NoBckg95,family,size/shape,18,0.2583,0.18947,1.363,3,1
+Cmpd 3,EC50,NoBckg95,family,position/technical,6,0.00776,0.06316,0.123,4,5
+Cmpd 3,EC50,NoBckg95,family,count,1,0.00229,0.01053,0.217,5,4
+Cmpd 3,EC50,NoBckg_NoCount94,object,Nuclei,42,0.64105,0.44681,1.435,1,1
+Cmpd 3,EC50,NoBckg_NoCount94,object,Cells,41,0.30996,0.43617,0.711,2,2
+Cmpd 3,EC50,NoBckg_NoCount94,object,Organelles,11,0.04899,0.11702,0.419,3,3
+Cmpd 3,EC50,NoBckg_NoCount94,channel,wv1,19,0.43478,0.20213,2.151,1,1
+Cmpd 3,EC50,NoBckg_NoCount94,channel,wv2,18,0.22559,0.19149,1.178,2,2
+Cmpd 3,EC50,NoBckg_NoCount94,channel,wv4,21,0.18312,0.2234,0.82,3,3
+Cmpd 3,EC50,NoBckg_NoCount94,channel,wv3,25,0.13095,0.26596,0.492,4,4
+Cmpd 3,EC50,NoBckg_NoCount94,channel,wv5,11,0.02555,0.11702,0.218,5,5
+Cmpd 3,EC50,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.43478,0.20213,2.151,1,1
+Cmpd 3,EC50,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.14596,0.09574,1.524,2,2
+Cmpd 3,EC50,NoBckg_NoCount94,objchan,Cells wv4,10,0.13413,0.10638,1.261,3,3
+Cmpd 3,EC50,NoBckg_NoCount94,objchan,Cells wv3,17,0.08321,0.18085,0.46,4,6
+Cmpd 3,EC50,NoBckg_NoCount94,objchan,Cells wv2,9,0.07963,0.09574,0.832,5,4
+Cmpd 3,EC50,NoBckg_NoCount94,objchan,Organelles wv4,11,0.04899,0.11702,0.419,6,7
+Cmpd 3,EC50,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.04774,0.08511,0.561,7,5
+Cmpd 3,EC50,NoBckg_NoCount94,objchan,Cells wv5,5,0.01299,0.05319,0.244,8,8
+Cmpd 3,EC50,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.01257,0.06383,0.197,9,9
+Cmpd 3,EC50,NoBckg_NoCount94,family,texture,45,0.37721,0.47872,0.788,1,3
+Cmpd 3,EC50,NoBckg_NoCount94,family,intensity,25,0.35612,0.26596,1.339,2,2
+Cmpd 3,EC50,NoBckg_NoCount94,family,size/shape,18,0.25889,0.19149,1.352,3,1
+Cmpd 3,EC50,NoBckg_NoCount94,family,position/technical,6,0.00778,0.06383,0.122,4,4
+Cmpd 3,EC90,ALL108,object,Cells,51,0.69643,0.47222,1.475,1,1
+Cmpd 3,EC90,ALL108,object,Nuclei,46,0.2578,0.42593,0.605,2,2
+Cmpd 3,EC90,ALL108,object,Organelles,11,0.04577,0.10185,0.449,3,3
+Cmpd 3,EC90,ALL108,channel,wv4,24,0.32803,0.22222,1.476,1,1
+Cmpd 3,EC90,ALL108,channel,wv3,29,0.25698,0.26852,0.957,2,3
+Cmpd 3,EC90,ALL108,channel,wv2,20,0.15976,0.18519,0.863,3,4
+Cmpd 3,EC90,ALL108,channel,wv5,12,0.13104,0.11111,1.179,4,2
+Cmpd 3,EC90,ALL108,channel,wv1,23,0.1242,0.21296,0.583,5,5
+Cmpd 3,EC90,ALL108,objchan,Cells wv4,13,0.28226,0.12037,2.345,1,1
+Cmpd 3,EC90,ALL108,objchan,Cells wv3,21,0.2262,0.19444,1.163,2,3
+Cmpd 3,EC90,ALL108,objchan,Nuclei wv1,23,0.1242,0.21296,0.583,3,6
+Cmpd 3,EC90,ALL108,objchan,Cells wv5,6,0.10036,0.05556,1.806,4,2
+Cmpd 3,EC90,ALL108,objchan,Cells wv2,11,0.08762,0.10185,0.86,5,5
+Cmpd 3,EC90,ALL108,objchan,Nuclei wv2,9,0.07215,0.08333,0.866,6,4
+Cmpd 3,EC90,ALL108,objchan,Organelles wv4,11,0.04577,0.10185,0.449,7,8
+Cmpd 3,EC90,ALL108,objchan,Nuclei wv3,8,0.03078,0.07407,0.416,8,9
+Cmpd 3,EC90,ALL108,objchan,Nuclei wv5,6,0.03068,0.05556,0.552,9,7
+Cmpd 3,EC90,ALL108,family,background,13,0.45412,0.12037,3.773,1,1
+Cmpd 3,EC90,ALL108,family,texture,45,0.28043,0.41667,0.673,2,3
+Cmpd 3,EC90,ALL108,family,intensity,25,0.23277,0.23148,1.006,3,2
+Cmpd 3,EC90,ALL108,family,size/shape,18,0.02657,0.16667,0.159,4,5
+Cmpd 3,EC90,ALL108,family,count,1,0.00461,0.00926,0.498,5,4
+Cmpd 3,EC90,ALL108,family,position/technical,6,0.00149,0.05556,0.027,6,6
+Cmpd 3,EC90,NoBckg95,object,Cells,41,0.5165,0.43158,1.197,1,1
+Cmpd 3,EC90,NoBckg95,object,Nuclei,43,0.39966,0.45263,0.883,2,2
+Cmpd 3,EC90,NoBckg95,object,Organelles,11,0.08384,0.11579,0.724,3,3
+Cmpd 3,EC90,NoBckg95,channel,wv4,21,0.37605,0.22105,1.701,1,1
+Cmpd 3,EC90,NoBckg95,channel,wv2,18,0.22738,0.18947,1.2,2,2
+Cmpd 3,EC90,NoBckg95,channel,wv3,25,0.16491,0.26316,0.627,3,5
+Cmpd 3,EC90,NoBckg95,channel,wv1,20,0.1549,0.21053,0.736,4,3
+Cmpd 3,EC90,NoBckg95,channel,wv5,11,0.07676,0.11579,0.663,5,4
+Cmpd 3,EC90,NoBckg95,objchan,Cells wv4,10,0.29221,0.10526,2.776,1,1
+Cmpd 3,EC90,NoBckg95,objchan,Nuclei wv1,20,0.1549,0.21053,0.736,2,5
+Cmpd 3,EC90,NoBckg95,objchan,Nuclei wv2,9,0.13217,0.09474,1.395,3,2
+Cmpd 3,EC90,NoBckg95,objchan,Cells wv3,17,0.10852,0.17895,0.606,4,8
+Cmpd 3,EC90,NoBckg95,objchan,Cells wv2,9,0.09521,0.09474,1.005,5,3
+Cmpd 3,EC90,NoBckg95,objchan,Organelles wv4,11,0.08384,0.11579,0.724,6,6
+Cmpd 3,EC90,NoBckg95,objchan,Nuclei wv3,8,0.05639,0.08421,0.67,7,7
+Cmpd 3,EC90,NoBckg95,objchan,Nuclei wv5,6,0.0562,0.06316,0.89,8,4
+Cmpd 3,EC90,NoBckg95,objchan,Cells wv5,5,0.02056,0.05263,0.391,9,9
+Cmpd 3,EC90,NoBckg95,family,texture,45,0.51372,0.47368,1.085,1,2
+Cmpd 3,EC90,NoBckg95,family,intensity,25,0.42642,0.26316,1.62,2,1
+Cmpd 3,EC90,NoBckg95,family,size/shape,18,0.04867,0.18947,0.257,3,4
+Cmpd 3,EC90,NoBckg95,family,count,1,0.00845,0.01053,0.803,4,3
+Cmpd 3,EC90,NoBckg95,family,position/technical,6,0.00273,0.06316,0.043,5,5
+Cmpd 3,EC90,NoBckg_NoCount94,object,Cells,41,0.52091,0.43617,1.194,1,1
+Cmpd 3,EC90,NoBckg_NoCount94,object,Nuclei,42,0.39454,0.44681,0.883,2,2
+Cmpd 3,EC90,NoBckg_NoCount94,object,Organelles,11,0.08455,0.11702,0.723,3,3
+Cmpd 3,EC90,NoBckg_NoCount94,channel,wv4,21,0.37926,0.2234,1.698,1,1
+Cmpd 3,EC90,NoBckg_NoCount94,channel,wv2,18,0.22932,0.19149,1.198,2,2
+Cmpd 3,EC90,NoBckg_NoCount94,channel,wv3,25,0.16631,0.26596,0.625,3,5
+Cmpd 3,EC90,NoBckg_NoCount94,channel,wv1,19,0.1477,0.20213,0.731,4,3
+Cmpd 3,EC90,NoBckg_NoCount94,channel,wv5,11,0.07742,0.11702,0.662,5,4
+Cmpd 3,EC90,NoBckg_NoCount94,objchan,Cells wv4,10,0.2947,0.10638,2.77,1,1
+Cmpd 3,EC90,NoBckg_NoCount94,objchan,Nuclei wv1,19,0.1477,0.20213,0.731,2,5
+Cmpd 3,EC90,NoBckg_NoCount94,objchan,Nuclei wv2,9,0.1333,0.09574,1.392,3,2
+Cmpd 3,EC90,NoBckg_NoCount94,objchan,Cells wv3,17,0.10945,0.18085,0.605,4,8
+Cmpd 3,EC90,NoBckg_NoCount94,objchan,Cells wv2,9,0.09602,0.09574,1.003,5,3
+Cmpd 3,EC90,NoBckg_NoCount94,objchan,Organelles wv4,11,0.08455,0.11702,0.723,6,6
+Cmpd 3,EC90,NoBckg_NoCount94,objchan,Nuclei wv3,8,0.05687,0.08511,0.668,7,7
+Cmpd 3,EC90,NoBckg_NoCount94,objchan,Nuclei wv5,6,0.05668,0.06383,0.888,8,4
+Cmpd 3,EC90,NoBckg_NoCount94,objchan,Cells wv5,5,0.02074,0.05319,0.39,9,9
+Cmpd 3,EC90,NoBckg_NoCount94,family,texture,45,0.5181,0.47872,1.082,1,2
+Cmpd 3,EC90,NoBckg_NoCount94,family,intensity,25,0.43005,0.26596,1.617,2,1
+Cmpd 3,EC90,NoBckg_NoCount94,family,size/shape,18,0.04909,0.19149,0.256,3,3
+Cmpd 3,EC90,NoBckg_NoCount94,family,position/technical,6,0.00276,0.06383,0.043,4,4

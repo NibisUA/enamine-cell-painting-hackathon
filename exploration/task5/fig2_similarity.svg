@@ -1,0 +1,527 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, 'Segoe UI', Helvetica, sans-serif">
+<rect x="0" y="0" width="1920" height="1080" fill="#FFFFFF"/>
+<text x="36.00" y="44.00" font-size="31" fill="#111" text-anchor="start" font-weight="bold" dominant-baseline="auto">Наскільки схожі профілі умов за напрямком (косинусна схожість)</text>
+<text x="36.00" y="76.00" font-size="19" fill="#444" text-anchor="start" font-weight="normal" dominant-baseline="auto">Косинус між медіанними профілями z (108 ознак): 1 — однаковий напрям, 0 — ортогональні. Величину ефекту він ігнорує.</text>
+<text x="36.00" y="100.00" font-size="19" fill="#444" text-anchor="start" font-weight="normal" dominant-baseline="auto">Умови з нестабільним профілем між лунками (праворуч, медіана cos між повторами &lt; 0.8) показано блідо: їхні косинуси ненадійні.</text>
+<rect x="250.00" y="250.00" width="56.50" height="56.50" fill="#08306B" opacity="0.38" />
+<text x="279.00" y="284.00" font-size="16" fill="#222" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="308.00" y="250.00" width="56.50" height="56.50" fill="#ACD1E4" opacity="0.38" />
+<text x="337.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.42</text>
+<rect x="366.00" y="250.00" width="56.50" height="56.50" fill="#C6DEEB" opacity="0.38" />
+<text x="395.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.28</text>
+<rect x="424.00" y="250.00" width="56.50" height="56.50" fill="#CEE2ED" opacity="0.38" />
+<text x="453.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.23</text>
+<rect x="482.00" y="250.00" width="56.50" height="56.50" fill="#B9D7E8" opacity="0.38" />
+<text x="511.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.35</text>
+<rect x="540.00" y="250.00" width="56.50" height="56.50" fill="#B7D6E7" opacity="0.38" />
+<text x="569.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.36</text>
+<rect x="598.00" y="250.00" width="56.50" height="56.50" fill="#DCE9F0" opacity="0.38" />
+<text x="627.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.15</text>
+<rect x="656.00" y="250.00" width="56.50" height="56.50" fill="#A5CEE3" opacity="0.38" />
+<text x="685.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.46</text>
+<rect x="714.00" y="250.00" width="56.50" height="56.50" fill="#F0F3F5" opacity="0.38" />
+<text x="743.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.04</text>
+<rect x="772.00" y="250.00" width="56.50" height="56.50" fill="#91C1DD" opacity="0.38" />
+<text x="801.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.54</text>
+<rect x="830.00" y="250.00" width="56.50" height="56.50" fill="#E6EEF3" opacity="0.38" />
+<text x="859.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.10</text>
+<rect x="888.00" y="250.00" width="56.50" height="56.50" fill="#F7F7F7" opacity="0.38" />
+<text x="917.00" y="284.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">−0.08</text>
+<rect x="250.00" y="308.00" width="56.50" height="56.50" fill="#ACD1E4" opacity="0.38" />
+<text x="279.00" y="342.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.42</text>
+<rect x="308.00" y="308.00" width="56.50" height="56.50" fill="#08306B" opacity="1" />
+<text x="337.00" y="342.00" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="366.00" y="308.00" width="56.50" height="56.50" fill="#174E89" opacity="1" />
+<text x="395.00" y="342.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.93</text>
+<rect x="424.00" y="308.00" width="56.50" height="56.50" fill="#C1DCEA" opacity="0.38" />
+<text x="453.00" y="342.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.30</text>
+<rect x="482.00" y="308.00" width="56.50" height="56.50" fill="#144984" opacity="1" />
+<text x="511.00" y="342.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.94</text>
+<rect x="540.00" y="308.00" width="56.50" height="56.50" fill="#1F5E99" opacity="1" />
+<text x="569.00" y="342.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.89</text>
+<rect x="598.00" y="308.00" width="56.50" height="56.50" fill="#1A538E" opacity="0.38" />
+<text x="627.00" y="342.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.91</text>
+<rect x="656.00" y="308.00" width="56.50" height="56.50" fill="#2F7DB8" opacity="1" />
+<text x="685.00" y="342.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.81</text>
+<rect x="714.00" y="308.00" width="56.50" height="56.50" fill="#3182BD" opacity="1" />
+<text x="743.00" y="342.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.80</text>
+<rect x="772.00" y="308.00" width="56.50" height="56.50" fill="#22649F" opacity="0.38" />
+<text x="801.00" y="342.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.87</text>
+<rect x="830.00" y="308.00" width="56.50" height="56.50" fill="#1B5590" opacity="1" />
+<text x="859.00" y="342.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.91</text>
+<rect x="888.00" y="308.00" width="56.50" height="56.50" fill="#559AC9" opacity="1" />
+<text x="917.00" y="342.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.70</text>
+<rect x="250.00" y="366.00" width="56.50" height="56.50" fill="#C6DEEB" opacity="0.38" />
+<text x="279.00" y="400.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.28</text>
+<rect x="308.00" y="366.00" width="56.50" height="56.50" fill="#174E89" opacity="1" />
+<text x="337.00" y="400.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.93</text>
+<rect x="366.00" y="366.00" width="56.50" height="56.50" fill="#08306B" opacity="1" />
+<text x="395.00" y="400.00" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="424.00" y="366.00" width="56.50" height="56.50" fill="#CAE0EC" opacity="0.38" />
+<text x="453.00" y="400.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.25</text>
+<rect x="482.00" y="366.00" width="56.50" height="56.50" fill="#1B5691" opacity="1" />
+<text x="511.00" y="400.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.91</text>
+<rect x="540.00" y="366.00" width="56.50" height="56.50" fill="#3484BE" opacity="1" />
+<text x="569.00" y="400.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.79</text>
+<rect x="598.00" y="366.00" width="56.50" height="56.50" fill="#1F5E99" opacity="0.38" />
+<text x="627.00" y="400.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.89</text>
+<rect x="656.00" y="366.00" width="56.50" height="56.50" fill="#5B9DCB" opacity="1" />
+<text x="685.00" y="400.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.69</text>
+<rect x="714.00" y="366.00" width="56.50" height="56.50" fill="#3987BF" opacity="1" />
+<text x="743.00" y="400.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.78</text>
+<rect x="772.00" y="366.00" width="56.50" height="56.50" fill="#3F8BC2" opacity="0.38" />
+<text x="801.00" y="400.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.76</text>
+<rect x="830.00" y="366.00" width="56.50" height="56.50" fill="#1D5B96" opacity="1" />
+<text x="859.00" y="400.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.90</text>
+<rect x="888.00" y="366.00" width="56.50" height="56.50" fill="#3887BF" opacity="1" />
+<text x="917.00" y="400.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.78</text>
+<rect x="250.00" y="424.00" width="56.50" height="56.50" fill="#CEE2ED" opacity="0.38" />
+<text x="279.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.23</text>
+<rect x="308.00" y="424.00" width="56.50" height="56.50" fill="#C1DCEA" opacity="0.38" />
+<text x="337.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.30</text>
+<rect x="366.00" y="424.00" width="56.50" height="56.50" fill="#CAE0EC" opacity="0.38" />
+<text x="395.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.25</text>
+<rect x="424.00" y="424.00" width="56.50" height="56.50" fill="#08306B" opacity="0.38" />
+<text x="453.00" y="458.00" font-size="16" fill="#222" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="482.00" y="424.00" width="56.50" height="56.50" fill="#BAD8E8" opacity="0.38" />
+<text x="511.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.34</text>
+<rect x="540.00" y="424.00" width="56.50" height="56.50" fill="#D5E6EF" opacity="0.38" />
+<text x="569.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.19</text>
+<rect x="598.00" y="424.00" width="56.50" height="56.50" fill="#A2CCE2" opacity="0.38" />
+<text x="627.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.48</text>
+<rect x="656.00" y="424.00" width="56.50" height="56.50" fill="#CEE2ED" opacity="0.38" />
+<text x="685.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.23</text>
+<rect x="714.00" y="424.00" width="56.50" height="56.50" fill="#E3EDF2" opacity="0.38" />
+<text x="743.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.11</text>
+<rect x="772.00" y="424.00" width="56.50" height="56.50" fill="#97C5DF" opacity="0.38" />
+<text x="801.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.52</text>
+<rect x="830.00" y="424.00" width="56.50" height="56.50" fill="#BBD8E8" opacity="0.38" />
+<text x="859.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.34</text>
+<rect x="888.00" y="424.00" width="56.50" height="56.50" fill="#A4CDE3" opacity="0.38" />
+<text x="917.00" y="458.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.47</text>
+<rect x="250.00" y="482.00" width="56.50" height="56.50" fill="#B9D7E8" opacity="0.38" />
+<text x="279.00" y="516.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.35</text>
+<rect x="308.00" y="482.00" width="56.50" height="56.50" fill="#144984" opacity="1" />
+<text x="337.00" y="516.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.94</text>
+<rect x="366.00" y="482.00" width="56.50" height="56.50" fill="#1B5691" opacity="1" />
+<text x="395.00" y="516.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.91</text>
+<rect x="424.00" y="482.00" width="56.50" height="56.50" fill="#BAD8E8" opacity="0.38" />
+<text x="453.00" y="516.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.34</text>
+<rect x="482.00" y="482.00" width="56.50" height="56.50" fill="#08306B" opacity="1" />
+<text x="511.00" y="516.00" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="540.00" y="482.00" width="56.50" height="56.50" fill="#2E7BB6" opacity="1" />
+<text x="569.00" y="516.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.82</text>
+<rect x="598.00" y="482.00" width="56.50" height="56.50" fill="#1F5F9A" opacity="0.38" />
+<text x="627.00" y="516.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.89</text>
+<rect x="656.00" y="482.00" width="56.50" height="56.50" fill="#448FC3" opacity="1" />
+<text x="685.00" y="516.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.75</text>
+<rect x="714.00" y="482.00" width="56.50" height="56.50" fill="#5097C7" opacity="1" />
+<text x="743.00" y="516.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.71</text>
+<rect x="772.00" y="482.00" width="56.50" height="56.50" fill="#2871AC" opacity="0.38" />
+<text x="801.00" y="516.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.84</text>
+<rect x="830.00" y="482.00" width="56.50" height="56.50" fill="#276EA9" opacity="1" />
+<text x="859.00" y="516.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.85</text>
+<rect x="888.00" y="482.00" width="56.50" height="56.50" fill="#599DCA" opacity="1" />
+<text x="917.00" y="516.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.69</text>
+<rect x="250.00" y="540.00" width="56.50" height="56.50" fill="#B7D6E7" opacity="0.38" />
+<text x="279.00" y="574.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.36</text>
+<rect x="308.00" y="540.00" width="56.50" height="56.50" fill="#1F5E99" opacity="1" />
+<text x="337.00" y="574.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.89</text>
+<rect x="366.00" y="540.00" width="56.50" height="56.50" fill="#3484BE" opacity="1" />
+<text x="395.00" y="574.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.79</text>
+<rect x="424.00" y="540.00" width="56.50" height="56.50" fill="#D5E6EF" opacity="0.38" />
+<text x="453.00" y="574.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.19</text>
+<rect x="482.00" y="540.00" width="56.50" height="56.50" fill="#2E7BB6" opacity="1" />
+<text x="511.00" y="574.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.82</text>
+<rect x="540.00" y="540.00" width="56.50" height="56.50" fill="#08306B" opacity="1" />
+<text x="569.00" y="574.00" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="598.00" y="540.00" width="56.50" height="56.50" fill="#3081BC" opacity="0.38" />
+<text x="627.00" y="574.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.80</text>
+<rect x="656.00" y="540.00" width="56.50" height="56.50" fill="#0F3E79" opacity="1" />
+<text x="685.00" y="574.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.97</text>
+<rect x="714.00" y="540.00" width="56.50" height="56.50" fill="#276EA9" opacity="1" />
+<text x="743.00" y="574.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.85</text>
+<rect x="772.00" y="540.00" width="56.50" height="56.50" fill="#3A88C0" opacity="0.38" />
+<text x="801.00" y="574.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.77</text>
+<rect x="830.00" y="540.00" width="56.50" height="56.50" fill="#2E7DB8" opacity="1" />
+<text x="859.00" y="574.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.81</text>
+<rect x="888.00" y="540.00" width="56.50" height="56.50" fill="#6EAAD1" opacity="1" />
+<text x="917.00" y="574.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.63</text>
+<rect x="250.00" y="598.00" width="56.50" height="56.50" fill="#DCE9F0" opacity="0.38" />
+<text x="279.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.15</text>
+<rect x="308.00" y="598.00" width="56.50" height="56.50" fill="#1A538E" opacity="0.38" />
+<text x="337.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.91</text>
+<rect x="366.00" y="598.00" width="56.50" height="56.50" fill="#1F5E99" opacity="0.38" />
+<text x="395.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.89</text>
+<rect x="424.00" y="598.00" width="56.50" height="56.50" fill="#A2CCE2" opacity="0.38" />
+<text x="453.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.48</text>
+<rect x="482.00" y="598.00" width="56.50" height="56.50" fill="#1F5F9A" opacity="0.38" />
+<text x="511.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.89</text>
+<rect x="540.00" y="598.00" width="56.50" height="56.50" fill="#3081BC" opacity="0.38" />
+<text x="569.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.80</text>
+<rect x="598.00" y="598.00" width="56.50" height="56.50" fill="#08306B" opacity="0.38" />
+<text x="627.00" y="632.00" font-size="16" fill="#222" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="656.00" y="598.00" width="56.50" height="56.50" fill="#5197C8" opacity="0.38" />
+<text x="685.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.71</text>
+<rect x="714.00" y="598.00" width="56.50" height="56.50" fill="#2E7BB6" opacity="0.38" />
+<text x="743.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.82</text>
+<rect x="772.00" y="598.00" width="56.50" height="56.50" fill="#2A75B0" opacity="0.38" />
+<text x="801.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.83</text>
+<rect x="830.00" y="598.00" width="56.50" height="56.50" fill="#0F3E79" opacity="0.38" />
+<text x="859.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.97</text>
+<rect x="888.00" y="598.00" width="56.50" height="56.50" fill="#2367A2" opacity="0.38" />
+<text x="917.00" y="632.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.87</text>
+<rect x="250.00" y="656.00" width="56.50" height="56.50" fill="#A5CEE3" opacity="0.38" />
+<text x="279.00" y="690.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.46</text>
+<rect x="308.00" y="656.00" width="56.50" height="56.50" fill="#2F7DB8" opacity="1" />
+<text x="337.00" y="690.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.81</text>
+<rect x="366.00" y="656.00" width="56.50" height="56.50" fill="#5B9DCB" opacity="1" />
+<text x="395.00" y="690.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.69</text>
+<rect x="424.00" y="656.00" width="56.50" height="56.50" fill="#CEE2ED" opacity="0.38" />
+<text x="453.00" y="690.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.23</text>
+<rect x="482.00" y="656.00" width="56.50" height="56.50" fill="#448FC3" opacity="1" />
+<text x="511.00" y="690.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.75</text>
+<rect x="540.00" y="656.00" width="56.50" height="56.50" fill="#0F3E79" opacity="1" />
+<text x="569.00" y="690.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.97</text>
+<rect x="598.00" y="656.00" width="56.50" height="56.50" fill="#5197C8" opacity="0.38" />
+<text x="627.00" y="690.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.71</text>
+<rect x="656.00" y="656.00" width="56.50" height="56.50" fill="#08306B" opacity="1" />
+<text x="685.00" y="690.00" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="714.00" y="656.00" width="56.50" height="56.50" fill="#4790C4" opacity="1" />
+<text x="743.00" y="690.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.74</text>
+<rect x="772.00" y="656.00" width="56.50" height="56.50" fill="#3E8BC1" opacity="0.38" />
+<text x="801.00" y="690.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.76</text>
+<rect x="830.00" y="656.00" width="56.50" height="56.50" fill="#5399C8" opacity="1" />
+<text x="859.00" y="690.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.71</text>
+<rect x="888.00" y="656.00" width="56.50" height="56.50" fill="#91C1DD" opacity="1" />
+<text x="917.00" y="690.00" font-size="15" fill="#222" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.54</text>
+<rect x="250.00" y="714.00" width="56.50" height="56.50" fill="#F0F3F5" opacity="0.38" />
+<text x="279.00" y="748.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.04</text>
+<rect x="308.00" y="714.00" width="56.50" height="56.50" fill="#3182BD" opacity="1" />
+<text x="337.00" y="748.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.80</text>
+<rect x="366.00" y="714.00" width="56.50" height="56.50" fill="#3987BF" opacity="1" />
+<text x="395.00" y="748.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.78</text>
+<rect x="424.00" y="714.00" width="56.50" height="56.50" fill="#E3EDF2" opacity="0.38" />
+<text x="453.00" y="748.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.11</text>
+<rect x="482.00" y="714.00" width="56.50" height="56.50" fill="#5097C7" opacity="1" />
+<text x="511.00" y="748.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.71</text>
+<rect x="540.00" y="714.00" width="56.50" height="56.50" fill="#276EA9" opacity="1" />
+<text x="569.00" y="748.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.85</text>
+<rect x="598.00" y="714.00" width="56.50" height="56.50" fill="#2E7BB6" opacity="0.38" />
+<text x="627.00" y="748.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.82</text>
+<rect x="656.00" y="714.00" width="56.50" height="56.50" fill="#4790C4" opacity="1" />
+<text x="685.00" y="748.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.74</text>
+<rect x="714.00" y="714.00" width="56.50" height="56.50" fill="#08306B" opacity="1" />
+<text x="743.00" y="748.00" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="772.00" y="714.00" width="56.50" height="56.50" fill="#75AFD3" opacity="0.38" />
+<text x="801.00" y="748.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.61</text>
+<rect x="830.00" y="714.00" width="56.50" height="56.50" fill="#20619C" opacity="1" />
+<text x="859.00" y="748.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.88</text>
+<rect x="888.00" y="714.00" width="56.50" height="56.50" fill="#418CC2" opacity="1" />
+<text x="917.00" y="748.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.76</text>
+<rect x="250.00" y="772.00" width="56.50" height="56.50" fill="#91C1DD" opacity="0.38" />
+<text x="279.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.54</text>
+<rect x="308.00" y="772.00" width="56.50" height="56.50" fill="#22649F" opacity="0.38" />
+<text x="337.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.87</text>
+<rect x="366.00" y="772.00" width="56.50" height="56.50" fill="#3F8BC2" opacity="0.38" />
+<text x="395.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.76</text>
+<rect x="424.00" y="772.00" width="56.50" height="56.50" fill="#97C5DF" opacity="0.38" />
+<text x="453.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.52</text>
+<rect x="482.00" y="772.00" width="56.50" height="56.50" fill="#2871AC" opacity="0.38" />
+<text x="511.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.84</text>
+<rect x="540.00" y="772.00" width="56.50" height="56.50" fill="#3A88C0" opacity="0.38" />
+<text x="569.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.77</text>
+<rect x="598.00" y="772.00" width="56.50" height="56.50" fill="#2A75B0" opacity="0.38" />
+<text x="627.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.83</text>
+<rect x="656.00" y="772.00" width="56.50" height="56.50" fill="#3E8BC1" opacity="0.38" />
+<text x="685.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.76</text>
+<rect x="714.00" y="772.00" width="56.50" height="56.50" fill="#75AFD3" opacity="0.38" />
+<text x="743.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.61</text>
+<rect x="772.00" y="772.00" width="56.50" height="56.50" fill="#08306B" opacity="0.38" />
+<text x="801.00" y="806.00" font-size="16" fill="#222" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="830.00" y="772.00" width="56.50" height="56.50" fill="#3A88C0" opacity="0.38" />
+<text x="859.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.77</text>
+<rect x="888.00" y="772.00" width="56.50" height="56.50" fill="#80B6D7" opacity="0.38" />
+<text x="917.00" y="806.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.58</text>
+<rect x="250.00" y="830.00" width="56.50" height="56.50" fill="#E6EEF3" opacity="0.38" />
+<text x="279.00" y="864.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.10</text>
+<rect x="308.00" y="830.00" width="56.50" height="56.50" fill="#1B5590" opacity="1" />
+<text x="337.00" y="864.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.91</text>
+<rect x="366.00" y="830.00" width="56.50" height="56.50" fill="#1D5B96" opacity="1" />
+<text x="395.00" y="864.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.90</text>
+<rect x="424.00" y="830.00" width="56.50" height="56.50" fill="#BBD8E8" opacity="0.38" />
+<text x="453.00" y="864.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.34</text>
+<rect x="482.00" y="830.00" width="56.50" height="56.50" fill="#276EA9" opacity="1" />
+<text x="511.00" y="864.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.85</text>
+<rect x="540.00" y="830.00" width="56.50" height="56.50" fill="#2E7DB8" opacity="1" />
+<text x="569.00" y="864.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.81</text>
+<rect x="598.00" y="830.00" width="56.50" height="56.50" fill="#0F3E79" opacity="0.38" />
+<text x="627.00" y="864.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.97</text>
+<rect x="656.00" y="830.00" width="56.50" height="56.50" fill="#5399C8" opacity="1" />
+<text x="685.00" y="864.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.71</text>
+<rect x="714.00" y="830.00" width="56.50" height="56.50" fill="#20619C" opacity="1" />
+<text x="743.00" y="864.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.88</text>
+<rect x="772.00" y="830.00" width="56.50" height="56.50" fill="#3A88C0" opacity="0.38" />
+<text x="801.00" y="864.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.77</text>
+<rect x="830.00" y="830.00" width="56.50" height="56.50" fill="#08306B" opacity="1" />
+<text x="859.00" y="864.00" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<rect x="888.00" y="830.00" width="56.50" height="56.50" fill="#266CA7" opacity="1" />
+<text x="917.00" y="864.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.85</text>
+<rect x="250.00" y="888.00" width="56.50" height="56.50" fill="#F7F7F7" opacity="0.38" />
+<text x="279.00" y="922.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">−0.08</text>
+<rect x="308.00" y="888.00" width="56.50" height="56.50" fill="#559AC9" opacity="1" />
+<text x="337.00" y="922.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.70</text>
+<rect x="366.00" y="888.00" width="56.50" height="56.50" fill="#3887BF" opacity="1" />
+<text x="395.00" y="922.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.78</text>
+<rect x="424.00" y="888.00" width="56.50" height="56.50" fill="#A4CDE3" opacity="0.38" />
+<text x="453.00" y="922.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.47</text>
+<rect x="482.00" y="888.00" width="56.50" height="56.50" fill="#599DCA" opacity="1" />
+<text x="511.00" y="922.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.69</text>
+<rect x="540.00" y="888.00" width="56.50" height="56.50" fill="#6EAAD1" opacity="1" />
+<text x="569.00" y="922.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.63</text>
+<rect x="598.00" y="888.00" width="56.50" height="56.50" fill="#2367A2" opacity="0.38" />
+<text x="627.00" y="922.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.87</text>
+<rect x="656.00" y="888.00" width="56.50" height="56.50" fill="#91C1DD" opacity="1" />
+<text x="685.00" y="922.00" font-size="15" fill="#222" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.54</text>
+<rect x="714.00" y="888.00" width="56.50" height="56.50" fill="#418CC2" opacity="1" />
+<text x="743.00" y="922.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.76</text>
+<rect x="772.00" y="888.00" width="56.50" height="56.50" fill="#80B6D7" opacity="0.38" />
+<text x="801.00" y="922.00" font-size="15" fill="#777" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.58</text>
+<rect x="830.00" y="888.00" width="56.50" height="56.50" fill="#266CA7" opacity="1" />
+<text x="859.00" y="922.00" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.85</text>
+<rect x="888.00" y="888.00" width="56.50" height="56.50" fill="#08306B" opacity="1" />
+<text x="917.00" y="922.00" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold" dominant-baseline="auto">1</text>
+<line x1="423.50" y1="246.00" x2="423.50" y2="946.00" stroke="#111" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="246.00" y1="423.50" x2="946.00" y2="423.50" stroke="#111" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="597.50" y1="246.00" x2="597.50" y2="946.00" stroke="#111" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="246.00" y1="597.50" x2="946.00" y2="597.50" stroke="#111" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="771.50" y1="246.00" x2="771.50" y2="946.00" stroke="#111" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="246.00" y1="771.50" x2="946.00" y2="771.50" stroke="#111" stroke-width="2.5" stroke-linecap="butt"/>
+<text x="238.00" y="285.00" font-size="17" fill="#888" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC20</text>
+<text x="279.00" y="238.00" font-size="17" fill="#888" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC20</text>
+<text x="238.00" y="343.00" font-size="17" fill="#222" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC50</text>
+<text x="337.00" y="238.00" font-size="17" fill="#222" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC50</text>
+<text x="238.00" y="401.00" font-size="17" fill="#222" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC90</text>
+<text x="395.00" y="238.00" font-size="17" fill="#222" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC90</text>
+<text x="238.00" y="459.00" font-size="17" fill="#888" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC20</text>
+<text x="453.00" y="238.00" font-size="17" fill="#888" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC20</text>
+<text x="238.00" y="517.00" font-size="17" fill="#222" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC50</text>
+<text x="511.00" y="238.00" font-size="17" fill="#222" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC50</text>
+<text x="238.00" y="575.00" font-size="17" fill="#222" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC90</text>
+<text x="569.00" y="238.00" font-size="17" fill="#222" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC90</text>
+<text x="238.00" y="633.00" font-size="17" fill="#888" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC20</text>
+<text x="627.00" y="238.00" font-size="17" fill="#888" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC20</text>
+<text x="238.00" y="691.00" font-size="17" fill="#222" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC50</text>
+<text x="685.00" y="238.00" font-size="17" fill="#222" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC50</text>
+<text x="238.00" y="749.00" font-size="17" fill="#222" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC90</text>
+<text x="743.00" y="238.00" font-size="17" fill="#222" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC90</text>
+<text x="238.00" y="807.00" font-size="17" fill="#888" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC20</text>
+<text x="801.00" y="238.00" font-size="17" fill="#888" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC20</text>
+<text x="238.00" y="865.00" font-size="17" fill="#222" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC50</text>
+<text x="859.00" y="238.00" font-size="17" fill="#222" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC50</text>
+<text x="238.00" y="923.00" font-size="17" fill="#222" text-anchor="end" font-weight="normal" dominant-baseline="auto">EC90</text>
+<text x="917.00" y="238.00" font-size="17" fill="#222" text-anchor="middle" font-weight="normal" dominant-baseline="auto">EC90</text>
+<rect x="36.00" y="250.00" width="6.00" height="172.00" fill="#009E73" />
+<text x="54.00" y="344.00" font-size="21" fill="#222" text-anchor="start" font-weight="bold" dominant-baseline="auto">Piperine</text>
+<rect x="250.00" y="184.00" width="172.00" height="6.00" fill="#009E73" />
+<text x="337.00" y="174.00" font-size="21" fill="#222" text-anchor="middle" font-weight="bold" dominant-baseline="auto">Piperine</text>
+<rect x="36.00" y="424.00" width="6.00" height="172.00" fill="#0072B2" />
+<text x="54.00" y="518.00" font-size="21" fill="#222" text-anchor="start" font-weight="bold" dominant-baseline="auto">Cmpd 1</text>
+<rect x="424.00" y="184.00" width="172.00" height="6.00" fill="#0072B2" />
+<text x="511.00" y="174.00" font-size="21" fill="#222" text-anchor="middle" font-weight="bold" dominant-baseline="auto">Cmpd 1</text>
+<rect x="36.00" y="598.00" width="6.00" height="172.00" fill="#E69F00" />
+<text x="54.00" y="692.00" font-size="21" fill="#222" text-anchor="start" font-weight="bold" dominant-baseline="auto">Cmpd 2</text>
+<rect x="598.00" y="184.00" width="172.00" height="6.00" fill="#E69F00" />
+<text x="685.00" y="174.00" font-size="21" fill="#222" text-anchor="middle" font-weight="bold" dominant-baseline="auto">Cmpd 2</text>
+<rect x="36.00" y="772.00" width="6.00" height="172.00" fill="#CC79A7" />
+<text x="54.00" y="866.00" font-size="21" fill="#222" text-anchor="start" font-weight="bold" dominant-baseline="auto">Cmpd 3</text>
+<rect x="772.00" y="184.00" width="172.00" height="6.00" fill="#CC79A7" />
+<text x="859.00" y="174.00" font-size="21" fill="#222" text-anchor="middle" font-weight="bold" dominant-baseline="auto">Cmpd 3</text>
+<text x="996.00" y="174.00" font-size="20" fill="#111" text-anchor="start" font-weight="bold" dominant-baseline="auto">Збіг між 4 лунками</text>
+<text x="996.00" y="196.00" font-size="15" fill="#444" text-anchor="start" font-weight="normal" dominant-baseline="auto">медіана cos між лунками однієї умови</text>
+<rect x="996.00" y="270.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="270.00" width="167.06" height="18.00" fill="#009E73" opacity="0.45" />
+<text x="1266.00" y="285.00" font-size="15" fill="#888" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.64</text>
+<rect x="996.00" y="328.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="328.00" width="246.49" height="18.00" fill="#009E73" opacity="1" />
+<text x="1266.00" y="343.00" font-size="15" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.95</text>
+<rect x="996.00" y="386.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="386.00" width="248.59" height="18.00" fill="#009E73" opacity="1" />
+<text x="1266.00" y="401.00" font-size="15" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.96</text>
+<rect x="996.00" y="444.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="444.00" width="25.14" height="18.00" fill="#0072B2" opacity="0.45" />
+<text x="1266.00" y="459.00" font-size="15" fill="#888" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.10</text>
+<rect x="996.00" y="502.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="502.00" width="230.78" height="18.00" fill="#0072B2" opacity="1" />
+<text x="1266.00" y="517.00" font-size="15" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.89</text>
+<rect x="996.00" y="560.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="560.00" width="255.35" height="18.00" fill="#0072B2" opacity="1" />
+<text x="1266.00" y="575.00" font-size="15" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.98</text>
+<rect x="996.00" y="618.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="618.00" width="166.13" height="18.00" fill="#E69F00" opacity="0.45" />
+<text x="1266.00" y="633.00" font-size="15" fill="#888" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.64</text>
+<rect x="996.00" y="676.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="676.00" width="250.59" height="18.00" fill="#E69F00" opacity="1" />
+<text x="1266.00" y="691.00" font-size="15" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.96</text>
+<rect x="996.00" y="734.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="734.00" width="255.16" height="18.00" fill="#E69F00" opacity="1" />
+<text x="1266.00" y="749.00" font-size="15" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.98</text>
+<rect x="996.00" y="792.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="792.00" width="193.10" height="18.00" fill="#CC79A7" opacity="0.45" />
+<text x="1266.00" y="807.00" font-size="15" fill="#888" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.74</text>
+<rect x="996.00" y="850.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="850.00" width="216.89" height="18.00" fill="#CC79A7" opacity="1" />
+<text x="1266.00" y="865.00" font-size="15" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.83</text>
+<rect x="996.00" y="908.00" width="260.00" height="18.00" fill="#F0F0F0" />
+<rect x="996.00" y="908.00" width="244.58" height="18.00" fill="#CC79A7" opacity="1" />
+<text x="1266.00" y="923.00" font-size="15" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">0.94</text>
+<line x1="1204.00" y1="244.00" x2="1204.00" y2="946.00" stroke="#111" stroke-width="1.8" stroke-linecap="butt" stroke-dasharray="5 4"/>
+<text x="1204.00" y="968.00" font-size="15" fill="#111" text-anchor="middle" font-weight="normal" dominant-baseline="auto">поріг 0.8</text>
+<rect x="250.00" y="998.00" width="3.60" height="16.00" fill="#F7F7F7" />
+<rect x="253.30" y="998.00" width="3.60" height="16.00" fill="#F6F6F7" />
+<rect x="256.60" y="998.00" width="3.60" height="16.00" fill="#F4F5F6" />
+<rect x="259.90" y="998.00" width="3.60" height="16.00" fill="#F3F5F6" />
+<rect x="263.20" y="998.00" width="3.60" height="16.00" fill="#F1F4F6" />
+<rect x="266.50" y="998.00" width="3.60" height="16.00" fill="#F0F3F5" />
+<rect x="269.80" y="998.00" width="3.60" height="16.00" fill="#EEF2F5" />
+<rect x="273.10" y="998.00" width="3.60" height="16.00" fill="#EDF2F4" />
+<rect x="276.40" y="998.00" width="3.60" height="16.00" fill="#EBF1F4" />
+<rect x="279.70" y="998.00" width="3.60" height="16.00" fill="#EAF0F4" />
+<rect x="283.00" y="998.00" width="3.60" height="16.00" fill="#E8EFF3" />
+<rect x="286.30" y="998.00" width="3.60" height="16.00" fill="#E7EFF3" />
+<rect x="289.60" y="998.00" width="3.60" height="16.00" fill="#E5EEF3" />
+<rect x="292.90" y="998.00" width="3.60" height="16.00" fill="#E4EDF2" />
+<rect x="296.20" y="998.00" width="3.60" height="16.00" fill="#E2ECF2" />
+<rect x="299.50" y="998.00" width="3.60" height="16.00" fill="#E1ECF1" />
+<rect x="302.80" y="998.00" width="3.60" height="16.00" fill="#DFEBF1" />
+<rect x="306.10" y="998.00" width="3.60" height="16.00" fill="#DEEAF1" />
+<rect x="309.40" y="998.00" width="3.60" height="16.00" fill="#DCE9F0" />
+<rect x="312.70" y="998.00" width="3.60" height="16.00" fill="#DBE9F0" />
+<rect x="316.00" y="998.00" width="3.60" height="16.00" fill="#D9E8F0" />
+<rect x="319.30" y="998.00" width="3.60" height="16.00" fill="#D8E7EF" />
+<rect x="322.60" y="998.00" width="3.60" height="16.00" fill="#D6E6EF" />
+<rect x="325.90" y="998.00" width="3.60" height="16.00" fill="#D5E6EE" />
+<rect x="329.20" y="998.00" width="3.60" height="16.00" fill="#D3E5EE" />
+<rect x="332.50" y="998.00" width="3.60" height="16.00" fill="#D2E4EE" />
+<rect x="335.80" y="998.00" width="3.60" height="16.00" fill="#D0E3ED" />
+<rect x="339.10" y="998.00" width="3.60" height="16.00" fill="#CFE3ED" />
+<rect x="342.40" y="998.00" width="3.60" height="16.00" fill="#CDE2ED" />
+<rect x="345.70" y="998.00" width="3.60" height="16.00" fill="#CCE1EC" />
+<rect x="349.00" y="998.00" width="3.60" height="16.00" fill="#CAE0EC" />
+<rect x="352.30" y="998.00" width="3.60" height="16.00" fill="#C9E0EC" />
+<rect x="355.60" y="998.00" width="3.60" height="16.00" fill="#C7DFEB" />
+<rect x="358.90" y="998.00" width="3.60" height="16.00" fill="#C6DEEB" />
+<rect x="362.20" y="998.00" width="3.60" height="16.00" fill="#C4DDEA" />
+<rect x="365.50" y="998.00" width="3.60" height="16.00" fill="#C3DDEA" />
+<rect x="368.80" y="998.00" width="3.60" height="16.00" fill="#C1DCEA" />
+<rect x="372.10" y="998.00" width="3.60" height="16.00" fill="#C0DBE9" />
+<rect x="375.40" y="998.00" width="3.60" height="16.00" fill="#BEDAE9" />
+<rect x="378.70" y="998.00" width="3.60" height="16.00" fill="#BDDAE9" />
+<rect x="382.00" y="998.00" width="3.60" height="16.00" fill="#BBD9E8" />
+<rect x="385.30" y="998.00" width="3.60" height="16.00" fill="#BAD8E8" />
+<rect x="388.60" y="998.00" width="3.60" height="16.00" fill="#B8D7E7" />
+<rect x="391.90" y="998.00" width="3.60" height="16.00" fill="#B7D6E7" />
+<rect x="395.20" y="998.00" width="3.60" height="16.00" fill="#B5D6E7" />
+<rect x="398.50" y="998.00" width="3.60" height="16.00" fill="#B4D5E6" />
+<rect x="401.80" y="998.00" width="3.60" height="16.00" fill="#B2D4E6" />
+<rect x="405.10" y="998.00" width="3.60" height="16.00" fill="#B1D3E6" />
+<rect x="408.40" y="998.00" width="3.60" height="16.00" fill="#AFD3E5" />
+<rect x="411.70" y="998.00" width="3.60" height="16.00" fill="#AED2E5" />
+<rect x="415.00" y="998.00" width="3.60" height="16.00" fill="#ACD1E5" />
+<rect x="418.30" y="998.00" width="3.60" height="16.00" fill="#ABD0E4" />
+<rect x="421.60" y="998.00" width="3.60" height="16.00" fill="#A9D0E4" />
+<rect x="424.90" y="998.00" width="3.60" height="16.00" fill="#A8CFE3" />
+<rect x="428.20" y="998.00" width="3.60" height="16.00" fill="#A6CEE3" />
+<rect x="431.50" y="998.00" width="3.60" height="16.00" fill="#A5CDE3" />
+<rect x="434.80" y="998.00" width="3.60" height="16.00" fill="#A3CDE2" />
+<rect x="438.10" y="998.00" width="3.60" height="16.00" fill="#A2CCE2" />
+<rect x="441.40" y="998.00" width="3.60" height="16.00" fill="#A0CBE2" />
+<rect x="444.70" y="998.00" width="3.60" height="16.00" fill="#9FCAE1" />
+<rect x="448.00" y="998.00" width="3.60" height="16.00" fill="#9CC9E0" />
+<rect x="451.30" y="998.00" width="3.60" height="16.00" fill="#99C7DF" />
+<rect x="454.60" y="998.00" width="3.60" height="16.00" fill="#96C5DE" />
+<rect x="457.90" y="998.00" width="3.60" height="16.00" fill="#93C3DD" />
+<rect x="461.20" y="998.00" width="3.60" height="16.00" fill="#90C1DC" />
+<rect x="464.50" y="998.00" width="3.60" height="16.00" fill="#8DBFDB" />
+<rect x="467.80" y="998.00" width="3.60" height="16.00" fill="#8ABDDA" />
+<rect x="471.10" y="998.00" width="3.60" height="16.00" fill="#87BBD9" />
+<rect x="474.40" y="998.00" width="3.60" height="16.00" fill="#84B9D8" />
+<rect x="477.70" y="998.00" width="3.60" height="16.00" fill="#81B7D7" />
+<rect x="481.00" y="998.00" width="3.60" height="16.00" fill="#7EB5D6" />
+<rect x="484.30" y="998.00" width="3.60" height="16.00" fill="#7BB3D5" />
+<rect x="487.60" y="998.00" width="3.60" height="16.00" fill="#78B1D4" />
+<rect x="490.90" y="998.00" width="3.60" height="16.00" fill="#75AFD3" />
+<rect x="494.20" y="998.00" width="3.60" height="16.00" fill="#72ADD2" />
+<rect x="497.50" y="998.00" width="3.60" height="16.00" fill="#6FABD1" />
+<rect x="500.80" y="998.00" width="3.60" height="16.00" fill="#6CA9D0" />
+<rect x="504.10" y="998.00" width="3.60" height="16.00" fill="#69A7CF" />
+<rect x="507.40" y="998.00" width="3.60" height="16.00" fill="#66A5CE" />
+<rect x="510.70" y="998.00" width="3.60" height="16.00" fill="#62A3CD" />
+<rect x="514.00" y="998.00" width="3.60" height="16.00" fill="#5FA1CC" />
+<rect x="517.30" y="998.00" width="3.60" height="16.00" fill="#5C9FCB" />
+<rect x="520.60" y="998.00" width="3.60" height="16.00" fill="#599DCA" />
+<rect x="523.90" y="998.00" width="3.60" height="16.00" fill="#569BC9" />
+<rect x="527.20" y="998.00" width="3.60" height="16.00" fill="#5399C8" />
+<rect x="530.50" y="998.00" width="3.60" height="16.00" fill="#5097C7" />
+<rect x="533.80" y="998.00" width="3.60" height="16.00" fill="#4D95C6" />
+<rect x="537.10" y="998.00" width="3.60" height="16.00" fill="#4A93C5" />
+<rect x="540.40" y="998.00" width="3.60" height="16.00" fill="#4791C4" />
+<rect x="543.70" y="998.00" width="3.60" height="16.00" fill="#448FC3" />
+<rect x="547.00" y="998.00" width="3.60" height="16.00" fill="#418CC2" />
+<rect x="550.30" y="998.00" width="3.60" height="16.00" fill="#3E8AC1" />
+<rect x="553.60" y="998.00" width="3.60" height="16.00" fill="#3B88C0" />
+<rect x="556.90" y="998.00" width="3.60" height="16.00" fill="#3886BF" />
+<rect x="560.20" y="998.00" width="3.60" height="16.00" fill="#3584BE" />
+<rect x="563.50" y="998.00" width="3.60" height="16.00" fill="#3282BD" />
+<rect x="566.80" y="998.00" width="3.60" height="16.00" fill="#307FBA" />
+<rect x="570.10" y="998.00" width="3.60" height="16.00" fill="#2E7CB7" />
+<rect x="573.40" y="998.00" width="3.60" height="16.00" fill="#2C78B3" />
+<rect x="576.70" y="998.00" width="3.60" height="16.00" fill="#2A75B0" />
+<rect x="580.00" y="998.00" width="3.60" height="16.00" fill="#2971AC" />
+<rect x="583.30" y="998.00" width="3.60" height="16.00" fill="#276EA9" />
+<rect x="586.60" y="998.00" width="3.60" height="16.00" fill="#256BA6" />
+<rect x="589.90" y="998.00" width="3.60" height="16.00" fill="#2467A2" />
+<rect x="593.20" y="998.00" width="3.60" height="16.00" fill="#22649F" />
+<rect x="596.50" y="998.00" width="3.60" height="16.00" fill="#20609B" />
+<rect x="599.80" y="998.00" width="3.60" height="16.00" fill="#1E5D98" />
+<rect x="603.10" y="998.00" width="3.60" height="16.00" fill="#1D5994" />
+<rect x="606.40" y="998.00" width="3.60" height="16.00" fill="#1B5691" />
+<rect x="609.70" y="998.00" width="3.60" height="16.00" fill="#19528D" />
+<rect x="613.00" y="998.00" width="3.60" height="16.00" fill="#184F8A" />
+<rect x="616.30" y="998.00" width="3.60" height="16.00" fill="#164C87" />
+<rect x="619.60" y="998.00" width="3.60" height="16.00" fill="#144883" />
+<rect x="622.90" y="998.00" width="3.60" height="16.00" fill="#124580" />
+<rect x="626.20" y="998.00" width="3.60" height="16.00" fill="#11417C" />
+<rect x="629.50" y="998.00" width="3.60" height="16.00" fill="#0F3E79" />
+<rect x="632.80" y="998.00" width="3.60" height="16.00" fill="#0D3A75" />
+<rect x="636.10" y="998.00" width="3.60" height="16.00" fill="#0B3772" />
+<rect x="639.40" y="998.00" width="3.60" height="16.00" fill="#0A336E" />
+<rect x="642.70" y="998.00" width="3.60" height="16.00" fill="#08306B" />
+<line x1="250.00" y1="1014.00" x2="250.00" y2="1019.00" stroke="#333" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="250.00" y="1038.00" font-size="15" fill="#333" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0</text>
+<line x1="446.35" y1="1014.00" x2="446.35" y2="1019.00" stroke="#333" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="446.35" y="1038.00" font-size="15" fill="#333" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.5</text>
+<line x1="564.16" y1="1014.00" x2="564.16" y2="1019.00" stroke="#333" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="564.16" y="1038.00" font-size="15" fill="#333" text-anchor="middle" font-weight="normal" dominant-baseline="auto">0.8</text>
+<line x1="642.70" y1="1014.00" x2="642.70" y2="1019.00" stroke="#333" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="642.70" y="1038.00" font-size="15" fill="#333" text-anchor="middle" font-weight="normal" dominant-baseline="auto">1</text>
+<text x="242.00" y="1012.00" font-size="16" fill="#333" text-anchor="end" font-weight="bold" dominant-baseline="auto">cos:</text>
+<text x="662.70" y="1012.00" font-size="15" fill="#444" text-anchor="start" font-weight="normal" dominant-baseline="auto">від'ємні значення (мін. −0.08) показано як 0, число в комірці точне</text>
+<text x="1326.00" y="174.00" font-size="20" fill="#111" text-anchor="start" font-weight="bold" dominant-baseline="auto">Що з цього видно</text>
+<text x="1326.00" y="214.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">• Серед 8 стабільних умов (EC50/EC90) косинус між</text>
+<text x="1326.00" y="240.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">  сполуками 0.54–0.97 (медіана 0.80); для EC50 і EC90</text>
+<text x="1326.00" y="266.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">  однієї сполуки — 0.74–0.93. Тобто за напрямком сполуки</text>
+<text x="1326.00" y="292.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">  розрізняються приблизно так само, як дози однієї</text>
+<text x="1326.00" y="318.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">  сполуки: напрям слабо розділяє сполуки, головна</text>
+<text x="1326.00" y="344.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">  відмінність — у величині ефекту.</text>
+<text x="1326.00" y="370.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto"></text>
+<text x="1326.00" y="396.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">• EC20 за напрямком не інтерпретувати: профіль близький</text>
+<text x="1326.00" y="422.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">  до шуму (cos між лунками 0.10–0.74).</text>
+<text x="1326.00" y="448.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto"></text>
+<text x="1326.00" y="474.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">• Без 13 ознак Bckg косинус між стабільними умовами</text>
+<text x="1326.00" y="500.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">  зсувається до 0.20; тонкі відмінності чутливі до цього вибору.</text>
+<text x="1326.00" y="526.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto"></text>
+<text x="1326.00" y="552.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">• Спільний напрям — спостереження, а не пояснення: його</text>
+<text x="1326.00" y="578.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">  природу (загальна токсичність, щільність клітин) ці дані</text>
+<text x="1326.00" y="604.00" font-size="17" fill="#222" text-anchor="start" font-weight="normal" dominant-baseline="auto">  не розрізняють.</text>
+</svg>
