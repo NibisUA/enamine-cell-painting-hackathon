@@ -1,19 +1,65 @@
 """Small analytical fixtures; no fabricated measurements enter results/."""
 
 import itertools
+import contextlib
+import hashlib
+import io
 import math
+import shutil
 import statistics
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 import pandas as pd
 
-from analysis.warmup import COUNT, normalize, profile_statistics, read_measurements, select_features
+from analysis.warmup import COUNT, MAIN_CSV, MAIN_MAP, BONUS_CSV, BONUS_MAP, normalize, profile_statistics, read_measurements, run, select_features
 
 
 class WarmupTests(unittest.TestCase):
+    @unittest.skipUnless(all((Path(__file__).resolve().parents[1] / "data/raw" / name).is_file()
+                             for name in [MAIN_CSV, MAIN_MAP, BONUS_CSV, BONUS_MAP]),
+                         "Download the four provided inputs to check pipeline isolation")
+    def test_custom_output_preserves_inputs_and_groups_doses(self):
+        source = Path(__file__).resolve().parents[1]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in [f"data/raw/{name}" for name in [MAIN_CSV, MAIN_MAP, BONUS_CSV, BONUS_MAP]] + [
+                "data/metadata/plate_map.csv", "data/metadata/source_manifest.json",
+            ]:
+                target = root / name
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(source / name, target)
+            # Old --output behavior overwrote these existing files outside the output.
+            for name in ["main_plate_map_verified.csv", "bonus_plate_map_verified.csv"]:
+                (root / "data/metadata" / name).write_bytes(b"preserve existing metadata\n")
+            (root / "results").mkdir()
+            (root / "results/sentinel.txt").write_text("preserve existing results", encoding="utf-8")
+
+            def fingerprint():
+                return {p.relative_to(root).as_posix(): (hashlib.sha256(p.read_bytes()).hexdigest(), p.stat().st_mtime_ns)
+                        for folder in [root / "data", root / "results"] for p in folder.rglob("*") if p.is_file()}
+
+            before = fingerprint()
+            output = root / "review-output"
+            with patch("analysis.warmup.main_figures"), patch("analysis.warmup.bonus_outputs"), contextlib.redirect_stdout(io.StringIO()):
+                run(root, output)
+            self.assertEqual(before, fingerprint())
+            for name, count in [("main_plate_map_verified.csv", 52), ("bonus_plate_map_verified.csv", 85)]:
+                self.assertEqual(len(pd.read_csv(output / "metadata" / name)), count)
+            expected = ["DMSO | vehicle", "Piperine | EC20", "Piperine | EC50", "Piperine | EC90",
+                        "Cmpd 1 | EC20", "Cmpd 1 | EC50", "Cmpd 1 | EC90", "Cmpd 2 | EC20",
+                        "Cmpd 2 | EC50", "Cmpd 2 | EC90", "Cmpd 3 | EC20", "Cmpd 3 | EC50", "Cmpd 3 | EC90"]
+            summary = pd.read_csv(output / "warmup/summary.csv")
+            profiles = pd.read_csv(output / "warmup/profiles.csv")
+            pairs = pd.read_csv(output / "warmup/replicate_correlations.csv")
+            self.assertEqual(summary.condition.tolist(), expected)
+            self.assertEqual(profiles.condition.tolist(), expected)
+            self.assertEqual(pairs.condition.drop_duplicates().tolist(), expected)
+            self.assertEqual(len(pairs), 78)
+
     def test_filter_stages_and_negative_correlation(self):
         base = np.array([1, 2, 4, 8, 3, 5, 7, 9], dtype=float)
         values = pd.DataFrame({

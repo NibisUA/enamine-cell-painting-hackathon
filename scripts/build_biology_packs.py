@@ -16,11 +16,11 @@ def main():
     }
     main_map = {
         "maps/CP_4T1_main_task_plate_map.xlsx": ROOT / "data/raw/main-task/CP_4T1_main_task_plate_map.xlsx",
-        "maps/main_plate_map_verified.csv": ROOT / "data/metadata/main_plate_map_verified.csv",
+        "maps/main_plate_map_verified.csv": ROOT / "results/metadata/main_plate_map_verified.csv",
     }
     bonus_map = {
         "maps/CP-MDA-MB_231_plate_map.xlsx": ROOT / "data/raw/bonus-task/CP-MDA-MB_231_plate_map.xlsx",
-        "maps/bonus_plate_map_verified.csv": ROOT / "data/metadata/bonus_plate_map_verified.csv",
+        "maps/bonus_plate_map_verified.csv": ROOT / "results/metadata/bonus_plate_map_verified.csv",
     }
     packs = [
         (1, "features", {
@@ -30,6 +30,7 @@ def main():
         }),
         (2, "compounds", {
             **main_map,
+            "tables/feature_order_sensitivity.csv": ROOT / "results/validation/feature_order_sensitivity.csv",
             **{f"figures/{name}.png": ROOT / f"results/warmup/figures/{name}.png"
                for name in ["cell_counts", "effect_size", "reproducibility", "top_features_heatmap"]},
             **{f"tables/{name}.csv": ROOT / f"results/warmup/{name}.csv"

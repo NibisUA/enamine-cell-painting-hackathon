@@ -1,0 +1,53 @@
+﻿well,compound,dose,role,map_cell,legend_cell,source_label
+B2,DMSO,vehicle,control,C4,D21,vehicle control (DMSO 0.1%)
+B3,DMSO,vehicle,control,D4,D21,vehicle control (DMSO 0.1%)
+B4,DMSO,vehicle,control,E4,D21,vehicle control (DMSO 0.1%)
+B5,DMSO,vehicle,control,F4,D21,vehicle control (DMSO 0.1%)
+C2,Piperine,EC90,treatment,C5,D23,Piperine EC90
+C3,Piperine,EC90,treatment,D5,D23,Piperine EC90
+C4,Piperine,EC90,treatment,E5,D23,Piperine EC90
+C5,Piperine,EC90,treatment,F5,D23,Piperine EC90
+D2,Piperine,EC50,treatment,C6,D25,Piperine EC50
+D3,Piperine,EC50,treatment,D6,D25,Piperine EC50
+D4,Piperine,EC50,treatment,E6,D25,Piperine EC50
+D5,Piperine,EC50,treatment,F6,D25,Piperine EC50
+E2,Piperine,EC20,treatment,C7,D27,Piperine EC20
+E3,Piperine,EC20,treatment,D7,D27,Piperine EC20
+E4,Piperine,EC20,treatment,E7,D27,Piperine EC20
+E5,Piperine,EC20,treatment,F7,D27,Piperine EC20
+F2,Cmpd 1,EC90,treatment,C8,D29,Cmpd 1 EC90
+F3,Cmpd 1,EC90,treatment,D8,D29,Cmpd 1 EC90
+F4,Cmpd 1,EC90,treatment,E8,D29,Cmpd 1 EC90
+F5,Cmpd 1,EC90,treatment,F8,D29,Cmpd 1 EC90
+G2,Cmpd 1,EC50,treatment,C9,D31,Cmpd 1 EC50
+G3,Cmpd 1,EC50,treatment,D9,D31,Cmpd 1 EC50
+G4,Cmpd 1,EC50,treatment,E9,D31,Cmpd 1 EC50
+G5,Cmpd 1,EC50,treatment,F9,D31,Cmpd 1 EC50
+H2,Cmpd 1,EC20,treatment,C10,D33,Cmpd 1 EC20
+H3,Cmpd 1,EC20,treatment,D10,D33,Cmpd 1 EC20
+H4,Cmpd 1,EC20,treatment,E10,D33,Cmpd 1 EC20
+H5,Cmpd 1,EC20,treatment,F10,D33,Cmpd 1 EC20
+I2,Cmpd 2,EC90,treatment,C11,D35,Cmpd 2 EC90
+I3,Cmpd 2,EC90,treatment,D11,D35,Cmpd 2 EC90
+I4,Cmpd 2,EC90,treatment,E11,D35,Cmpd 2 EC90
+I5,Cmpd 2,EC90,treatment,F11,D35,Cmpd 2 EC90
+J2,Cmpd 2,EC50,treatment,C12,D37,Cmpd 2 EC50
+J3,Cmpd 2,EC50,treatment,D12,D37,Cmpd 2 EC50
+J4,Cmpd 2,EC50,treatment,E12,D37,Cmpd 2 EC50
+J5,Cmpd 2,EC50,treatment,F12,D37,Cmpd 2 EC50
+L2,Cmpd 3,EC90,treatment,C14,D41,Cmpd 3 EC90
+L3,Cmpd 3,EC90,treatment,D14,D41,Cmpd 3 EC90
+L4,Cmpd 3,EC90,treatment,E14,D41,Cmpd 3 EC90
+L5,Cmpd 3,EC90,treatment,F14,D41,Cmpd 3 EC90
+M2,Cmpd 3,EC50,treatment,C15,D43,Cmpd 3 EC50
+M3,Cmpd 3,EC50,treatment,D15,D43,Cmpd 3 EC50
+M4,Cmpd 3,EC50,treatment,E15,D43,Cmpd 3 EC50
+M5,Cmpd 3,EC50,treatment,F15,D43,Cmpd 3 EC50
+N2,Cmpd 3,EC20,treatment,C16,D45,Cmpd 3 EC20
+N3,Cmpd 3,EC20,treatment,D16,D45,Cmpd 3 EC20
+N4,Cmpd 3,EC20,treatment,E16,D45,Cmpd 3 EC20
+N5,Cmpd 3,EC20,treatment,F16,D45,Cmpd 3 EC20
+O2,Cmpd 2,EC20,treatment,C17,D39,Cmpd 2 EC20
+O3,Cmpd 2,EC20,treatment,D17,D39,Cmpd 2 EC20
+O4,Cmpd 2,EC20,treatment,E17,D39,Cmpd 2 EC20
+O5,Cmpd 2,EC20,treatment,F17,D39,Cmpd 2 EC20

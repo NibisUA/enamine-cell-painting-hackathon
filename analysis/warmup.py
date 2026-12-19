@@ -1,6 +1,6 @@
 """Audited Enamine warm-up and separate descriptive bonus profiles.
 
-Run from any directory: python -m analysis.warmup (from the repository root).
+Run from the repository root: python -m analysis.warmup.
 No source workbook or CSV is modified. SD uses ddof=1 throughout.
 """
 
@@ -28,6 +28,9 @@ SD_DDOF = 1
 CV_LIMIT = 0.001  # 0.1%, expressed as a fraction.
 CORRELATION_LIMIT = 0.95
 SIGNAL_LIMIT = 0.8
+MAIN_COMPOUNDS = ["Piperine", "Cmpd 1", "Cmpd 2", "Cmpd 3"]
+MAIN_DOSES = ["EC20", "EC50", "EC90"]
+MAIN_CONDITIONS = [("DMSO", "vehicle")] + [(compound, dose) for compound in MAIN_COMPOUNDS for dose in MAIN_DOSES]
 MAIN_CSV = "main-task/CP_4T1summary_by_well_raw_data_main_task.csv"
 MAIN_MAP = "main-task/CP_4T1_main_task_plate_map.xlsx"
 BONUS_CSV = "bonus-task/CP_MDA_MB_231_summary_by_well_bonus_task.csv"
@@ -170,7 +173,10 @@ def profile_statistics(vectors):
 def summarize_main(frame, metadata, z):
     control_count = frame.loc[metadata.role.eq("control"), COUNT].mean()
     summaries, profiles, pairs = [], [], []
-    for (compound, dose), group in metadata.groupby(["compound", "dose"], sort=False):
+    groups = metadata.groupby(["compound", "dose"], sort=False)
+    require(set(groups.groups) == set(MAIN_CONDITIONS), "Unexpected main conditions")
+    for compound, dose in MAIN_CONDITIONS:
+        group = groups.get_group((compound, dose))
         wells = group.index
         require(len(wells) == 4, "Main conditions need four replicates")
         counts = frame.loc[wells, COUNT]
@@ -201,8 +207,8 @@ def save_figure(fig, path):
 
 
 def main_figures(frame, metadata, z, summary, profiles, folder):
-    compounds = ["Piperine", "Cmpd 1", "Cmpd 2", "Cmpd 3"]
-    doses = ["EC20", "EC50", "EC90"]
+    compounds = MAIN_COMPOUNDS
+    doses = MAIN_DOSES
     colors = ["#087F8C", "#4263BA", "#C47520", "#8353A4"]
     control_mean = summary.loc[summary.compound.eq("DMSO"), "mean_cell_count"].iloc[0]
     for metric, filename, ylabel in [
@@ -346,8 +352,8 @@ def run(root, output):
     save_csv(pd.DataFrame(top_changes), output / "warmup/top_changes.csv", index=False)
     save_csv(pairs, output / "warmup/replicate_correlations.csv", index=False)
     save_csv(main_meta.join(z), output / "warmup/normalized_wells.csv")
-    save_csv(main_meta, root / "data/metadata/main_plate_map_verified.csv")
-    save_csv(bonus_meta, root / "data/metadata/bonus_plate_map_verified.csv")
+    save_csv(main_meta, output / "metadata/main_plate_map_verified.csv")
+    save_csv(bonus_meta, output / "metadata/bonus_plate_map_verified.csv")
     main_figures(main, main_meta, z, summary, profiles, output / "warmup/figures")
     bonus_outputs(bonus, bonus_meta, bonus_features, output / "bonus")
     outside = bonus_meta.role.eq("ignore")

@@ -1,0 +1,30 @@
+{
+  "comparison": "Original versus reversed input feature order only; baseline filter unchanged",
+  "baseline_features": 108,
+  "reversed_features": 108,
+  "shared_features": 67,
+  "changed_flags": [],
+  "max_abs_rms_change_pct": 19.78424309870066,
+  "ranking_by_same_ec_level_unchanged": true,
+  "rankings": {
+    "EC20": [
+      "Cmpd 2",
+      "Piperine",
+      "Cmpd 3",
+      "Cmpd 1"
+    ],
+    "EC50": [
+      "Cmpd 3",
+      "Cmpd 2",
+      "Piperine",
+      "Cmpd 1"
+    ],
+    "EC90": [
+      "Cmpd 2",
+      "Piperine",
+      "Cmpd 1",
+      "Cmpd 3"
+    ]
+  },
+  "all_treatment_conditions_global_ranking_unchanged": false
+}
