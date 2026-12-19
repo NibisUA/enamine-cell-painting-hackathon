@@ -1,0 +1,31 @@
+DMSO count: [2463, 3098, 3260, 3207]; DMSO nuclei area: [211, 211, 210, 210]
+
+Cmpd 3 wells: Pearson with EC50 median profile, amplitude relative to it (projection coefficient), RMS, count, nuclei area
+L2 EC90 r=0.83 amplitude=0.50 RMS=7.3 n=1212 area=206
+L3 EC90 r=0.84 amplitude=0.54 RMS=7.8 n=893 area=207
+L4 EC90 r=0.84 amplitude=0.43 RMS=6.3 n=1240 area=202
+L5 EC90 r=0.85 amplitude=0.91 RMS=13.0 n=464 area=208
+M2 EC50 r=0.98 amplitude=0.92 RMS=11.6 n=1479 area=193
+M3 EC50 r=0.98 amplitude=1.09 RMS=13.7 n=1285 area=183
+M4 EC50 r=0.74 amplitude=0.96 RMS=15.7 n=1246 area=184
+M5 EC50 r=0.97 amplitude=0.84 RMS=10.8 n=1553 area=181
+
+Features where L5 exceeds L2-L4 (z in L5 | mean z in L2-L4):
+ Cells Cell/Bckg Intensity wv3                    60.1 |   28.4
+ Cells Cell/Bckg Intensity wv4                    55.8 |   26.1
+ Cells Total Intensity-Bckg (Cyto) wv5            42.8 |   20.9
+ Nuclei Intensity/Global Bckg wv1                 33.6 |   13.0
+ Cells Light Flux wv4                             28.6 |   10.7
+ Cells Intensity-Bckg(Cyto) wv2                   26.5 |   13.8
+ Nuclei Intensity wv2                             22.2 |   11.2
+ Nuclei Total Intensity wv2                       19.3 |    9.0
+ Nuclei Total Intensity-Bckg wv1                  17.4 |    5.4
+ Cells Cyto Intensity/Global Bckg wv3             19.0 |    9.9
+share of L5 sum z^2 in these 10 features: 54%
+
+Within-condition correlation of log(cell count) and RMS without Count (condition means removed):
+ all compounds r=-0.39
+ Piperine r=-0.40 (12 wells)
+ Cmpd 1 r=-0.01 (12 wells)
+ Cmpd 2 r=-0.21 (12 wells)
+ Cmpd 3 r=-0.86 (12 wells)
