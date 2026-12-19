@@ -19,7 +19,7 @@ DEFAULT_ARCHIVE = ROOT / "output/enamine-team-starter.zip"
 SINGLE_FILES = [
     "README.md", "AGENTS.md", "pyproject.toml", "uv.lock",
     "analysis/warmup.py", "analysis/main_task.py",
-    "scripts/download_data.py", "scripts/check_setup.py",
+    "scripts/download_data.py", "scripts/check_setup.py", "scripts/validate_feature_order.py",
     "scripts/build_colab.py", "scripts/build_team_starter.py",
     "tests/test_warmup.py", "tests/test_main_task.py", "tests/test_colab.py",
     "notebooks/enamine_colab.ipynb",

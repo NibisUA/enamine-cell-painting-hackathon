@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FILES = [
     "pyproject.toml", "uv.lock", "analysis/warmup.py", "analysis/main_task.py",
-    "scripts/download_data.py", "scripts/check_setup.py",
+    "scripts/download_data.py", "scripts/check_setup.py", "scripts/validate_feature_order.py",
     "tests/test_warmup.py", "tests/test_main_task.py", "data/metadata/plate_map.csv",
     "data/metadata/source_manifest.json", "docs/warmup-methods.md", "docs/main-task-results.md",
 ]
@@ -88,7 +88,14 @@ def main():
              "display(Image(filename=str(PROJECT / 'results/warmup/figures/effect_size.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/warmup/figures/reproducibility.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/warmup/figures/top_features_heatmap.png')))\n"),
-        markdown("## 6. Основне завдання: порівняння сполук\n\n"
+        markdown("## 6. Перевірка стійкості відбору ознак\n\n"
+                 "Третій фільтр лишає ту ознаку з корельованої пари, яку зустрічає першою, "
+                 "тож склад 108 ознак залежить від порядку колонок. Ця клітинка проганяє warm-up "
+                 "у прямому й зворотному порядку та показує, наскільки зсуваються числа. "
+                 "Прапорці r >= 0.8 при цьому не змінюються."),
+        code("run_command(UV + ['run', '--locked', 'python', 'scripts/validate_feature_order.py'])\n"
+             "display(pd.read_csv(PROJECT / 'results/validation/feature_order_sensitivity.csv'))\n"),
+        markdown("## 7. Основне завдання: порівняння сполук\n\n"
                  "Ті самі 108 ознак і ті самі z-профілі, що у warm-up. Кожен показник тут - вибір команди, "
                  "а не додаткова вимога ТЗ; обґрунтування й межі - у `docs/main-task-results.md`. "
                  "Відношення сигнал/розкид обмежує технічну, а не біологічну впевненість."),
@@ -99,11 +106,11 @@ def main():
              "display(Image(filename=str(PROJECT / 'results/main/figures/structure_heatmap.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/main/figures/pca_wells.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/main/figures/condition_distances.png')))\n"),
-        markdown("## 7. Бонус: окремі ознаки\n\n"
+        markdown("## 8. Бонус: окремі ознаки\n\n"
                  "19 ознак, 11 DMSO та по 3 повтори на дозу. Вибір A-E виконує команда за даними й джерелами."),
         code("display(Image(filename=str(PROJECT / 'results/bonus/feature_profiles.png')))\n"
              "display(pd.read_csv(PROJECT / 'results/bonus/feature_summary.csv'))\n"),
-        markdown("## 8. Завантажити результати\n\n"
+        markdown("## 9. Завантажити результати\n\n"
                  "ZIP містить результати, код, метадані та методику. "
                  "Експериментальні оригінали та середовище .venv в архів не додаються."),
         code("import zipfile\n"

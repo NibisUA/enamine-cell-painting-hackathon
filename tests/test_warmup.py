@@ -78,6 +78,28 @@ class WarmupTests(unittest.TestCase):
         self.assertEqual(audit.loc["negative_duplicate", "correlated_with"], "first")
         self.assertAlmostEqual(audit.loc["negative_duplicate", "correlation"], -1.)
 
+    def test_column_order_decides_which_of_a_correlated_pair_survives(self):
+        """The premise behind scripts/validate_feature_order.py.
+
+        The third filter keeps whichever feature of a strongly correlated
+        pair it meets first, so the retained list depends on input order.
+        The count is stable; the membership is not.
+        """
+        base = np.array([1., 2, 4, 8, 3, 5, 7, 9])
+        values = pd.DataFrame({
+            "early": base,
+            "late": base + 0.01 * np.array([1., -1, 1, -1, 1, -1, 1, -1]),
+            "independent": [3., 8, 2, 5, 9, 1, 6, 4],
+        })
+        controls = [True] * 4 + [False] * 4
+        forward, _ = select_features(values, controls)
+        backward, _ = select_features(values[values.columns[::-1]], controls)
+        self.assertEqual(len(forward), len(backward))
+        self.assertIn("early", forward)
+        self.assertNotIn("late", forward)
+        self.assertIn("late", backward)
+        self.assertNotIn("early", backward)
+
     def test_normalization_uses_only_controls_and_sample_sd(self):
         values = pd.DataFrame({"x": [1., 2, 3, 4, 10]})
         z = normalize(values, [True, True, True, True, False])
