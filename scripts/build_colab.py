@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 FILES = [
     "pyproject.toml", "uv.lock", "analysis/warmup.py", "analysis/main_task.py",
     "scripts/download_data.py", "scripts/check_setup.py", "scripts/validate_feature_order.py",
-    "tests/test_warmup.py", "tests/test_main_task.py", "data/metadata/plate_map.csv",
+    "scripts/check_position.py", "tests/test_warmup.py", "tests/test_main_task.py",
+    "tests/test_position.py", "data/metadata/plate_map.csv",
     "data/metadata/source_manifest.json", "docs/warmup-methods.md", "docs/main-task-results.md",
 ]
 RUN_COMMAND_CODE = '''import os
@@ -106,11 +107,20 @@ def main():
              "display(Image(filename=str(PROJECT / 'results/main/figures/structure_heatmap.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/main/figures/pca_wells.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/main/figures/condition_distances.png')))\n"),
-        markdown("## 8. Бонус: окремі ознаки\n\n"
+        markdown("## 8. Позиційні перевірки планшета\n\n"
+                 "Кожна з 13 умов займає рівно один ряд планшета, а чотири повтори - це чотири "
+                 "сусідні колонки того ж ряду, тож доза й положення в цих даних не розділяються. "
+                 "Ця клітинка зводить позиційну статистику, якою розділ меж обґрунтовує, що рівний "
+                 "градієнт по рядах і вплив колонки результатів не пояснюють. Деталі - розділ 7 "
+                 "`docs/main-task-results.md`."),
+        code("run_command(UV + ['run', '--locked', 'python', 'scripts/check_position.py'])\n"
+             "display(pd.read_csv(PROJECT / 'results/main/position_layout.csv'))\n"
+             "display(pd.read_csv(PROJECT / 'results/main/position_columns.csv'))\n"),
+        markdown("## 9. Бонус: окремі ознаки\n\n"
                  "19 ознак, 11 DMSO та по 3 повтори на дозу. Вибір A-E виконує команда за даними й джерелами."),
         code("display(Image(filename=str(PROJECT / 'results/bonus/feature_profiles.png')))\n"
              "display(pd.read_csv(PROJECT / 'results/bonus/feature_summary.csv'))\n"),
-        markdown("## 9. Завантажити результати\n\n"
+        markdown("## 10. Завантажити результати\n\n"
                  "ZIP містить результати, код, метадані та методику. "
                  "Експериментальні оригінали та середовище .venv в архів не додаються."),
         code("import zipfile\n"
