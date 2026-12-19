@@ -27,6 +27,7 @@ SINGLE_FILES = [
     "data/metadata/README.md",
     "docs/enamine-spec.md", "docs/execution-plan.md", "docs/warmup-methods.md",
     "docs/main-task-results.md", "docs/first-results.md", "docs/interpretation.md",
+    "docs/slides-outline.md",
     "docs/task-handoff.md", "docs/team-plan.md", "docs/colab.md", "docs/colab-run.md",
     "docs/audit-fixes.md", "docs/claude-review.md",
 ]
