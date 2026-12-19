@@ -2,7 +2,7 @@
 
 Приватний командний репозиторій треку **Enamine Biology** на KSE Winter Omics Hackathon 2026.
 
-**Статус:** дані отримані й перевірені. Готові warm-up (108 ознак, 8/12 обробок із r >= 0.8), описові профілі бонусу та **технічна частина основного завдання**. Пройдено 19 локальних тестів. Claude незалежно відтворив усі базові числа й перевірив виправлення; біологічну інтерпретацію та вибір механізму X готує команда. Поточну версію ноутбука повністю виконано в Colab Pro: 19 клітинок, 17 тестів, 21 CSV, з яких 20 ідентичні локальним побайтово ([звіт](docs/colab-run.md)). Це не позначка про офіційний залік.
+**Статус:** дані отримані й перевірені. Готові warm-up (108 ознак, 8/12 обробок із r >= 0.8), описові профілі бонусу та **технічна частина основного завдання**. Пройдено 71 локальний тест. Claude незалежно відтворив усі базові числа й перевірив виправлення; біологічну інтерпретацію та вибір механізму X готує команда. Поточну версію ноутбука повністю виконано в Colab Pro: 11 кодових клітинок, 69 тестів, 31 CSV, з яких 30 ідентичні локальним побайтово ([звіт](docs/colab-run.md)). Це не позначка про офіційний залік.
 
 **[Відкрити в Google Colab](https://colab.research.google.com/github/NibisUA/enamine-cell-painting-hackathon/blob/main/notebooks/enamine_colab.ipynb)** · [Інструкція Colab](docs/colab.md) · [Результати основного завдання](docs/main-task-results.md) · [Warm-up](docs/first-results.md) · [Аудит](docs/claude-review.md)
 
@@ -30,9 +30,10 @@ uv run python scripts/download_data.py
 uv run python -m unittest discover -s tests -v
 uv run python -m analysis.warmup
 uv run python -m analysis.main_task
+uv run python scripts/check_position.py
 ```
 
-`uv.lock` фіксує версії залежностей. `check_setup.py` перевіряє середовище й дизайн, `download_data.py` завантажує/звіряє чотири оригінали, `analysis.warmup` виконує обов'язкові кроки ТЗ, а `analysis.main_task` рахує порівняння сполук поверх тих самих профілів. Первинні дані не змінюються та не комітяться.
+`uv.lock` фіксує версії залежностей. `check_setup.py` перевіряє середовище й дизайн, `download_data.py` завантажує/звіряє чотири оригінали, `analysis.warmup` виконує обов'язкові кроки ТЗ, `analysis.main_task` рахує порівняння сполук поверх тих самих профілів, а `check_position.py` зводить позиційні перевірки планшета для розділу меж. Первинні дані не змінюються та не комітяться.
 
 Обидва модулі приймають `--output`; будь-який шлях повністю ізолює запуск, нічого не записуючи в `data/` чи стандартний `results/`. Це перевірено окремим тестом за хешами та часом модифікації.
 
@@ -58,7 +59,7 @@ notebooks/          автономний ноутбук Google Colab
 - `results/warmup/profiles.csv`, `feature_selection.csv`, `replicate_correlations.csv`: повні профілі та аудит.
 - `results/warmup/top_changes.csv`, `figures/`: матеріали для біолога 2.
 - `results/bonus/feature_summary.csv`, `profiles.csv`, `feature_profiles.png`: матеріали для біолога 3.
-- `results/main/`: основне завдання — міри ефекту, розкид повторів, розділення умов, доза-ефект, зведення за структурами, перевірка вилученням повтору, PCA і 5 графіків. Пояснення й межі: [main-task-results.md](docs/main-task-results.md).
+- `results/main/`: основне завдання — міри ефекту, розкид повторів, розділення умов, доза-ефект, зведення за структурами, перевірка вилученням повтору, PCA і 6 графіків, серед них головний `figures/primary_heatmap.png` - 13 умов x 108 ознак разом із розкидом повторів і кількістю клітин. Пояснення й межі: [main-task-results.md](docs/main-task-results.md).
 - `results/metadata/`: перевірені карти поточного запуску; `--output` ізолює також ці файли.
 - `results/validation/`: окрема перевірка початкового й зворотного порядку відбору ознак; перераховується `scripts/validate_feature_order.py`.
 - `results/input_audit.json`: структура даних, scope й методичні параметри.
