@@ -1,0 +1,6 @@
+# Keep binary deliverables byte-exact whatever core.autocrlf is set to locally.
+*.pptx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.svg text eol=lf
