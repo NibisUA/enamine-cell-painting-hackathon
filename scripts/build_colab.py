@@ -7,11 +7,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = [
-    "pyproject.toml", "uv.lock", "analysis/warmup.py", "analysis/main_task.py", "analysis/primary_figure.py",
+    "pyproject.toml", "uv.lock", "analysis/warmup.py", "analysis/main_task.py", "analysis/primary_figure.py", "analysis/bonus_task.py",
     "scripts/download_data.py", "scripts/check_setup.py", "scripts/validate_feature_order.py",
-    "scripts/check_position.py", "tests/test_warmup.py", "tests/test_main_task.py", "tests/test_primary_figure.py",
+    "scripts/check_position.py", "tests/test_warmup.py", "tests/test_main_task.py", "tests/test_primary_figure.py", "tests/test_bonus_task.py",
     "tests/test_position.py", "data/metadata/plate_map.csv",
-    "data/metadata/source_manifest.json", "docs/warmup-methods.md", "docs/main-task-results.md",
+    "data/metadata/source_manifest.json", "docs/warmup-methods.md", "docs/main-task-results.md", "docs/bonus-results.md",
 ]
 RUN_COMMAND_CODE = '''import os
 
@@ -122,8 +122,19 @@ def main():
              "display(pd.read_csv(PROJECT / 'results/main/position_columns.csv'))\n"
              "display(pd.read_csv(PROJECT / 'results/main/position_permutation.csv'))\n"),
         markdown("## 9. Бонус: окремі ознаки\n\n"
-                 "19 ознак, 11 DMSO та по 3 повтори на дозу. Вибір A-E виконує команда за даними й джерелами."),
-        code("display(Image(filename=str(PROJECT / 'results/bonus/feature_profiles.png')))\n"
+                 "19 ознак, 11 DMSO та по 3 повтори на дозу. Критерій warm-up r >= 0.8 сюди "
+                 "**не застосовується** (офіційний PDF, с. 6): ознак лише 19, і ефект може сидіти "
+                 "в кількох із них.\n\n"
+                 "Клітинка рахує склад панелі, зчепленість кожної ознаки з густиною клітин (за "
+                 "контрольними лунками, а не за всіма), відтворюваність напрямку на трьох повторах "
+                 "і дозовий ряд кожної ознаки окремо. Наприкінці - порожній каркас для відхилення "
+                 "класів A-E. Вибір класу виконує команда за даними й джерелами; код його не робить. "
+                 "Деталі - `docs/bonus-results.md`."),
+        code("run_command(UV + ['run', '--locked', 'python', '-m', 'analysis.bonus_task'])\n"
+             "display(Image(filename=str(PROJECT / 'results/bonus/figures/bonus_features.png')))\n"
+             "display(pd.read_csv(PROJECT / 'results/bonus/phenotype.csv'))\n"
+             "display(pd.read_csv(PROJECT / 'results/bonus/class_elimination_template.csv'))\n"
+             "display(Image(filename=str(PROJECT / 'results/bonus/feature_profiles.png')))\n"
              "display(pd.read_csv(PROJECT / 'results/bonus/feature_summary.csv'))\n"),
         markdown("## 10. Завантажити результати\n\n"
                  "ZIP містить результати, код, метадані та методику. "

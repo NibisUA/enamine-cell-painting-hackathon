@@ -1,0 +1,8 @@
+﻿observation,feature,object,channel,direction_EC80,median_z_EC80,basis,A,B,C,D,E,contradicting_feature,source
+ЯК ЗАПОВНЮВАТИ,,,,,,"у кожну клітинку A-E: + узгоджується, - суперечить, ? немає даних; для кожного відхиленого класу назвати ознаку в contradicting_feature і джерело в source",,,,,,,
+O1,Cells Area wv5,Cells,wv5,вище DMSO,11.51,3/3 лунки того ж знаку; ряд монотонний; зчепленість із густиною в DMSO r=-0.31,,,,,,,
+O2,Nuclei Area wv1,Nuclei,wv1,вище DMSO,9.33,3/3 лунки того ж знаку; ряд монотонний; зчепленість із густиною в DMSO r=0.71; УВАГА: зчеплена з густиною,,,,,,,
+O3,Organelles 1 Org per Cell wv3,Organelles 1,wv3,вище DMSO,5.9,3/3 лунки того ж знаку; ряд монотонний; зчепленість із густиною в DMSO r=-0.17,,,,,,,
+O4,Nuclei Intensity wv1,Nuclei,wv1,нижче DMSO,-3.62,3/3 лунки того ж знаку; ряд немонотонний; зчепленість із густиною в DMSO r=-0.50,,,,,,,
+O5,Organelles Org per Cell wv4,Organelles,wv4,вище DMSO,3.41,3/3 лунки того ж знаку; ряд монотонний; зчепленість із густиною в DMSO r=0.69,,,,,,,
+O6,Nuclei Nuclei Count wv1,Nuclei,wv1,нижче DMSO,-2.26,3/3 лунки того ж знаку; ряд немонотонний; зчепленість із густиною в DMSO r=1.00,,,,,,,
