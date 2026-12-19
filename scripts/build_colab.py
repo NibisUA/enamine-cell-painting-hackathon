@@ -7,9 +7,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = [
-    "pyproject.toml", "uv.lock", "analysis/warmup.py", "analysis/main_task.py",
+    "pyproject.toml", "uv.lock", "analysis/warmup.py", "analysis/main_task.py", "analysis/primary_figure.py",
     "scripts/download_data.py", "scripts/check_setup.py", "scripts/validate_feature_order.py",
-    "scripts/check_position.py", "tests/test_warmup.py", "tests/test_main_task.py",
+    "scripts/check_position.py", "tests/test_warmup.py", "tests/test_main_task.py", "tests/test_primary_figure.py",
     "tests/test_position.py", "data/metadata/plate_map.csv",
     "data/metadata/source_manifest.json", "docs/warmup-methods.md", "docs/main-task-results.md",
 ]
@@ -99,9 +99,13 @@ def main():
         markdown("## 7. Основне завдання: порівняння сполук\n\n"
                  "Ті самі 108 ознак і ті самі z-профілі, що у warm-up. Кожен показник тут - вибір команди, "
                  "а не додаткова вимога ТЗ; обґрунтування й межі - у `docs/main-task-results.md`. "
-                 "Відношення сигнал/розкид обмежує технічну, а не біологічну впевненість."),
+                 "Відношення сигнал/розкид обмежує технічну, а не біологічну впевненість.\n\n"
+                 "Перший малюнок - головний: 13 умов x 108 ознак із фіксованим порядком ознак, "
+                 "а збоку в тих самих рядках сила ефекту по кожній лунці окремо і кількість клітин. "
+                 "Обрізання шкали підписане числом і позначене крапкою в комірці."),
         code("run_command(UV + ['run', '--locked', 'python', '-m', 'analysis.main_task'])\n"),
         code("display(pd.read_csv(PROJECT / 'results/main/effect_measures.csv'))\n"
+             "display(Image(filename=str(PROJECT / 'results/main/figures/primary_heatmap.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/main/figures/signal_vs_noise.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/main/figures/dose_response.png')))\n"
              "display(Image(filename=str(PROJECT / 'results/main/figures/structure_heatmap.png')))\n"

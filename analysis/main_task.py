@@ -22,13 +22,16 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 
+from analysis import primary_figure
 from analysis.warmup import (COUNT, MAIN_COMPOUNDS, MAIN_CONDITIONS, MAIN_CSV, MAIN_DOSES, MAIN_MAP,
                              ROOT, SD_DDOF, decode_plate, normalize, read_measurements, require,
                              save_csv, save_figure, select_features, verify_originals)
 
 ABS_Z_STRONG = 2.0  # |z| above which a single feature is called clearly shifted
-COMPOUND_COLORS = {"DMSO": "#6B6B6B", "Piperine": "#087F8C", "Cmpd 1": "#4263BA",
-                   "Cmpd 2": "#C47520", "Cmpd 3": "#8353A4"}
+# Палітра Okabe-Ito: за перевіркою exploration/task5/cvd_check.py найгірша пара тут
+# 14.1 dE (дейтеранопія) проти 8.8 dE (протанопія) у попередньої палітри.
+COMPOUND_COLORS = {"DMSO": "#6B6B6B", "Piperine": "#009E73", "Cmpd 1": "#0072B2",
+                   "Cmpd 2": "#E69F00", "Cmpd 3": "#CC79A7"}
 DOSE_MARKERS = {"vehicle": "s", "EC20": "^", "EC50": "o", "EC90": "D"}
 
 
@@ -358,6 +361,8 @@ def run(root, output):
     save_csv(loadings, folder / "pca_loadings.csv")
     sns.set_theme(style="whitegrid", font="DejaVu Sans", font_scale=.95)
     figures(effects, spread, pairs, structures, coords, explained, profiles, folder / "figures")
+    # Головний малюнок: читає вже записані профілі, z по лунках і well_diagnostics.csv.
+    primary_figure.run(output, output)
 
     treatment_pairs = pairs[~pairs.condition_1.str.startswith("DMSO") & ~pairs.condition_2.str.startswith("DMSO")]
     same_dose = treatment_pairs[treatment_pairs.same_dose & ~treatment_pairs.same_compound]
