@@ -105,7 +105,7 @@ class Pipeline(unittest.TestCase):
         """Passing the true SD instead of the estimate must change what is reported."""
         rng = random.Random(4)
         source = SyntheticSource(12, 3, 0.4, rng)
-        data = source.sample(4, 4)
+        data = source.sample([4] * 4)
         estimated = max(run_pipeline(data)["effect"][1:])
         exact = max(run_pipeline(data, mu=list(source.offset),
                                  sd=source.true_sd)["effect"][1:])
@@ -116,15 +116,25 @@ class Pipeline(unittest.TestCase):
 class Sources(unittest.TestCase):
     def test_synthetic_shape_and_unit_loadings(self):
         source = SyntheticSource(9, 3, 0.5, random.Random(1))
-        data = source.sample(5, 4)
+        data = source.sample([4] * 5)
         self.assertEqual(len(data), 5)
         self.assertTrue(all(len(g) == 4 for g in data))
         self.assertTrue(all(len(row) == 9 for g in data for row in g))
         for loading in source.loadings:
             self.assertAlmostEqual(math.sqrt(sum(x * x for x in loading)), 1.0)
 
+    def test_sources_honour_uneven_group_sizes(self):
+        """A design with more control replicates than treatment ones must work."""
+        sizes = [11, 3, 3, 3]
+        synthetic = SyntheticSource(7, 2, 0.4, random.Random(31))
+        self.assertEqual([len(g) for g in synthetic.sample(sizes)], sizes)
+        grouped = synthetic.sample(sizes)
+        residual = ResidualSource(grouped, random.Random(31), sign_flip=False)
+        self.assertEqual([len(g) for g in residual.sample(sizes)], sizes)
+        self.assertEqual(len(residual.pool), sum(sizes))
+
     def test_factor_share_controls_feature_correlation(self):
-        flat = lambda src: [row for g in src.sample(60, 4) for row in g]
+        flat = lambda src: [row for g in src.sample([4] * 60) for row in g]
         low = SyntheticSource(8, 3, 0.0, random.Random(11))
         high = SyntheticSource(8, 3, 0.95, random.Random(11))
         r_low = mean_abs_correlation(flat(low), 8)
@@ -155,7 +165,7 @@ class Sources(unittest.TestCase):
 class Controls(unittest.TestCase):
     def test_negative_control_finds_no_real_effect_but_a_nonzero_floor(self):
         source = SyntheticSource(20, 4, 0.3, random.Random(3))
-        neg = negative_control(source, 6, 4, 150, 3, random.Random(3))
+        neg = negative_control(source, [4] * 6, 150, 3, random.Random(3))
         floor = _median(neg["single"])
         self.assertGreater(floor, 0.3)          # a noisy denominator guarantees a floor
         self.assertLess(floor, 4.0)
@@ -164,18 +174,25 @@ class Controls(unittest.TestCase):
 
     def test_apparent_monotonicity_is_near_one_in_six(self):
         source = SyntheticSource(15, 3, 0.2, random.Random(8))
-        neg = negative_control(source, 6, 4, 600, 3, random.Random(8))
+        neg = negative_control(source, [4] * 6, 600, 3, random.Random(8))
         self.assertAlmostEqual(neg["monotone_by_chance"], 1 / 6)
         self.assertAlmostEqual(neg["monotone_rate"], 1 / 6, delta=0.07)
 
     def test_monotonicity_is_skipped_when_the_series_cannot_fit(self):
         source = SyntheticSource(10, 2, 0.2, random.Random(9))
-        neg = negative_control(source, 3, 4, 20, 3, random.Random(9))
+        neg = negative_control(source, [4] * 3, 20, 3, random.Random(9))
         self.assertIsNone(neg["monotone_rate"])
+
+    def test_more_control_replicates_lower_the_noise_floor(self):
+        """The floor is mostly the control SD estimate, so more controls shrink it."""
+        source = SyntheticSource(30, 4, 0.3, random.Random(17))
+        few = negative_control(source, [4] + [4] * 5, 200, 0, random.Random(17))
+        many = negative_control(source, [16] + [4] * 5, 200, 0, random.Random(17))
+        self.assertLess(_median(many["single"]), _median(few["single"]))
 
     def test_positive_control_recovers_a_large_planted_effect(self):
         source = SyntheticSource(24, 4, 0.3, random.Random(6))
-        rows = positive_control(source, 5, 4, 60, [(8, 12)], threshold=2.0,
+        rows = positive_control(source, [4] * 5, 60, [(8, 12)], threshold=2.0,
                                 rng=random.Random(6))
         row = rows[0]
         self.assertAlmostEqual(row["expected"], 8 * math.sqrt(12 / 24))
@@ -186,13 +203,13 @@ class Controls(unittest.TestCase):
     def test_reported_effect_exceeds_the_planted_one(self):
         """The known bias: dividing by an estimated SD overstates the effect."""
         source = SyntheticSource(30, 4, 0.3, random.Random(12))
-        row = positive_control(source, 5, 4, 80, [(5, 15)], threshold=2.0,
+        row = positive_control(source, [4] * 5, 80, [(5, 15)], threshold=2.0,
                                rng=random.Random(12))[0]
         self.assertGreater(row["recovered"], row["expected"])
 
     def test_planted_effect_wider_than_the_table_is_skipped(self):
         source = SyntheticSource(6, 2, 0.2, random.Random(13))
-        self.assertEqual(positive_control(source, 4, 4, 5, [(3, 99)], 2.0,
+        self.assertEqual(positive_control(source, [4] * 4, 5, [(3, 99)], 2.0,
                                           random.Random(13)), [])
 
 
@@ -219,8 +236,17 @@ class Table(unittest.TestCase):
         self.assertEqual(len(grouped), 2)
         self.assertEqual(grouped[0][0], [4.0, 8.0])
 
-    def test_unequal_replicate_counts_are_refused(self):
-        path = self.write([["a", "ctl", 1], ["b", "ctl", 2], ["c", "x", 3]],
+    def test_unequal_replicate_counts_are_accepted(self):
+        """More control replicates than treatment ones is a normal design."""
+        rows = ([[f"c{i}", "ctl", i, i] for i in range(8)] +
+                [[f"t{i}", "x", i, i] for i in range(3)])
+        path = self.write(rows, ["sample", "group", "f1", "f2"])
+        _, grouped, names = read_table(path, "group", "ctl", "sample")
+        self.assertEqual(names, ["ctl", "x"])
+        self.assertEqual([len(g) for g in grouped], [8, 3])
+
+    def test_a_control_group_without_replicates_is_refused(self):
+        path = self.write([["a", "ctl", 1], ["b", "x", 2], ["c", "x", 3]],
                           ["sample", "group", "f1"])
         with self.assertRaises(SystemExit):
             read_table(path, "group", "ctl", "sample")

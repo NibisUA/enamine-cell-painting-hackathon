@@ -190,14 +190,15 @@ class SyntheticSource:
         """The SD the pipeline is trying to estimate. Known exactly here."""
         return list(self.scale)
 
-    def sample(self, n_groups: int, n_replicates: int) -> Grouped:
+    def sample(self, sizes: Sequence[int]) -> Grouped:
+        """One group per entry of `sizes`, with that many replicates."""
         shared_w = math.sqrt(self.share)
         indep_w = math.sqrt(1.0 - self.share)
         gauss = self.rng.gauss
         data: Grouped = []
-        for _ in range(n_groups):
+        for size in sizes:
             group: Matrix = []
-            for _ in range(n_replicates):
+            for _ in range(size):
                 factors = [gauss(0.0, 1.0) for _ in range(self.n_factors)]
                 row = []
                 for i in range(self.n):
@@ -242,8 +243,9 @@ class ResidualSource:
         return [math.sqrt(sum(v[i] ** 2 for v in self.pool) / n_obs) or 1e-12
                 for i in range(self.n)]
 
-    def sample(self, n_groups: int, n_replicates: int) -> Grouped:
-        need = n_groups * n_replicates
+    def sample(self, sizes: Sequence[int]) -> Grouped:
+        """One group per entry of `sizes`, filled from the shuffled residual pool."""
+        need = sum(sizes)
         idx = list(range(len(self.pool)))
         self.rng.shuffle(idx)
         while len(idx) < need:                       # only if the pool is small
@@ -251,27 +253,29 @@ class ResidualSource:
             self.rng.shuffle(extra)
             idx += extra
         data: Grouped = []
-        for g in range(n_groups):
+        start = 0
+        for size in sizes:
             flip = -1.0 if (self.sign_flip and self.rng.random() < 0.5) else 1.0
             group = []
-            for j in idx[g * n_replicates:(g + 1) * n_replicates]:
+            for j in idx[start:start + size]:
                 res = self.pool[j]
                 group.append([o + flip * v for o, v in zip(self.offset, res)])
             data.append(group)
+            start += size
         return data
 
 
 # ---------------------------------------------------------------- the controls
 
-def negative_control(source, n_groups: int, n_replicates: int, reps: int,
+def negative_control(source, sizes: Sequence[int], reps: int,
                      levels: int, rng: random.Random) -> dict:
     """Run the pipeline on effect-free data `reps` times and collect what it reports."""
     singles, maxima, ratios, max_ratios = [], [], [], []
     monotone = 0
-    series_available = levels > 1 and (n_groups - 1) >= levels
+    series_available = levels > 1 and (len(sizes) - 1) >= levels
 
     for _ in range(reps):
-        data = source.sample(n_groups, n_replicates)
+        data = source.sample(sizes)
         out = run_pipeline(data, separation=True)
         treatments = out["effect"][1:]
         singles.extend(treatments)
@@ -294,7 +298,7 @@ def negative_control(source, n_groups: int, n_replicates: int, reps: int,
     }
 
 
-def positive_control(source, n_groups: int, n_replicates: int, reps: int,
+def positive_control(source, sizes: Sequence[int], reps: int,
                      grid: Sequence[tuple[float, int]], threshold: float,
                      rng: random.Random) -> list[dict]:
     """Plant an effect of known size and see whether the pipeline recovers it.
@@ -313,7 +317,7 @@ def positive_control(source, n_groups: int, n_replicates: int, reps: int,
             continue
         recovered, recall, cleared = [], [], 0
         for _ in range(reps):
-            data = source.sample(n_groups, n_replicates)
+            data = source.sample(sizes)
             hit = rng.sample(range(n_features), k)
             target = [list(row) for row in data[1]]
             for row in target:
@@ -338,7 +342,7 @@ def positive_control(source, n_groups: int, n_replicates: int, reps: int,
     return results
 
 
-def estimation_cost(source, n_groups: int, n_replicates: int, reps: int) -> dict:
+def estimation_cost(source, sizes: Sequence[int], reps: int) -> dict:
     """How much of the noise floor is the control SD estimate alone.
 
     Runs the same effect-free data four ways: centring and scaling by the control
@@ -348,7 +352,7 @@ def estimation_cost(source, n_groups: int, n_replicates: int, reps: int) -> dict
     out: dict[str, list[float]] = {k: [] for k in
                                    ("est/est", "est/true", "true/est", "true/true")}
     for _ in range(reps):
-        data = source.sample(n_groups, n_replicates)
+        data = source.sample(sizes)
         est_mu, est_sd = control_moments(data[0])
         true_mu = list(source.offset)
         for label, mu, sd in (("est/est", est_mu, est_sd),
@@ -397,7 +401,7 @@ def build_case(n_groups: int, n_replicates: int, n_features: int, n_factors: int
         raise SystemExit("--case-features cannot exceed the number of features")
 
     source = SyntheticSource(n_features, n_factors, factor_share, rng)
-    data = source.sample(n_groups, n_replicates)
+    data = source.sample([n_replicates] * n_groups)
     true_sd = source.true_sd
 
     programs = {}
@@ -495,6 +499,7 @@ def score_case(data: Grouped, key: dict, reps: int, rng: random.Random) -> list[
     """
     L: list[str] = []
     p = L.append
+    sizes = [len(g) for g in data]
     n_groups, n_replicates = len(data), len(data[0])
     n_features = len(data[0][0])
     meta = {m["index"]: m for m in key["groups"]}
@@ -504,11 +509,12 @@ def score_case(data: Grouped, key: dict, reps: int, rng: random.Random) -> list[
     effect, profiles, spread = out["effect"], out["profiles"], out["spread"]
 
     source = ResidualSource(data, rng)
-    neg = negative_control(source, n_groups, n_replicates, reps, 0, rng)
+    neg = negative_control(source, sizes, reps, 0, rng)
     threshold = _quantile(neg["max_over_groups"], 0.95)
 
     p("BLIND CASE SCORED AGAINST ITS KEY")
-    p(f"shape: {n_groups} groups x {n_replicates} replicates x {n_features} features")
+    p(f"shape: {n_groups} groups x {'/'.join(str(s) for s in sorted(set(sizes)))} "
+      f"replicates x {n_features} features")
     p(f"threshold from the case's own residuals ({reps} draws): {threshold:.2f}")
     p("")
 
@@ -691,26 +697,41 @@ def read_table(path: str, group_column: str, control_group: str,
                          f"{', '.join(order)}")
     order.remove(control_group)
     names = [control_group] + order
-    sizes = {len(by_group[g]) for g in names}
-    if len(sizes) > 1:
-        raise SystemExit(f"groups have unequal replicate counts: {sorted(sizes)}")
+    if len(by_group[control_group]) < 2:
+        raise SystemExit("the control group needs at least 2 replicates to give an SD")
+    thin = [g for g in names if len(by_group[g]) < 2]
+    if thin:
+        print(f"note: no replicate spread for {', '.join(thin)}; their separation "
+              f"ratios are not meaningful.", file=sys.stderr)
+    # Unequal group sizes are allowed: a design often has more control replicates
+    # than treatment ones, and the null model mirrors whatever sizes it is given.
     return numeric, [by_group[g] for g in names], names
 
 
 # ---------------------------------------------------------------- reporting
 
-def report(args, source_label: str, n_groups: int, n_replicates: int,
+def report(args, source_label: str, sizes: Sequence[int],
            n_features: int, neg: dict, pos: list[dict], cost: dict | None,
            observed: list[tuple[str, float]]) -> list[str]:
     L: list[str] = []
     p = L.append
+    n_groups = len(sizes)
     thr95 = _quantile(neg["max_over_groups"], 0.95)
     thr99 = _quantile(neg["max_over_groups"], 0.99)
 
     p("PIPELINE VALIDATION AGAINST RANDOM DATA")
     p(f"source: {source_label}")
+    if len(set(sizes)) == 1:
+        replicates = f"{sizes[0]} replicates"
+    else:
+        replicates = (f"{sizes[0]} control replicates and "
+                      f"{min(sizes[1:])}-{max(sizes[1:])} per treatment")
     p(f"shape: {n_groups} groups ({n_groups - 1} treatment + 1 control) "
-      f"x {n_replicates} replicates x {n_features} features")
+      f"x {replicates} x {n_features} features")
+    df = sizes[0] - 1
+    p(f"the control SD rests on {sizes[0]} replicates, {df} degrees of freedom: "
+      f"E[true var / estimated var] = "
+      f"{'infinite' if df <= 2 else f'{df / (df - 2):.2f}'}")
     p(f"draws: {args.reps} effect-free datasets, seed {args.seed}")
     p("")
 
@@ -894,15 +915,15 @@ def main(argv: Sequence[str] | None = None) -> int:
         features, grouped, names = read_table(
             args.input, args.group_column, args.control_group, args.id_column)
         source = ResidualSource(grouped, rng)
-        n_groups, n_replicates = len(grouped), len(grouped[0])
+        sizes = [len(g) for g in grouped]
         n_features = len(features)
         label = (f"within-group residuals of a supplied table "
-                 f"({n_groups} groups, control {args.control_group!r})")
+                 f"({len(sizes)} groups, control {args.control_group!r})")
         observed = [(names[i], v) for i, v in
                     enumerate(run_pipeline(grouped)["effect"]) if i > 0]
     else:
         source = SyntheticSource(args.features, args.factors, args.factor_share, rng)
-        n_groups, n_replicates = args.groups, args.replicates
+        sizes = [args.replicates] * args.groups
         n_features = args.features
         label = (f"generated locally: {args.factors} shared components, "
                  f"{args.factor_share:.2f} of each feature's variance shared")
@@ -916,17 +937,13 @@ def main(argv: Sequence[str] | None = None) -> int:
             except ValueError:
                 raise SystemExit(f"--observed wants NAME:VALUE, got {item!r}")
 
-    neg = negative_control(source, n_groups, n_replicates, args.reps,
-                           args.levels, rng)
+    neg = negative_control(source, sizes, args.reps, args.levels, rng)
     thr95 = _quantile(neg["max_over_groups"], 0.95)
-    pos = positive_control(source, n_groups, n_replicates, args.positive_reps,
-                           grid, thr95, rng)
+    pos = positive_control(source, sizes, args.positive_reps, grid, thr95, rng)
     cost = (None if args.no_estimation_cost
-            else estimation_cost(source, n_groups, n_replicates,
-                                 min(args.reps, 1000)))
+            else estimation_cost(source, sizes, min(args.reps, 1000)))
 
-    lines = report(args, label, n_groups, n_replicates, n_features,
-                   neg, pos, cost, observed)
+    lines = report(args, label, sizes, n_features, neg, pos, cost, observed)
     text = "\n".join(lines)
     print(text)
     if args.out:
