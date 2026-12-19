@@ -1,0 +1,5 @@
+column,n_wells,mean_well_rms_z,median_well_rms_z,median_cell_count,conditions_strongest,conditions_weakest,n_conditions
+2,13,7.2193,5.9569,2375.0,2,3,13
+3,13,8.4833,7.7962,2359.0,3,3,13
+4,13,8.2468,8.4318,2166.0,4,3,13
+5,13,7.8951,6.9315,2090.0,4,4,13

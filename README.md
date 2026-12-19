@@ -30,9 +30,10 @@ uv run python scripts/download_data.py
 uv run python -m unittest discover -s tests -v
 uv run python -m analysis.warmup
 uv run python -m analysis.main_task
+uv run python scripts/check_position.py
 ```
 
-`uv.lock` фіксує версії залежностей. `check_setup.py` перевіряє середовище й дизайн, `download_data.py` завантажує/звіряє чотири оригінали, `analysis.warmup` виконує обов'язкові кроки ТЗ, а `analysis.main_task` рахує порівняння сполук поверх тих самих профілів. Первинні дані не змінюються та не комітяться.
+`uv.lock` фіксує версії залежностей. `check_setup.py` перевіряє середовище й дизайн, `download_data.py` завантажує/звіряє чотири оригінали, `analysis.warmup` виконує обов'язкові кроки ТЗ, `analysis.main_task` рахує порівняння сполук поверх тих самих профілів, а `check_position.py` зводить позиційні перевірки планшета для розділу меж. Первинні дані не змінюються та не комітяться.
 
 Обидва модулі приймають `--output`; будь-який шлях повністю ізолює запуск, нічого не записуючи в `data/` чи стандартний `results/`. Це перевірено окремим тестом за хешами та часом модифікації.
 

@@ -1,0 +1,14 @@
+compound,dose,plate_rows,n_plate_rows,wells
+Cmpd 1,EC20,H,1,H2|H3|H4|H5
+Cmpd 1,EC50,G,1,G2|G3|G4|G5
+Cmpd 1,EC90,F,1,F2|F3|F4|F5
+Cmpd 2,EC20,O,1,O2|O3|O4|O5
+Cmpd 2,EC50,J,1,J2|J3|J4|J5
+Cmpd 2,EC90,I,1,I2|I3|I4|I5
+Cmpd 3,EC20,N,1,N2|N3|N4|N5
+Cmpd 3,EC50,M,1,M2|M3|M4|M5
+Cmpd 3,EC90,L,1,L2|L3|L4|L5
+DMSO,vehicle,B,1,B2|B3|B4|B5
+Piperine,EC20,E,1,E2|E3|E4|E5
+Piperine,EC50,D,1,D2|D3|D4|D5
+Piperine,EC90,C,1,C2|C3|C4|C5
