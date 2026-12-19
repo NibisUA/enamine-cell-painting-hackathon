@@ -1,0 +1,121 @@
+﻿condition,feature,median_z,abs_median_z
+Piperine | EC90,Cells Cell/Bckg Intensity wv4,72.7191581638,72.7191581638
+Piperine | EC90,Nuclei Area wv1,-53.442127581,53.442127581
+Piperine | EC90,Cells Cell/Bckg Intensity wv3,47.2097471093,47.2097471093
+Piperine | EC90,Nuclei Grey Level Non uniformity wv1,-36.2908600112,36.2908600112
+Piperine | EC90,Cells Intensity (Cell) wv4,32.7520671419,32.7520671419
+Piperine | EC90,Organelles Total Intensity wv4,28.4925217788,28.4925217788
+Piperine | EC90,Cells Grey Level Non uniformity wv4,-24.9605815455,24.9605815455
+Piperine | EC90,Cells Entropy wv4,20.4170394993,20.4170394993
+Piperine | EC90,Cells Total Intensity-Bckg (Cyto) wv5,20.1293754471,20.1293754471
+Piperine | EC90,Cells Intensity-Bckg(Cyto) wv2,16.7735288576,16.7735288576
+Piperine | EC50,Nuclei Area wv1,-32.130366195,32.130366195
+Piperine | EC50,Cells Cell/Bckg Intensity wv3,24.2533689759,24.2533689759
+Piperine | EC50,Cells Cell/Bckg Intensity wv4,23.1578744628,23.1578744628
+Piperine | EC50,Nuclei Grey Level Non uniformity wv1,-19.6263321499,19.6263321499
+Piperine | EC50,Cells Total Intensity-Bckg (Cyto) wv5,13.3130296312,13.3130296312
+Piperine | EC50,Cells Intensity-Bckg(Cyto) wv2,11.7197243489,11.7197243489
+Piperine | EC50,Cells Grey Level Non uniformity wv4,-11.2773045317,11.2773045317
+Piperine | EC50,Nuclei Intensity wv2,8.9977038525,8.9977038525
+Piperine | EC50,Cells Entropy wv4,8.84190163419,8.84190163419
+Piperine | EC50,Nuclei Energy wv1,8.63750891588,8.63750891588
+Piperine | EC20,Nuclei Area wv1,-12.3856156419,12.3856156419
+Piperine | EC20,Cells Light Flux wv4,-5.58378095342,5.58378095342
+Piperine | EC20,Nuclei Grey Level Non uniformity wv1,-4.25363210057,4.25363210057
+Piperine | EC20,Cells Diameter wv3,-4.25294758227,4.25294758227
+Piperine | EC20,Nuclei Light Flux wv3,-3.82661592012,3.82661592012
+Piperine | EC20,Nuclei Energy wv1,3.58045104781,3.58045104781
+Piperine | EC20,Cells Cell/Bckg Intensity wv3,-3.43137371924,3.43137371924
+Piperine | EC20,Cells Total Intensity-Bckg (Cyto) wv5,-3.33091717336,3.33091717336
+Piperine | EC20,Nuclei Entropy wv5,-3.13027300722,3.13027300722
+Piperine | EC20,Nuclei Energy wv5,2.99478242743,2.99478242743
+Cmpd 1 | EC90,Nuclei Area wv1,-65.6741165648,65.6741165648
+Cmpd 1 | EC90,Cells Cell/Bckg Intensity wv3,53.0164882425,53.0164882425
+Cmpd 1 | EC90,Nuclei Grey Level Non uniformity wv1,-37.3470165502,37.3470165502
+Cmpd 1 | EC90,Cells Total Intensity-Bckg (Cyto) wv5,23.2582131422,23.2582131422
+Cmpd 1 | EC90,Cells Intensity-Bckg(Cyto) wv2,23.1407201908,23.1407201908
+Cmpd 1 | EC90,Cells Cell/Bckg Intensity wv4,17.8357500651,17.8357500651
+Cmpd 1 | EC90,Nuclei Energy wv1,17.6282475387,17.6282475387
+Cmpd 1 | EC90,Nuclei Intensity/Global Bckg wv1,16.6490714427,16.6490714427
+Cmpd 1 | EC90,Nuclei Intensity wv2,15.3754461558,15.3754461558
+Cmpd 1 | EC90,Cells Skewness wv4,-14.6517981251,14.6517981251
+Cmpd 1 | EC50,Nuclei Area wv1,-27.5360871366,27.5360871366
+Cmpd 1 | EC50,Cells Cell/Bckg Intensity wv3,22.7233131762,22.7233131762
+Cmpd 1 | EC50,Cells Cell/Bckg Intensity wv4,21.9786156329,21.9786156329
+Cmpd 1 | EC50,Nuclei Grey Level Non uniformity wv1,-15.692995472,15.692995472
+Cmpd 1 | EC50,Cells Entropy wv4,12.3250833027,12.3250833027
+Cmpd 1 | EC50,Cells Total Intensity-Bckg (Cyto) wv5,10.0340709864,10.0340709864
+Cmpd 1 | EC50,Cells Energy wv4,-9.82291150788,9.82291150788
+Cmpd 1 | EC50,Organelles Total Intensity wv4,9.76229412682,9.76229412682
+Cmpd 1 | EC50,Cells Intensity-Bckg(Cyto) wv2,9.36999658213,9.36999658213
+Cmpd 1 | EC50,Cells Bckg Intensity wv2,-8.91663430898,8.91663430898
+Cmpd 1 | EC20,Cells Energy wv3,-3.77260758171,3.77260758171
+Cmpd 1 | EC20,Cells Entropy wv4,3.46924714921,3.46924714921
+Cmpd 1 | EC20,Nuclei Energy wv1,3.40605243848,3.40605243848
+Cmpd 1 | EC20,Cells Energy wv4,-3.22839348437,3.22839348437
+Cmpd 1 | EC20,Nuclei cg Y wv1,2.92032154751,2.92032154751
+Cmpd 1 | EC20,Nuclei Displacement wv1,-2.62739770499,2.62739770499
+Cmpd 1 | EC20,Organelles Area wv4,2.61991526899,2.61991526899
+Cmpd 1 | EC20,Cells Max Intensity wv3,2.42762768976,2.42762768976
+Cmpd 1 | EC20,Cells Kurtosis wv4,-2.37677114118,2.37677114118
+Cmpd 1 | EC20,Organelles Total Intensity wv4,2.27656385804,2.27656385804
+Cmpd 2 | EC90,Cells Cell/Bckg Intensity wv3,87.4815677002,87.4815677002
+Cmpd 2 | EC90,Nuclei Area wv1,-62.6137309508,62.6137309508
+Cmpd 2 | EC90,Nuclei Grey Level Non uniformity wv1,-57.2173235955,57.2173235955
+Cmpd 2 | EC90,Nuclei Intensity/Global Bckg wv1,55.2570461657,55.2570461657
+Cmpd 2 | EC90,Cells Cell/Bckg Intensity wv4,48.6752523969,48.6752523969
+Cmpd 2 | EC90,Cells Total Intensity-Bckg (Cyto) wv5,38.5669450344,38.5669450344
+Cmpd 2 | EC90,Nuclei Total Intensity-Bckg wv1,35.0350627503,35.0350627503
+Cmpd 2 | EC90,Cells Light Flux wv4,31.3309481076,31.3309481076
+Cmpd 2 | EC90,Nuclei Intensity wv2,30.6202211356,30.6202211356
+Cmpd 2 | EC90,Nuclei Intensity wv1,28.8877953266,28.8877953266
+Cmpd 2 | EC50,Nuclei Area wv1,-53.9191052139,53.9191052139
+Cmpd 2 | EC50,Cells Cell/Bckg Intensity wv3,31.2780191597,31.2780191597
+Cmpd 2 | EC50,Nuclei Grey Level Non uniformity wv1,-28.2059654295,28.2059654295
+Cmpd 2 | EC50,Cells Intensity-Bckg(Cyto) wv2,18.8262641195,18.8262641195
+Cmpd 2 | EC50,Nuclei Energy wv1,16.1045893748,16.1045893748
+Cmpd 2 | EC50,Cells Total Intensity-Bckg (Cyto) wv5,15.6878706192,15.6878706192
+Cmpd 2 | EC50,Nuclei Intensity/Global Bckg wv1,13.9681307441,13.9681307441
+Cmpd 2 | EC50,Cells Skewness wv4,-11.1385629517,11.1385629517
+Cmpd 2 | EC50,Cells Cyto Intensity/Global Bckg wv3,10.5394367269,10.5394367269
+Cmpd 2 | EC50,Nuclei Intensity wv2,10.3871250255,10.3871250255
+Cmpd 3 | EC90,Cells Cell/Bckg Intensity wv3,29.6727447634,29.6727447634
+Cmpd 3 | EC90,Cells Cell/Bckg Intensity wv4,26.4273344508,26.4273344508
+Cmpd 3 | EC90,Cells Total Intensity-Bckg (Cyto) wv5,23.2857287739,23.2857287739
+Cmpd 3 | EC90,Organelles Total Intensity wv4,15.7651104172,15.7651104172
+Cmpd 3 | EC90,Cells Entropy wv4,14.7642287059,14.7642287059
+Cmpd 3 | EC90,Cells Intensity-Bckg(Cyto) wv2,14.7118234713,14.7118234713
+Cmpd 3 | EC90,Cells Intensity (Cell) wv4,14.383390963,14.383390963
+Cmpd 3 | EC90,Nuclei Intensity/Global Bckg wv1,14.0508774818,14.0508774818
+Cmpd 3 | EC90,Cells Light Flux wv4,13.1821587962,13.1821587962
+Cmpd 3 | EC90,Nuclei Intensity wv2,12.9371291875,12.9371291875
+Cmpd 3 | EC50,Cells Cell/Bckg Intensity wv3,53.1555044063,53.1555044063
+Cmpd 3 | EC50,Cells Cell/Bckg Intensity wv4,46.0637412914,46.0637412914
+Cmpd 3 | EC50,Nuclei Area wv1,-43.642691499,43.642691499
+Cmpd 3 | EC50,Cells Total Intensity-Bckg (Cyto) wv5,41.0621238006,41.0621238006
+Cmpd 3 | EC50,Nuclei Grey Level Non uniformity wv1,-32.4124914475,32.4124914475
+Cmpd 3 | EC50,Nuclei Intensity wv2,26.100826834,26.100826834
+Cmpd 3 | EC50,Cells Intensity-Bckg(Cyto) wv2,25.4215441822,25.4215441822
+Cmpd 3 | EC50,Cells Grey Level Non uniformity wv4,-21.5235963557,21.5235963557
+Cmpd 3 | EC50,Nuclei Total Intensity-Bckg wv1,19.8988892664,19.8988892664
+Cmpd 3 | EC50,Nuclei Total Intensity wv2,18.2385215885,18.2385215885
+Cmpd 3 | EC20,Nuclei Area wv1,-11.3663072378,11.3663072378
+Cmpd 3 | EC20,Nuclei Grey Level Non uniformity wv1,-7.34467180582,7.34467180582
+Cmpd 3 | EC20,Cells Cell/Bckg Intensity wv3,4.23932070252,4.23932070252
+Cmpd 3 | EC20,Cells Light Flux wv4,-4.00631402973,4.00631402973
+Cmpd 3 | EC20,Cells Entropy wv4,3.8736241259,3.8736241259
+Cmpd 3 | EC20,Nuclei Energy wv1,3.79407166689,3.79407166689
+Cmpd 3 | EC20,Organelles Total Intensity wv4,3.41736821899,3.41736821899
+Cmpd 3 | EC20,Cells Energy wv4,-3.15700689701,3.15700689701
+Cmpd 3 | EC20,Cells Total Intensity-Bckg (Cyto) wv5,3.07470577249,3.07470577249
+Cmpd 3 | EC20,Nuclei Intensity wv2,3.05054986538,3.05054986538
+Cmpd 2 | EC20,Cells Cell/Bckg Intensity wv3,29.8590989245,29.8590989245
+Cmpd 2 | EC20,Cells Cell/Bckg Intensity wv4,23.9572633689,23.9572633689
+Cmpd 2 | EC20,Nuclei Area wv1,-21.6886997893,21.6886997893
+Cmpd 2 | EC20,Nuclei Grey Level Non uniformity wv1,-19.3865617818,19.3865617818
+Cmpd 2 | EC20,Cells Total Intensity-Bckg (Cyto) wv5,18.6405466819,18.6405466819
+Cmpd 2 | EC20,Cells Intensity-Bckg(Cyto) wv2,15.3888132964,15.3888132964
+Cmpd 2 | EC20,Nuclei Intensity wv2,14.8516553235,14.8516553235
+Cmpd 2 | EC20,Cells Entropy wv4,12.0311880828,12.0311880828
+Cmpd 2 | EC20,Nuclei Energy wv1,11.3600526654,11.3600526654
+Cmpd 2 | EC20,Nuclei Total Intensity wv2,10.3211181901,10.3211181901

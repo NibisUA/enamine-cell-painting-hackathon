@@ -1,0 +1,86 @@
+﻿well,compound,dose,role,map_cell,legend_cell,source_label
+H2,,,ignore,D12,E30,ignore; not part of the data set
+H3,,,ignore,E12,E30,ignore; not part of the data set
+H4,,,ignore,F12,E30,ignore; not part of the data set
+H5,,,ignore,G12,E30,ignore; not part of the data set
+H6,,,ignore,H12,E30,ignore; not part of the data set
+H7,,,ignore,I12,E30,ignore; not part of the data set
+H8,,,ignore,J12,E30,ignore; not part of the data set
+H9,,,ignore,K12,E30,ignore; not part of the data set
+H10,,,ignore,L12,E30,ignore; not part of the data set
+H11,,,ignore,M12,E30,ignore; not part of the data set
+H12,,,ignore,N12,E30,ignore; not part of the data set
+H13,,,ignore,O12,E30,ignore; not part of the data set
+H14,DMSO,vehicle,control,P12,E22,"DMSO, 0,1%"
+H15,DMSO,vehicle,control,Q12,E22,"DMSO, 0,1%"
+H16,DMSO,vehicle,control,R12,E22,"DMSO, 0,1%"
+H17,DMSO,vehicle,control,S12,E22,"DMSO, 0,1%"
+H18,,,ignore,T12,E30,ignore; not part of the data set
+I2,,,ignore,D13,E30,ignore; not part of the data set
+I3,,,ignore,E13,E30,ignore; not part of the data set
+I4,,,ignore,F13,E30,ignore; not part of the data set
+I5,,,ignore,G13,E30,ignore; not part of the data set
+I6,,,ignore,H13,E30,ignore; not part of the data set
+I7,,,ignore,I13,E30,ignore; not part of the data set
+I8,,,ignore,J13,E30,ignore; not part of the data set
+I9,,,ignore,K13,E30,ignore; not part of the data set
+I10,,,ignore,L13,E30,ignore; not part of the data set
+I11,,,ignore,M13,E30,ignore; not part of the data set
+I12,,,ignore,N13,E30,ignore; not part of the data set
+I13,,,ignore,O13,E30,ignore; not part of the data set
+I14,DMSO,vehicle,control,P13,E22,"DMSO, 0,1%"
+I15,X,EC80,treatment,Q13,E24,Compound X EC80
+I16,X,EC50,treatment,R13,E26,Compound X EC50
+I17,X,EC20,treatment,S13,E28,Compound X EC20
+I18,,,ignore,T13,E30,ignore; not part of the data set
+J2,,,ignore,D14,E30,ignore; not part of the data set
+J3,,,ignore,E14,E30,ignore; not part of the data set
+J4,,,ignore,F14,E30,ignore; not part of the data set
+J5,,,ignore,G14,E30,ignore; not part of the data set
+J6,,,ignore,H14,E30,ignore; not part of the data set
+J7,,,ignore,I14,E30,ignore; not part of the data set
+J8,,,ignore,J14,E30,ignore; not part of the data set
+J9,,,ignore,K14,E30,ignore; not part of the data set
+J10,,,ignore,L14,E30,ignore; not part of the data set
+J11,,,ignore,M14,E30,ignore; not part of the data set
+J12,,,ignore,N14,E30,ignore; not part of the data set
+J13,,,ignore,O14,E30,ignore; not part of the data set
+J14,DMSO,vehicle,control,P14,E22,"DMSO, 0,1%"
+J15,X,EC80,treatment,Q14,E24,Compound X EC80
+J16,X,EC50,treatment,R14,E26,Compound X EC50
+J17,X,EC20,treatment,S14,E28,Compound X EC20
+J18,,,ignore,T14,E30,ignore; not part of the data set
+K2,,,ignore,D15,E30,ignore; not part of the data set
+K3,,,ignore,E15,E30,ignore; not part of the data set
+K4,,,ignore,F15,E30,ignore; not part of the data set
+K5,,,ignore,G15,E30,ignore; not part of the data set
+K6,,,ignore,H15,E30,ignore; not part of the data set
+K7,,,ignore,I15,E30,ignore; not part of the data set
+K8,,,ignore,J15,E30,ignore; not part of the data set
+K9,,,ignore,K15,E30,ignore; not part of the data set
+K10,,,ignore,L15,E30,ignore; not part of the data set
+K11,,,ignore,M15,E30,ignore; not part of the data set
+K12,,,ignore,N15,E30,ignore; not part of the data set
+K13,,,ignore,O15,E30,ignore; not part of the data set
+K14,DMSO,vehicle,control,P15,E22,"DMSO, 0,1%"
+K15,X,EC80,treatment,Q15,E24,Compound X EC80
+K16,X,EC50,treatment,R15,E26,Compound X EC50
+K17,X,EC20,treatment,S15,E28,Compound X EC20
+K18,,,ignore,T15,E30,ignore; not part of the data set
+L2,,,ignore,D16,E30,ignore; not part of the data set
+L3,,,ignore,E16,E30,ignore; not part of the data set
+L4,,,ignore,F16,E30,ignore; not part of the data set
+L5,,,ignore,G16,E30,ignore; not part of the data set
+L6,,,ignore,H16,E30,ignore; not part of the data set
+L7,,,ignore,I16,E30,ignore; not part of the data set
+L8,,,ignore,J16,E30,ignore; not part of the data set
+L9,,,ignore,K16,E30,ignore; not part of the data set
+L10,,,ignore,L16,E30,ignore; not part of the data set
+L11,,,ignore,M16,E30,ignore; not part of the data set
+L12,,,ignore,N16,E30,ignore; not part of the data set
+L13,,,ignore,O16,E30,ignore; not part of the data set
+L14,DMSO,vehicle,control,P16,E22,"DMSO, 0,1%"
+L15,DMSO,vehicle,control,Q16,E22,"DMSO, 0,1%"
+L16,DMSO,vehicle,control,R16,E22,"DMSO, 0,1%"
+L17,DMSO,vehicle,control,S16,E22,"DMSO, 0,1%"
+L18,,,ignore,T16,E30,ignore; not part of the data set

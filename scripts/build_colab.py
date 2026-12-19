@@ -1,0 +1,112 @@
+"""Build a self-contained Colab from the authoritative local code and lockfile."""
+
+import hashlib
+import json
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+FILES = [
+    "pyproject.toml", "uv.lock", "analysis/warmup.py", "scripts/download_data.py",
+    "scripts/check_setup.py", "tests/test_warmup.py", "data/metadata/plate_map.csv",
+    "data/metadata/source_manifest.json", "docs/warmup-methods.md",
+]
+
+
+def markdown(text):
+    return {"cell_type": "markdown", "metadata": {}, "source": text.splitlines(keepends=True)}
+
+
+def code(text):
+    return {"cell_type": "code", "metadata": {}, "source": text.splitlines(keepends=True),
+            "execution_count": None, "outputs": []}
+
+
+def main():
+    payload = {name: (ROOT / name).read_text(encoding="utf-8") for name in FILES}
+    hashes = {name: hashlib.sha256(body.encode()).hexdigest() for name, body in payload.items()}
+    bootstrap = (
+        "# Код і lockfile вбудовані в ноутбук: git clone і GitHub token не потрібні.\n"
+        "from pathlib import Path\nimport hashlib, json, subprocess, sys\n"
+        "PROJECT = Path('/content/enamine-cell-painting-hackathon')\n"
+        f"FILES = {payload!r}\n"
+        f"EXPECTED_SHA256 = {hashes!r}\n"
+        "PROJECT.mkdir(parents=True, exist_ok=True)\n"
+        "for name, text in FILES.items():\n"
+        "    assert hashlib.sha256(text.encode()).hexdigest() == EXPECTED_SHA256[name]\n"
+        "    path = PROJECT / name\n"
+        "    path.parent.mkdir(parents=True, exist_ok=True)\n"
+        "    path.write_text(text, encoding='utf-8')\n"
+        "print('Підготовлено', len(FILES), 'файлів у', PROJECT)\n"
+    )
+    cells = [
+        markdown("# Enamine: warm-up і профілі для біологів\n\n"
+                 "Запустіть **Runtime → Run all**. CPU достатньо. Colab Pro працює в тому Google-акаунті, "
+                 "де активована підписка; цей ноутбук не активує й не перевіряє її.\n\n"
+                 "Він містить копію перевірюваного коду репозиторію та `uv.lock`, завантажує чотири "
+                 "вхідні файли з виданої публічної Drive-папки, перевіряє їх SHA256 та запускає той самий аналіз. "
+                 "GitHub token або монтування всього Google Drive для обчислень не потрібні. "
+                 "Оригінали не змінюються.\n\n"
+                 "Це технічна підготовка: остаточні механізми дії та біологічні висновки ще перевіряє команда. "
+                 "Середовище Colab тимчасове: наприкінці завантажте ZIP із результатами."),
+        markdown("## 1. Підготовка коду\n\nЦя клітинка згенерована `scripts/build_colab.py`. "
+                 "Основні файли редагуються в репозиторії, після чого ноутбук перебудовується."),
+        code(bootstrap),
+        markdown("## 2. Встановлення зафіксованих залежностей\n\n"
+                 "Розрахунки виконуються через uv в окремому середовищі, а не бібліотеками ядра Colab."),
+        code("subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'uv==0.12.5'], check=True)\n"
+             "UV = [sys.executable, '-m', 'uv']\n"
+             "subprocess.run(UV + ['sync', '--locked', '--python', sys.executable], cwd=PROJECT, check=True)\n"),
+        markdown("## 3. Оригінали, карта та перевірки\n\n"
+                 "Повторний запуск звіряє вже завантажені оригінали з контрольними сумами. "
+                 "Якщо організатори замінять файл, перевірка повідомить про розбіжність."),
+        code("subprocess.run(UV + ['run', '--locked', 'python', 'scripts/download_data.py'], cwd=PROJECT, check=True)\n"
+             "subprocess.run(UV + ['run', '--locked', 'python', 'scripts/check_setup.py'], cwd=PROJECT, check=True)\n"
+             "subprocess.run(UV + ['run', '--locked', 'python', '-m', 'unittest', 'discover', '-s', 'tests', '-v'], cwd=PROJECT, check=True)\n"),
+        markdown("## 4. Warm-up та окремий бонусний набір\n\n"
+                 "Основний набір: усі 52 лунки, один список ознак. Бонус: лише 20 лунок H14-L17 "
+                 "за наданою картою; до бонусу не застосовується поріг кореляції warm-up."),
+        code("subprocess.run(UV + ['run', '--locked', 'python', '-m', 'analysis.warmup'], cwd=PROJECT, check=True)\n"),
+        markdown("## 5. Перегляд результатів\n\n"
+                 "Прапорець r ≥ 0.8 відповідає інструкції та не встановлює механізм дії. "
+                 "Усі повтори технічні. Біологам потрібні також CSV і пояснення методики."),
+        code("import pandas as pd\nfrom IPython.display import display, Image\n"
+             "display(pd.read_csv(PROJECT / 'results/warmup/summary.csv'))\n"
+             "display(Image(filename=str(PROJECT / 'results/warmup/figures/cell_counts.png')))\n"
+             "display(Image(filename=str(PROJECT / 'results/warmup/figures/effect_size.png')))\n"
+             "display(Image(filename=str(PROJECT / 'results/warmup/figures/reproducibility.png')))\n"
+             "display(Image(filename=str(PROJECT / 'results/warmup/figures/top_features_heatmap.png')))\n"),
+        markdown("## 6. Бонус: окремі ознаки\n\n"
+                 "19 ознак, 11 DMSO та по 3 повтори на дозу. Вибір A-E виконує команда за даними й джерелами."),
+        code("display(Image(filename=str(PROJECT / 'results/bonus/feature_profiles.png')))\n"
+             "display(pd.read_csv(PROJECT / 'results/bonus/feature_summary.csv'))\n"),
+        markdown("## 7. Завантажити результати\n\n"
+                 "ZIP містить результати, код, метадані та методику. "
+                 "Експериментальні оригінали та середовище .venv в архів не додаються."),
+        code("import zipfile\n"
+             "archive = PROJECT / 'enamine-results.zip'\n"
+             "with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as bundle:\n"
+             "    for path in sorted((PROJECT / 'results').rglob('*')):\n"
+             "        if path.is_file(): bundle.write(path, path.relative_to(PROJECT))\n"
+             "    for name in FILES: bundle.write(PROJECT / name, name)\n"
+             "print(archive, archive.stat().st_size, 'bytes')\n"
+             "from google.colab import files\nfiles.download(str(archive))\n"),
+    ]
+    for i, cell in enumerate(cells):
+        cell["id"] = f"enamine-{i:02}"
+    notebook = {"nbformat": 4, "nbformat_minor": 5,
+                "metadata": {"colab": {"name": "enamine_colab.ipynb", "provenance": []},
+                             "kernelspec": {"display_name": "Python 3", "name": "python3"},
+                             "language_info": {"name": "python"}, "enamine_source_sha256": hashes},
+                "cells": cells}
+    for cell in cells:
+        if cell["cell_type"] == "code":
+            compile("".join(cell["source"]), "colab-cell", "exec")
+    path = ROOT / "notebooks/enamine_colab.ipynb"
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(json.dumps(notebook, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"Built {path} with {len(cells)} cells; no saved outputs or credentials.")
+
+
+if __name__ == "__main__":
+    main()

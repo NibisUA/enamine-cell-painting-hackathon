@@ -1,0 +1,30 @@
+{
+  "source_folder": "https://drive.google.com/drive/folders/1MkE0jpASuoCsN_VYCDb9Z49ZVUOn98Vc",
+  "retrieved_utc": "2026-12-19T09:20:53.810055+00:00",
+  "files": [
+    {
+      "path": "data/raw/main-task/CP_4T1_main_task_plate_map.xlsx",
+      "source_url": "https://drive.google.com/file/d/1p_IhlTaKNo8ddnknfTMf9Wrah8QtbUMt/view",
+      "bytes": 11436,
+      "sha256": "ccee79b6f8e6fda3de4d3af1777a932950c6b8de3ede787e9971c69ca70cdad6"
+    },
+    {
+      "path": "data/raw/main-task/CP_4T1summary_by_well_raw_data_main_task.csv",
+      "source_url": "https://drive.google.com/file/d/1DUcBlU2IqjcMqaCbD5fOm7C6X7aTI3kr/view",
+      "bytes": 232358,
+      "sha256": "9d05872df2ca08114b9d82fddf4dc2628b1c41ed477fb8cce86468e9ef71fd29"
+    },
+    {
+      "path": "data/raw/bonus-task/CP_MDA_MB_231_summary_by_well_bonus_task.csv",
+      "source_url": "https://drive.google.com/file/d/1fdbdP7uv3GbUwJlIIMeke8RWyhKxna4t/view",
+      "bytes": 24891,
+      "sha256": "4642520fe5a4b5f1b95756f342990bd5ed04c11855897b7700377e7007a0bea1"
+    },
+    {
+      "path": "data/raw/bonus-task/CP-MDA-MB_231_plate_map.xlsx",
+      "source_url": "https://drive.google.com/file/d/17k69USU66IcZKVTRNlClX3XpYJY6J826/view",
+      "bytes": 10472,
+      "sha256": "68fb81760c10d2bfbd8a4f454de6c40a13f7ae96c25b975ea88a1fd524663581"
+    }
+  ]
+}

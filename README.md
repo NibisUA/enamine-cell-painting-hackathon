@@ -2,7 +2,9 @@
 
 Приватний командний репозиторій треку **Enamine Biology** на KSE Winter Omics Hackathon 2026.
 
-**Статус:** підготовка до отримання даних. Аналіз і warm-up ще не виконані; експериментальних результатів у репозиторії немає.
+**Статус:** дані отримані й перевірені. Пораховано першу версію warm-up (108 ознак, 8/12 обробок із r >= 0.8) та окремі описові профілі бонусу. Пройдено 7 тестів; незалежна перевірка Claude та біологічна інтерпретація ще потрібні. Це не позначка про офіційний залік.
+
+**[Відкрити в Google Colab](https://colab.research.google.com/github/NibisUA/enamine-cell-painting-hackathon/blob/main/notebooks/enamine_colab.ipynb)** · [Інструкція Colab](docs/colab.md) · [Що роздати команді зараз](docs/task-handoff.md) · [Перші результати](docs/first-results.md)
 
 ## Мета
 
@@ -10,6 +12,8 @@
 
 - [Перевірені вимоги та відкриті питання](docs/enamine-spec.md)
 - [Розподіл роботи команди](docs/team-plan.md)
+- [Актуальні завдання кожному та Claude](docs/task-handoff.md)
+- [Методика розрахунків і домовленості](docs/warmup-methods.md)
 - [Шаблони біологічних висновків і бонусу](docs/interpretation.md)
 - [Спільні правила Codex / Claude](AGENTS.md)
 
@@ -22,25 +26,40 @@ git clone https://github.com/NibisUA/enamine-cell-painting-hackathon.git
 cd enamine-cell-painting-hackathon
 uv sync --locked --python 3.13
 uv run python scripts/check_setup.py
+uv run python scripts/download_data.py
+uv run python -m unittest discover -s tests -v
+uv run python -m analysis.warmup
 ```
 
-`uv.lock` фіксує версії залежностей. Поточна перевірка імпортує бібліотеки та звіряє карту 52 лунок з експериментальним дизайном. Вона **не виконує аналіз** і не підтверджує результати warm-up.
+`uv.lock` фіксує версії залежностей. `check_setup.py` перевіряє середовище й дизайн, `download_data.py` завантажує/звіряє чотири оригінали, а `analysis.warmup` виконує розрахунки. Первинні дані не змінюються та не комітяться.
 
 ## Структура
 
 ```text
-analysis/           код аналізу після отримання файлів
-data/metadata/      карта експерименту з презентації
+analysis/           розрахунки warm-up і бонусних профілів
+data/metadata/      карти та джерела з SHA256
 data/raw/           незмінені видані дані, локально
 data/processed/     проміжні дані, локально
 docs/               вимоги, план, аргументи та висновки
 results/            фінальні CSV, графіки та матеріали захисту
 scripts/            перевірка середовища й дизайну
+tests/              невеликі аналітичні перевірки
+notebooks/          автономний ноутбук Google Colab
 ```
 
 У цій робочій папці також зберігаються попередні конспекти, PDF-гайди та тимчасові файли. Вони залишаються локально і не входять у Git.
 
-## Після видачі даних
+## Поточні результати
+
+- `results/warmup/summary.csv`: 13 умов і обов'язкові показники.
+- `results/warmup/profiles.csv`, `feature_selection.csv`, `replicate_correlations.csv`: повні профілі та аудит.
+- `results/warmup/top_changes.csv`, `figures/`: матеріали для біолога 2.
+- `results/bonus/feature_summary.csv`, `profiles.csv`, `feature_profiles.png`: матеріали для біолога 3.
+- `results/input_audit.json`: структура даних, scope й методичні параметри.
+
+Важливо: у бонусному CSV 85 лунок, але карта визначає 20 цільових H14-L17. Решта 65 мають ignore; це зафіксовано в метаданих. Поріг warm-up r >= 0.8 до бонусу не застосовується.
+
+## Порядок роботи після отримання/оновлення даних
 
 1. Зберегти оригінали в `data/raw/`, не змінюючи їх.
 2. Звірити ідентифікатори лунок із `data/metadata/plate_map.csv`; фактичні файли й уточнення організаторів мають пріоритет.
@@ -52,7 +71,7 @@ scripts/            перевірка середовища й дизайну
 
 ## Робота з Git
 
-Перевіряти `git status` перед комітом. Codex та Claude координуються через журнал у `AGENTS.md`; один файл одночасно редагує один виконавець. Для окремої задачі можна створити гілку `git switch -c analysis/warmup`.
+Перевіряти `git status` перед комітом. Codex та локальний Claude працюють в одній папці й координуються через журнал у `AGENTS.md`; один файл одночасно редагує один виконавець. Перемикання спільної гілки та операції з Git index потрібно узгоджувати.
 
 Власник репозиторію - **NibisUA**. Університетський акаунт **NikitaBil** для цього проєкту не використовується. Для комітів у цьому репозиторії налаштована локальна GitHub noreply-адреса.
 

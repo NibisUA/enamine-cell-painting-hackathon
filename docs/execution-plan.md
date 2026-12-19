@@ -1,6 +1,6 @@
 # План виконання Enamine за офіційним завданням
 
-Оновлено 2026-12-19 за `enamine_task.pdf`, 6 сторінок. Джерело: https://drive.google.com/file/d/135iE43fodpS--FToDE2UzWD1IN-7AOgO/view . Оригінал збережений локально в `data/raw/enamine_task.pdf`. Вимірювання основного й бонусного наборів у робочій папці ще не отримані. Це план виконання, а не готові результати.
+Оновлено 2026-12-19 за `enamine_task.pdf`, 6 сторінок. Джерело: https://drive.google.com/file/d/135iE43fodpS--FToDE2UzWD1IN-7AOgO/view . Оригінал збережений локально в `data/raw/enamine_task.pdf`. Вимірювання отримані; перша версія warm-up і бонусних профілів готова до незалежного review. Поточні ролі: `docs/task-handoff.md`; результати: `docs/first-results.md`. Нижче збережено повний план до фінальної здачі.
 
 ## Що треба отримати
 
