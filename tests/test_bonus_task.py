@@ -222,5 +222,48 @@ class RealResults(unittest.TestCase):
         self.assertNotIn("wv2", channels)
 
 
+
+class DocumentMatchesData(unittest.TestCase):
+    """Звіряє таблицю шести спостережень у docs/bonus-results.md із phenotype.csv.
+
+    Документ читають біологи, а числа в ньому пишу я руками. Один раз я вже
+    написав «монотонний» там, де дані кажуть протилежне, тож нехай стереже тест.
+    """
+
+    DOC = Path(__file__).resolve().parents[1] / "docs" / "bonus-results.md"
+    TABLE = Path(__file__).resolve().parents[1] / "results" / "bonus" / "phenotype.csv"
+
+    @unittest.skipUnless(TABLE.exists() and DOC.exists(),
+                         "пайплайн ще не запускали в цьому середовищі")
+    def test_six_observations_match_the_numbers(self):
+        import re
+
+        import pandas as pd
+
+        rows = {}
+        for line in self.DOC.read_text(encoding="utf-8").splitlines():
+            found = re.match(
+                r"\|\s*`([^`]+)`\s*\|\s*(вище|нижче) DMSO\s*\|"
+                r"\s*(?:\*\*)?([-+]?[\d.]+)(?:\*\*)?\s*\|"
+                r"\s*(?:\*\*)?(монотонний|немонотонний)(?:\*\*)?\s*\|",
+                line.strip())
+            if found:
+                rows[found.group(1)] = (found.group(2) + " DMSO",
+                                        float(found.group(3)),
+                                        found.group(4) == "монотонний")
+        self.assertEqual(len(rows), 6, f"у документі має бути 6 спостережень, а не {len(rows)}")
+
+        data = pd.read_csv(self.TABLE).set_index("feature")
+        usable = set(data.index[data.usable_for_elimination])
+        self.assertEqual(set(rows), usable, "у документі не ті ознаки, що придатні за даними")
+        for feature, (direction, z, monotonic) in rows.items():
+            row = data.loc[feature]
+            self.assertEqual(direction, row.direction_EC80, feature)
+            self.assertAlmostEqual(z, float(row.z_EC80), places=2, msg=feature)
+            self.assertEqual(monotonic, bool(row.monotonic),
+                             f"{feature}: документ каже монотонний={monotonic}, "
+                             f"дані кажуть {bool(row.monotonic)}")
+
+
 if __name__ == "__main__":
     unittest.main()

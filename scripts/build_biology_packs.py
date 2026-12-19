@@ -27,20 +27,40 @@ def main():
             **main_map, **bonus_map,
             "tables/top_changes.csv": ROOT / "results/warmup/top_changes.csv",
             "tables/feature_selection.csv": ROOT / "results/warmup/feature_selection.csv",
+            # Групи "об'єкт x канал" - готовий кістяк для словника ознак.
+            "tables/structure_summary.csv": ROOT / "results/main/structure_summary.csv",
+            # Склад панелі бонуса: інші об'єкти й канали, ніж у головному досліді.
+            "tables/bonus_panel_inventory.csv": ROOT / "results/bonus/panel_inventory.csv",
         }),
         (2, "compounds", {
             **main_map,
             "tables/feature_order_sensitivity.csv": ROOT / "results/validation/feature_order_sensitivity.csv",
+            "materials/main-task-results.md": ROOT / "docs/main-task-results.md",
             **{f"figures/{name}.png": ROOT / f"results/warmup/figures/{name}.png"
                for name in ["cell_counts", "effect_size", "reproducibility", "top_features_heatmap"]},
             **{f"tables/{name}.csv": ROOT / f"results/warmup/{name}.csv"
                for name in ["summary", "top_changes", "profiles", "normalized_wells", "replicate_correlations"]},
+            # Основне завдання: головний малюнок, решта графіків і числа під ними.
+            **{f"figures/{name}.png": ROOT / f"results/main/figures/{name}.png"
+               for name in ["primary_heatmap", "dose_response", "signal_vs_noise",
+                            "condition_distances", "structure_heatmap", "pca_wells"]},
+            **{f"tables/{name}.csv": ROOT / f"results/main/{name}.csv"
+               for name in ["effect_measures", "condition_separation", "dose_response",
+                            "structure_summary", "replicate_dropout", "well_diagnostics",
+                            "primary_figure_stats", "position_layout", "position_columns",
+                            "position_permutation"]},
         }),
         (3, "compound-x", {
             **bonus_map,
             "figures/feature_profiles.png": ROOT / "results/bonus/feature_profiles.png",
+            "figures/bonus_features.png": ROOT / "results/bonus/figures/bonus_features.png",
+            "materials/bonus-results.md": ROOT / "docs/bonus-results.md",
             **{f"tables/{name}.csv": ROOT / f"results/bonus/{name}.csv"
-               for name in ["feature_summary", "profiles", "normalized_wells"]},
+               for name in ["feature_summary", "profiles", "normalized_wells",
+                            "phenotype", "count_coupling", "replicate_reliability",
+                            "dose_profile", "panel_inventory"]},
+            # Каркас лежить у корені архіву: його треба заповнити, а не лише прочитати.
+            "02_КАРКАС_КЛАСІВ.csv": ROOT / "results/bonus/class_elimination_template.csv",
         }),
     ]
     prepared = []
