@@ -45,11 +45,13 @@
 
 ```
 cd presentation
-npm install pptxgenjs
+npm install
 node build_deck.js
 ```
 
-Перезаписує `Cell-Painting-4T1.pptx` у цій же папці. Інших залежностей немає.
+Перезаписує `Cell-Painting-4T1.pptx` у цій же папці. Інших залежностей немає: `package.json`
+і `package-lock.json` лежать поруч, тож `npm install` поставить рівно ту версію, на якій
+колода зібрана (pptxgenjs 4.0.1). Папку `node_modules/` у Git не кладемо.
 
 Кілька речей, які варто знати, перш ніж правити генератор:
 
