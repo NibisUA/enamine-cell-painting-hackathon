@@ -11,6 +11,17 @@ FILES = [
     "scripts/check_setup.py", "tests/test_warmup.py", "data/metadata/plate_map.csv",
     "data/metadata/source_manifest.json", "docs/warmup-methods.md",
 ]
+RUN_COMMAND_CODE = '''import os
+
+def run_command(args):
+    # Colab's inline backend is absent from the isolated plotting environment.
+    completed = subprocess.run(
+        args, cwd=PROJECT, env={**os.environ, 'MPLBACKEND': 'Agg'},
+        stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+    )
+    print(completed.stdout, end='')
+    completed.check_returncode()
+'''
 
 
 def markdown(text):
@@ -54,19 +65,19 @@ def main():
         code(bootstrap),
         markdown("## 2. Встановлення зафіксованих залежностей\n\n"
                  "Розрахунки виконуються через uv в окремому середовищі, а не бібліотеками ядра Colab."),
-        code("subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'uv==0.12.5'], check=True)\n"
+        code(RUN_COMMAND_CODE + "\nrun_command([sys.executable, '-m', 'pip', 'install', '-q', 'uv==0.12.5'])\n"
              "UV = [sys.executable, '-m', 'uv']\n"
-             "subprocess.run(UV + ['sync', '--locked', '--python', sys.executable], cwd=PROJECT, check=True)\n"),
+             "run_command(UV + ['sync', '--locked', '--python', sys.executable])\n"),
         markdown("## 3. Оригінали, карта та перевірки\n\n"
                  "Повторний запуск звіряє вже завантажені оригінали з контрольними сумами. "
                  "Якщо організатори замінять файл, перевірка повідомить про розбіжність."),
-        code("subprocess.run(UV + ['run', '--locked', 'python', 'scripts/download_data.py'], cwd=PROJECT, check=True)\n"
-             "subprocess.run(UV + ['run', '--locked', 'python', 'scripts/check_setup.py'], cwd=PROJECT, check=True)\n"
-             "subprocess.run(UV + ['run', '--locked', 'python', '-m', 'unittest', 'discover', '-s', 'tests', '-v'], cwd=PROJECT, check=True)\n"),
+        code("run_command(UV + ['run', '--locked', 'python', 'scripts/download_data.py'])\n"
+             "run_command(UV + ['run', '--locked', 'python', 'scripts/check_setup.py'])\n"
+             "run_command(UV + ['run', '--locked', 'python', '-m', 'unittest', 'discover', '-s', 'tests', '-v'])\n"),
         markdown("## 4. Warm-up та окремий бонусний набір\n\n"
                  "Основний набір: усі 52 лунки, один список ознак. Бонус: лише 20 лунок H14-L17 "
                  "за наданою картою; до бонусу не застосовується поріг кореляції warm-up."),
-        code("subprocess.run(UV + ['run', '--locked', 'python', '-m', 'analysis.warmup'], cwd=PROJECT, check=True)\n"),
+        code("run_command(UV + ['run', '--locked', 'python', '-m', 'analysis.warmup'])\n"),
         markdown("## 5. Перегляд результатів\n\n"
                  "Прапорець r ≥ 0.8 відповідає інструкції та не встановлює механізм дії. "
                  "Усі повтори технічні. Біологам потрібні також CSV і пояснення методики."),
